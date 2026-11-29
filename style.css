@@ -83,3 +83,36 @@ h1{font-size:20px;margin:0;letter-spacing:-.01em}
 .post .who a:hover{text-decoration:underline}
 .post p{margin:4px 0 0;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
 .empty{color:var(--muted);text-align:center;padding:60px 20px}
+
+/* bacaan */
+.lede{font-size:15.5px;line-height:1.7;margin:12px 0 0;max-width:72ch}
+.hero .lede:first-of-type{margin-top:16px}
+.insight p{line-height:1.65}
+
+/* sorotan */
+.spots{display:flex;flex-direction:column;gap:14px}
+.spot{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.spot-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.spot-head .refs{margin:0}
+.kind{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--blue);background:var(--blue-soft);padding:3px 8px;border-radius:6px}
+.spot h3{font-size:16.5px;margin:10px 0 10px;line-height:1.35}
+.spot h3 a{text-decoration:none}
+.spot h3 a:hover{text-decoration:underline}
+.spot dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:8px 14px}
+@media (max-width:640px){.spot dl{grid-template-columns:1fr}.spot dt{margin-top:6px}}
+.spot dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding-top:3px}
+.spot dd{margin:0;font-size:14.5px;line-height:1.65;max-width:72ch}
+.spot dd.you{color:var(--ok);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.links a{font-size:12.5px;font-family:var(--mono);padding:4px 9px;border-radius:7px;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--ink)}
+.links a:hover{border-color:var(--muted)}
+
+/* postingan */
+.post .who b{color:var(--ink)}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px;font-size:12px;color:var(--muted)}
+.stats b{color:var(--ink);font-weight:600}
+.post .sum{font-size:14.5px;line-height:1.65;margin:8px 0 0;max-width:72ch}
+details{margin-top:6px}
+summary{font-size:12.5px;color:var(--muted);cursor:pointer;width:max-content}
+summary:hover{color:var(--ink)}
+.orig{font-size:13px;color:var(--muted);border-left:3px solid var(--line);padding-left:10px;margin:6px 0 0}

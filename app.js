@@ -9,7 +9,15 @@
     list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
   };
   const icon = (n) => `<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[n]}</svg>`;
-  const srcClass = (s) => (/^x$|twitter/i.test(s) ? "src x" : "src");
+  ICON.code = '<path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/>';
+  const STAT_LABEL = ["balasan", "repost", "suka", "tayangan"];
+  const stats = (s) => {
+    const parts = String(s || "").split("·").map((x) => x.trim()).filter(Boolean);
+    if (!parts.length) return "";
+    const labels = parts.length === 4 ? STAT_LABEL : parts.length === 3 ? STAT_LABEL.slice(1) : [];
+    return `<div class="stats">${parts.map((v, i) => `<span><b>${esc(v)}</b> ${labels[i] || ""}</span>`).join("")}</div>`;
+  };
+  const srcClass =(s) => (/^x$|twitter/i.test(s) ? "src x" : "src");
 
   let filter = "Semua";
   let current = runs[0]?.id;
@@ -59,6 +67,7 @@
           <span>· kueri: <b>${esc(r.kueri)}</b></span></div>
         <h2>${esc(r.ringkas)}</h2>
         <div class="score">Peluang untuk Anda <span class="bar"><i style="width:${score * 10}%"></i></span> <b>${score}/10</b></div>
+        ${(r.pembuka || []).map((t) => `<p class="lede">${esc(t)}</p>`).join("")}
         ${r.catatan_sumber ? `<p class="note">${esc(r.catatan_sumber)}</p>` : ""}
       </article>
 
@@ -86,13 +95,34 @@
         </div>
       </section>
 
+      ${(r.sorotan || []).length ? `
+      <section class="card">
+        <h2 class="sec-title">${icon("code")} Sorotan: repo, alat, dan bacaan</h2>
+        <div class="spots">
+          ${r.sorotan.map((s) => `
+            <article class="spot">
+              <div class="spot-head"><span class="kind">${esc(s.jenis)}</span>
+                <span class="refs">${(s.dari || []).map((k) => `<button type="button" data-ref="${k}">#${k}</button>`).join("")}</span></div>
+              <h3>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nama)}</a>` : esc(s.nama)}</h3>
+              <dl>
+                <dt>Apa ini</dt><dd>${esc(s.apa)}</dd>
+                <dt>Kenapa penting</dt><dd>${esc(s.kenapa)}</dd>
+                <dt>Untuk Anda</dt><dd class="you">${esc(s.untuk_anda)}</dd>
+              </dl>
+              ${(s.tautan || []).length ? `<div class="links">${s.tautan.map((t) => `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.label)}</a>`).join("")}</div>` : ""}
+            </article>`).join("")}
+        </div>
+      </section>` : ""}
+
       <section class="card">
         <h2 class="sec-title">${icon("list")} Postingan yang dibaca</h2>
         <ol class="posts">
           ${(r.postingan || []).map((p) => `
             <li class="post" id="post-${p.no}"><span class="num">#${p.no}</span>
-              <div><div class="who"><b>@${esc(p.penulis)}</b><span>${fmt(p.tanggal, { day: "numeric", month: "short" })}</span>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">buka</a>` : ""}</div>
-              <p>${esc(p.teks)}</p></div></li>`).join("")}
+              <div><div class="who"><b>${esc(p.nama || p.penulis)}</b><span>@${esc(p.penulis)}</span><span>· ${esc(p.tanggal_label || fmt(p.tanggal, { day: "numeric", month: "short" }))}</span>${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">buka di X</a>` : ""}</div>
+              ${stats(p.statistik)}
+              ${p.ringkasan ? `<p class="sum">${esc(p.ringkasan)}</p><details><summary>Teks asli</summary><p class="orig">${esc(p.teks)}</p></details>` : `<p>${esc(p.teks)}</p>`}
+              </div></li>`).join("")}
         </ol>
       </section>`;
 
