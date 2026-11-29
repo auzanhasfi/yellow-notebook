@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Insight per Jam · Auzan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="dot" aria-hidden="true"></span>
+    <div>
+      <h1>Insight per Jam</h1>
+      <p class="sub">10 postingan dibaca tiap jam, disaring jadi insight dan langkah untuk Anda</p>
+    </div>
+  </div>
+  <div class="status" id="status"></div>
+</header>
+
+<main class="wrap">
+  <aside class="rail" aria-label="Riwayat run">
+    <div class="rail-head">Riwayat</div>
+    <div class="filters" id="filters"></div>
+    <ol id="runList" class="run-list"></ol>
+  </aside>
+
+  <section id="detail" class="detail" aria-live="polite"></section>
+</main>
+
+
+<script src="data/runs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

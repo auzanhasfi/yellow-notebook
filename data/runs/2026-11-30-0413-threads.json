@@ -1,0 +1,151 @@
+{
+ "id": "2026-11-30-0413-threads",
+ "waktu": "2026-11-30T04:13:00+07:00",
+ "sumber": "Threads",
+ "kueri": "claude ai (TOP)",
+ "catatan_sumber": "Run percobaan lewat Repliz (pencarian Threads). Repliz tidak bisa membaca timeline/pencarian X, jadi run X berjalan lewat browser setelah Anda login.",
+ "ringkas": "Permintaan belajar Claude dari nol sedang tinggi, termasuk dari penutur Melayu, dan konten 'prompt siap salin' + 'video dari Claude Code' paling ramai.",
+ "skor_peluang": 8,
+ "insight": [
+  {
+   "judul": "Orang Malaysia mencari kelas Claude untuk pemula, dan belum ada yang menjawab",
+   "isi": "Dua postingan berbahasa Melayu (#5, #7) bertanya langsung: perlu langganan Claude atau tidak, dan di mana ada program latihan Claude yang mulai dari asas. Ditambah #8 (non-tech bingung mulai dari mana). Ini permintaan, bukan sekadar obrolan.",
+   "rujukan": [
+    5,
+    7,
+    8
+   ],
+   "label": "Permintaan"
+  },
+  {
+   "judul": "Format 'N prompt siap salin' masih jadi magnet simpan",
+   "isi": "#1 dan #2 memakai pola yang sama: judul provokatif ('STOP pakai Claude seperti pemula', 'GOODBYE CANVA') + jumlah prompt + ajakan simpan. Pola ini sejalan dengan Prompt Generator Anda.",
+   "rujukan": [
+    1,
+    2
+   ],
+   "label": "Format"
+  },
+  {
+   "judul": "Video animasi dari Claude Code adalah topik panas",
+   "isi": "#3 mempromosikan skill Lemo Opuscar untuk video explainer 66 gaya, dan #9 mencari editor video yang paham Claude. Pasar sudah mau membayar orang yang bisa membuat video dengan Claude.",
+   "rujukan": [
+    3,
+    9
+   ],
+   "label": "Tren"
+  },
+  {
+   "judul": "Cerita bukti (sertifikat, pertumbuhan follower) lebih dipercaya daripada klaim",
+   "isi": "#4 ('Belajar Claude pakai Claude. Lulus.') dan #10 (3 → 30.000 follower) menjual lewat hasil pribadi. #6 memakai otoritas profesi ('sebagai senior data analyst').",
+   "rujukan": [
+    4,
+    6,
+    10
+   ],
+   "label": "Copywriting"
+  }
+ ],
+ "aksi": [
+  {
+   "judul": "Balas #7 dan #5 dengan jawaban yang berguna, lalu sebut Mentoring",
+   "langkah": "Jawab pertanyaannya dulu (Pro perlu atau tidak, mulai dari mana), baru tutup dengan satu kalimat tentang Mentoring 1-on-1 / LP Claude untuk Pemula versi BM. Jangan spam link di balasan pertama.",
+   "produk": "Mentoring 1-on-1 · LP Claude Pemula (lpmalay)",
+   "usaha": "5 menit"
+  },
+  {
+   "judul": "Buat thread BM: 'Belajar Claude dari kosong, 7 langkah'",
+   "langkah": "Ambil pola #1 (judul tegas + angka) tetapi untuk pemula Malaysia. Setiap langkah satu prompt siap salin. CTA: Komen CLAUDE.",
+   "produk": "Prompt Generator · Masterclass AI",
+   "usaha": "20 menit"
+  },
+  {
+   "judul": "Posting satu video hasil Claude Code dengan caption 'dibuat 100% oleh Claude'",
+   "langkah": "Anda sudah punya puluhan video Remotion/Canvas. Pilih satu, tulis caption proses singkat, arahkan ke Prompt Generator Video. Ini menjawab tren #3 dan #9.",
+   "produk": "Prompt Generator Video (lpvideo)",
+   "usaha": "10 menit"
+  }
+ ],
+ "postingan": [
+  {
+   "no": 1,
+   "penulis": "anuragcode_",
+   "url": "https://www.threads.com/@anuragcode_/post/Df0N6IIjcsx",
+   "teks": "STOP Using Claude Like a Beginner.\n\nStop asking basic questions. Start giving AI expert-level prompts to research, create, and sell digital products.\n\nHere are 13 powerful prompts to build smarter, faster.\n\n(Save now. Build plan faster)",
+   "tanggal": "2026-11-16T20:29:57.000Z",
+   "jenis": "image"
+  },
+  {
+   "no": 2,
+   "penulis": "agentprompts.ai",
+   "url": "https://www.threads.com/@agentprompts.ai/post/DcXrAXrAOuX",
+   "teks": "GOODBYE CANVA. Claude designs a full brand identity that looks like a $9,000 studio job.\n\nHere are 8 prompts to build yours before Monday:",
+   "tanggal": "2026-08-23T04:52:36.000Z",
+   "jenis": "image"
+  },
+  {
+   "no": 3,
+   "penulis": "nick_saraev",
+   "url": "https://www.threads.com/@nick_saraev/post/DfMPmSsgMNL",
+   "teks": "How to make these Viral Animated Explainer videos with Claude Code:\n\nFirst install this Free AI skill called Lemo Opuscar.\n\nWhich teaches Claude how to animate in 66 art styles.\n\nThen just pick a style and describe your idea.\n\nAnd it writes a script, generates voices and effects, and renders the whole video.\n\n#claudecode #aitools #animation #explainervideos",
+   "tanggal": "2026-11-01T08:03:35.000Z",
+   "jenis": "video"
+  },
+  {
+   "no": 4,
+   "penulis": "priya_c_patra",
+   "url": "https://www.threads.com/@priya_c_patra/post/DgSHUNlEyhv",
+   "teks": "Learned Claude using Claude. Passed.\n\n(Claude certification, AI certification, generative AI, AI upskilling, Claude AI, AI study partner, Quality Engineering, career growth, continuous learning, Anthropic)",
+   "tanggal": "2026-11-28T11:09:34.000Z",
+   "jenis": "image"
+  },
+  {
+   "no": 5,
+   "penulis": "wushi.sushi",
+   "url": "https://www.threads.com/@wushi.sushi/post/DebRBb7j-Xk",
+   "teks": "should i subscribe claude ai ?? sebab dia macam bijak sikit compare to chatgpt",
+   "tanggal": "2026-10-13T07:24:45.000Z",
+   "jenis": "text"
+  },
+  {
+   "no": 6,
+   "penulis": "stanleywangg",
+   "url": "https://www.threads.com/@stanleywangg/post/Df7MSeZiJiL",
+   "teks": "As a senior data analyst, I am reminding you:\n\nPlease learn Claude Code.\n\nSet up one folder of your work.",
+   "tanggal": "2026-11-19T13:30:29.000Z",
+   "jenis": "text"
+  },
+  {
+   "no": 7,
+   "penulis": "shuhadahhasann",
+   "url": "https://www.threads.com/@shuhadahhasann/post/DgUpsP8EibT",
+   "teks": "Lately, I’ve been exploring AI tools like Claude and Hermes, and I realised bnyk perlu belajar maybe start from zero 😂\n\nAnyone knows if there are any good Claude AI training programmes that I can join?\n\nPreferably something beginner-friendly, yang boleh start from basic and build up step by step.",
+   "tanggal": "2026-11-29T10:48:25.000Z",
+   "jenis": "text"
+  },
+  {
+   "no": 8,
+   "penulis": "itseasybaby",
+   "url": "https://www.threads.com/@itseasybaby/post/DgVOCBqkfIs",
+   "teks": "Curious, what are you guys recommending when non-tech folks ask where to start learning AI, AI agents and automation?\n\nUdemy? Coursera? DeepLearning.AI? Claude training? 👀",
+   "tanggal": "2026-11-29T16:05:58.000Z",
+   "jenis": "text"
+  },
+  {
+   "no": 9,
+   "penulis": "dinierhmn",
+   "url": "https://www.threads.com/@dinierhmn/post/DgURvTVE7_u",
+   "teks": "Looking for a video editor, preferably someone experienced in using Claude AI.",
+   "tanggal": "2026-11-29T07:19:07.000Z",
+   "jenis": "text"
+  },
+  {
+   "no": 10,
+   "penulis": "creatortadeaas",
+   "url": "https://www.threads.com/@creatortadeaas/post/DeW03m-CI1O",
+   "teks": "I started on Threads with 3 followers.\n\nNow I have 30,000.\n\nHere's how I used Claude to take me from invisible to 30k (as a total beginner):",
+   "tanggal": "2026-10-11T14:01:47.000Z",
+   "jenis": "image"
+  }
+ ]
+}

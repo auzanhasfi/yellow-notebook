@@ -1,0 +1,67 @@
+{
+ "id": "2026-11-30-0421-x",
+ "waktu": "2026-11-30T04:21:00+07:00",
+ "sumber": "X",
+ "kueri": "Timeline For you",
+ "catatan_sumber": "Dibaca dari timeline X @AuzanHasfi lewat Claude in Chrome. 1 iklan dilewati.",
+ "ringkas": "Timeline X Anda penuh 'video & simulasi interaktif yang dibuat dari kode oleh Claude', persis keahlian Anda, dan format 'N repo GitHub rahasia' sedang paling ramai.",
+ "skor_peluang": 9,
+ "insight": [
+  {
+   "judul": "'Dibuat 100% dari kode, bukan video AI' jadi hook yang laku",
+   "isi": "#7 (Rio de Janeiro dari kertas dengan Fable 5.2 + three.js, 41K tayangan) dan #5 (mata dalam tengkorak kaca, ikut ketukan 128 BPM) sama-sama menekankan 'tanpa gambar generate, semua dari kode'. Anda sudah membuat ini (video habuk mata 3D, BrainEye, BioLab), hanya belum dibingkai dengan hook ini.",
+   "rujukan": [5, 7],
+   "label": "Tren"
+  },
+  {
+   "judul": "Pelajaran jadi 'halaman yang bisa dimainkan' sedang viral",
+   "isi": "#3: minta Claude menjelaskan otot, hasilnya kaki terbelah yang bisa digerakkan. #6: game tower defense ala PvZ dari satu prompt, bisa dimainkan lewat link. Ini sama persis dengan konsep game edukasi dan Prompt Generator Anda.",
+   "rujukan": [3, 6],
+   "label": "Peluang"
+  },
+  {
+   "judul": "Format 'N repo GitHub rahasia/gold mine' mendominasi",
+   "isi": "#2 (15 repo animasi), #9 (13 repo studio video, 1K like, 48K tayangan), #4 (AutoClip pengganti OpusClip gratis), #8 (50 sumber belajar gratis untuk anak, 116 repost). Daftar alat gratis paling banyak disimpan dan di-repost.",
+   "rujukan": [2, 4, 8, 9],
+   "label": "Format"
+  },
+  {
+   "judul": "Channel faceless buatan Opus bisa meledak dari sedikit konten",
+   "isi": "#1: channel sejarah faceless dapat 7,24 juta tayangan dari 12 Shorts. Ditambah #10 (animasi Indonesia KANCIL, 232K tayangan): audiens Indonesia lapar konten animasi lokal.",
+   "rujukan": [1, 10],
+   "label": "Permintaan"
+  }
+ ],
+ "aksi": [
+  {
+   "judul": "Posting ulang satu video 3D lama dengan hook 'bukan video AI, ini kode'",
+   "langkah": "Ambil video habuk mata 3D atau BioLab. Caption: 'Ini bukan video AI. Setiap frame ditulis kode oleh Claude.' Tambahkan 3 baris proses + CTA Komen VIDEO. Posting di X dan Threads.",
+   "produk": "Prompt Generator Video (lpvideo)",
+   "usaha": "10 menit"
+  },
+  {
+   "judul": "Thread X: '10 repo GitHub gratis yang saya pakai untuk bikin video & game edukasi'",
+   "langkah": "Ikuti format #9: nomor, nama repo, satu kalimat fungsinya. Isi dari referensi Anda sendiri (HyperFrames, Remotion, Lemo Opuscar, AutoClip, dll). Tutup dengan link Prompt Generator.",
+   "produk": "Prompt Generator · Masterclass AI",
+   "usaha": "20 menit"
+  },
+  {
+   "judul": "Demo 'tanya satu konsep, jadi simulasi' untuk guru",
+   "langkah": "Ikuti #3 untuk materi sekolah: 'Saya minta Claude menjelaskan fotosintesis, hasilnya simulasi yang bisa dimainkan murid.' Rekam layar 20 detik, sasar guru ID/MY.",
+   "produk": "Game edukasi · Mentoring 1-on-1",
+   "usaha": "30 menit"
+  }
+ ],
+ "postingan": [
+  {"no": 1, "penulis": "seergioo_gil", "nama": "Sergio Gil", "url": "https://x.com/seergioo_gil/status/2127026703503421651", "tanggal": "2026-11-29T20:20:00+07:00", "tanggal_label": "8 jam lalu", "statistik": "2 · 4 · 58 · 3.6K", "teks": "WHAT IS THIS?! this faceless AI history channel got 7.24M views from just 12 Shorts 💀\n\n23.3k subs\n12 posts\none Short hit 2M views in 5 days\n\napparently made by Opus 5.5\n\ntopics:\n- how did 22 orphans save millions of lives?\n- why would someone pay to keep their future killer…"},
+  {"no": 2, "penulis": "flxrnc", "nama": "Florence", "url": "https://x.com/flxrnc/status/2127145640920482033", "tanggal": "2026-11-30T04:00:00+07:00", "tanggal_label": "20 menit lalu", "statistik": "1 · 18 · 427", "teks": "I turn any video I like into my own animation now, these 15 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 builders\n\nRemakes. Lines. Pixels. Demos. Explainers. Taste.\n\nmotion2code → show it a motion video, get the code to rebuild it…\n\n[mengutip @flxrnc: The Fable 5.2 Motion Playbook — 9 pelajaran dari 40 film]"},
+  {"no": 3, "penulis": "elvar_official", "nama": "Elvar", "url": "https://x.com/elvar_official/status/2127120396218478695", "tanggal": "2026-11-30T02:20:00+07:00", "tanggal_label": "2 jam lalu", "statistik": "17 · 5 · 56 · 3K", "teks": "I genuinely don't understand why everyone isn't learning anatomy like this yet.\n\nI asked Claude to explain how a muscle actually works in plain words and it came back with a leg, cut open, as a page I can play with.\n\nI'm honestly still shocked it put all of this together from one…"},
+  {"no": 4, "penulis": "RoundtableSpace", "nama": "0xMarioNawfal", "url": "https://x.com/RoundtableSpace/status/2126892659595780336", "tanggal": "2026-11-29T11:20:00+07:00", "tanggal_label": "17 jam lalu", "statistik": "11 · 3 · 48 · 39K", "teks": "Clipping tools like OpusClip charge monthly and process your videos in the cloud.\n\nAutoClip is a free, MIT-licensed alternative that runs on your own machine: drop in a podcast, interview or course and it cuts it into short clips with subtitles, covers and post copy for TikTok…"},
+  {"no": 5, "penulis": "thegreatest_sv", "nama": "kiosa", "url": "https://x.com/thegreatest_sv/status/2127098680083693694", "tanggal": "2026-11-30T01:20:00+07:00", "tanggal_label": "3 jam lalu", "statistik": "27 · 10 · 79 · 3.9K", "teks": "IF YOU WANT A JOB IN 2027, START WITH THESE TOOLS\n\nI asked Claude Opus 5.5 to animate a real left eye inside a glass skull - every extraocular muscle, live:\n\n- 30 s seamless loop, 128 BPM, 64 beats\n- a lamp jumps on the beat, the eye lands on it ~0.1 s later\n- 6 muscles + the…"},
+  {"no": 6, "penulis": "kevin_t_ngo", "nama": "Kevin Ngo", "url": "https://x.com/kevin_t_ngo/status/2126903994362761396", "tanggal": "2026-11-29T12:20:00+07:00", "tanggal_label": "16 jam lalu", "statistik": "15 · 9 · 168 · 7.4K", "teks": "I asked Fable 5.2 to make Sugar vs. Ants, a tower defense game inspired by PvZ\n\nPlay here: kevintngo.github.io/sugar-vs-ants/"},
+  {"no": 7, "penulis": "ofilipeflores", "nama": "Filipe Flores", "url": "https://x.com/ofilipeflores/status/2126690881130610888", "tanggal": "2026-11-28T12:00:00+07:00", "tanggal_label": "28 Nov", "statistik": "20 · 49 · 848 · 41K", "teks": "(diterjemahkan dari Portugis)\nThis isn't stop motion and it isn't AI video.\n\nIt's Rio de Janeiro made of paper, using only code: Claude Fable 5.2 + three.js.\n\nNo generated images. Every hillside, every Selarón tile, and every lit window came from a line of code.\n\nIt goes all the way up to Christ."},
+  {"no": 8, "penulis": "AlexRiad84837", "nama": "XenAI", "url": "https://x.com/AlexRiad84837/status/2126905624659431586", "tanggal": "2026-11-29T12:20:00+07:00", "tanggal_label": "16 jam lalu", "statistik": "10 · 116 · 261 · 8.9K", "teks": "50 Free Educational Resources You Can Give Your Child Without Paying Course Fees\n\n1.) scratch.mit.edu → MIT's kids' coding platform\n2.) code.org → Coding lessons from scratch\n3.) blockly.games → Coding games with blocks\n4.) …"},
+  {"no": 9, "penulis": "wuyi_ai", "nama": "五一同学", "url": "https://x.com/wuyi_ai/status/2126874540378558602", "tanggal": "2026-11-29T10:20:00+07:00", "tanggal_label": "18 jam lalu", "statistik": "19 · 185 · 1K · 48K", "teks": "(diterjemahkan dari Mandarin)\nThis is an absolute gold mine!!!\n\n13 repositories that give you everything you need to set up a video studio👇\n\n01｜Rea-Video\nWhen you come across an awesome video, let it break it down shot by shot and organize reference prompts and production plans…"},
+  {"no": 10, "penulis": "Adriandhy", "nama": "Adriandhy", "url": "https://x.com/Adriandhy/status/2126916855323627618", "tanggal": "2026-11-29T13:20:00+07:00", "tanggal_label": "15 jam lalu", "statistik": "115 · 2K · 7.7K · 232K", "teks": "(X menampilkan terjemahan Inggris; ini terjemahan balik, bukan teks asli)\nLho, Kancil? Kok jadinya begini?\nPokoknya, yang pertama: KANCIL!\nDari studio yang bikin JUMBO!\n\nLET'S GOOOO! Yang kami masak bertahun-tahun akhirnya siap!! 🔥🔥🔥\n\n#KancilFilm #VisinemaStudios"}
+ ]
+}
