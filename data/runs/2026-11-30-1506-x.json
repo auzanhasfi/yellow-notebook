@@ -1,0 +1,142 @@
+{
+ "id": "2026-11-30-1506-x",
+ "waktu": "2026-11-30T15:06:00+07:00",
+ "sumber": "X",
+ "kueri": "Timeline For you (di-scroll 9 kali)",
+ "catatan_sumber": "19 postingan dikumpulkan dari timeline @AuzanHasfi; iklan dilewati otomatis oleh penyaring dan 3 postingan yang sudah masuk run sebelumnya dibuang, jadi tersisa 16 postingan baru. Dipilih 10 yang paling relevan; postingan hiburan tanpa teks, CloakBrowser (alat penembus anti-bot), dan LoRA gaya gambar tidak dipakai. Postingan @flxrnc, @thegreatest_sv, @IV2FI, dan @0xMovez dibuka satu per satu supaya daftar repo dan isinya terbaca utuh.",
+ "ringkas": "Video \"setiap frame adalah kode\" sudah jadi genre sendiri di X, dan yang paling ramai bukan videonya, tapi janji alur kerjanya lewat komentar kata kunci dan daftar repo pendukungnya.",
+ "pembuka": [
+  "Benang merah jam ini: kreator berbahasa Inggris, Prancis, Mandarin, dan Indonesia sama-sama memamerkan video yang dibuat Claude dari kode, mulai dari film horor pendek three.js (509 suka, 26K tayangan), animasi jari dibelah dua untuk pelajaran anatomi (838 suka, 55,8K tayangan), sampai klaim \"Claude akan menghancurkan industri film\" yang ditonton 350K kali dan dikutip kreator Indonesia dengan \"claude bisa replicate anything\". Bedanya dengan run tadi pagi: sekarang muncul alat yang membedah format (Format Finder, hooktrack) dan video sains yang langsung menyasar pelajar, sangat dekat dengan pasar guru Anda.",
+  "Tiga hal yang paling layak diambil Auzan. Pertama, format \"tubuh manusia dibelah dua dan dijelaskan\" dari @thegreatest_sv adalah template video sains yang bisa langsung Anda buat untuk cikgu Sains/Biologi, apalagi Anda sudah punya BioLab 3D dan video habuk mata 3D. Kedua, ide Format Finder dari @kanekallaway (Claude membuat matriks format terbaik per niche, 247 balasan dari 14K tayangan) bisa jadi fitur atau prompt baru di Prompt Generator Video. Ketiga, daftar 17 repo @flxrnc memuat tiga alat yang sudah ada di referensi Anda (claude-animated-shorts, HyperFrames, Remotion Skills), jadi Anda punya bukti sosial bahwa perkakas Anda memang yang sedang dicari."
+ ],
+ "skor_peluang": 8,
+ "insight": [
+  {
+   "label": "Format",
+   "judul": "Video sains \"dibelah dua\" sedang naik dan cocok untuk guru",
+   "isi": "#5 meminta Claude Opus 5.5 menganimasikan jari yang dibelah dua: ternyata tidak ada otot di dalam jari, yang menarik adalah tendon dari lengan bawah. Hasilnya 838 suka, 1K simpan, dan 55,8K tayangan, lalu ditutup dengan pertanyaan \"bagian tubuh mana berikutnya?\" yang memancing komentar. Formatnya sederhana: satu fakta mengejutkan, satu visual 3D, lalu daftar repo gratis untuk pelajar dan desainer.",
+   "rujukan": [5]
+  },
+  {
+   "label": "Alat",
+   "judul": "Muncul alat untuk membedah format, bukan sekadar membuat video",
+   "isi": "#1 (Format Finder) membuat matriks format konten terbaik berdasarkan niche dan mendapat 247 balasan dari 14K tayangan, rasio balasan hampir 2%. #3 (hooktrack) mengklaim 5.000+ promo app viral sudah dibedah per format, hook, dan posisi app, plus MCP untuk Claude. #7 (Hum) meniru gaya edit sebuah kanal hanya dari link kanal dan 20 detik suara. Artinya penonton sudah bergeser dari \"bagaimana membuat\" ke \"format apa yang harus saya tiru\".",
+   "rujukan": [1, 3, 7]
+  },
+  {
+   "label": "Copywriting",
+   "judul": "Kalimat \"setiap frame adalah kode\" dan \"tanpa kamera\" jadi hook andalan",
+   "isi": "#2 dibuka dengan \"Every frame of this horror short is code\", lalu tiga penyangkalan pendek: tanpa kamera, tanpa Blender, tanpa AI video. Hasilnya 309 balasan dan 509 suka, karena kata kunci ROOM di akhir memberi alasan untuk berkomentar. Untuk konten Anda, versi Indonesia/Melayu seperti \"Video ini tanpa kamera, tanpa editor, semua kode\" bisa langsung dipakai sebagai teks pembuka 0 sampai 3 detik.",
+   "rujukan": [2]
+  },
+  {
+   "label": "Tren",
+   "judul": "Klaim besar menarik tayangan, tapi kreator Indonesia baru sekadar mengutip",
+   "isi": "#8 hanya menulis \"Claude akan menghancurkan industri film dan televisi\" dengan sebuah video, dan dapat 350K tayangan serta 197 balasan. #9 dari kreator Indonesia mengutipnya dengan \"claude bisa replicate anything\", tapi hanya 2,1K tayangan dan 47 suka. Celahnya jelas: belum ada kreator Indonesia/Malaysia yang menunjukkan cara membuatnya dengan contoh pendidikan, padahal Anda punya puluhan video sendiri sebagai bukti.",
+   "rujukan": [8, 9]
+  },
+  {
+   "label": "Permintaan",
+   "judul": "Kursus gratis tentang agen AI sangat diminati, termasuk untuk Antigravity",
+   "isi": "#10 tentang kursus 1 jam membangun agen AI dengan Gemini 4 Neon, lengkap dengan file GEMINI.md untuk ditempel ke Antigravity, jadi postingan terbesar jam ini: 526K tayangan, 5,2K suka, dan 9,5K simpan. Angka simpan yang hampir dua kali lipat suka menandakan orang ingin belajar, bukan sekadar menonton. Ini relevan dengan section Antigravity di AIMC ID yang sudah Anda buat.",
+   "rujukan": [10]
+  }
+ ],
+ "sorotan": [
+  {
+   "jenis": "Kumpulan repo",
+   "nama": "17 repo agar animasi tidak terlihat buatan AI (daftar @flxrnc)",
+   "url": "https://x.com/flxrnc/status/2126783283652436012",
+   "dari": [4],
+   "apa": "Daftar yang diurutkan sebagai alur kerja \"naskah, gaya, animasi, tinjau, terbit\": claude-animation-skills (11 skill animasi reel tanpa footage), claude-animated-shorts (karakter 2D di dunia 3D), mg-styles-15, rossark-motion-skill (logo dan ikon bergerak 60 fps), Sakuga VFX (ledakan dan asap gaya anime), Theatre.js (editor gerak di browser), Motion Canvas (video explainer dari kode), anidoodle, GSAP, Lottie, Manim, Three.js, Blender MCP, HyperFrames, Remotion, Remotion Skills, dan Impeccable (memperbaiki tampilan yang janggal sebelum diposting). Postingan ini mendapat 748 suka dan 1,4K simpan dari 47,2K tayangan.",
+   "kenapa": "Run tadi pagi sudah membahas daftar 18 repo @miles_mazy; yang baru di daftar ini adalah Theatre.js, Motion Canvas, Sakuga VFX, dan Impeccable. Motion Canvas paling dekat dengan kebutuhan Anda karena khusus video explainer dari kode, sedangkan Impeccable bisa jadi langkah pemeriksaan terakhir sebelum render, mirip aturan contact sheet di CLAUDE.md Anda.",
+   "untuk_anda": "Uji Motion Canvas untuk satu episod siri teknik mengajar dan bandingkan waktunya dengan Remotion. Lalu jadikan Impeccable bagian dari daftar cek sebelum ekspor video atau landing page.",
+   "tautan": [
+    {"label": "Motion Canvas", "url": "https://github.com/motion-canvas/motion-canvas"},
+    {"label": "Theatre.js", "url": "https://github.com/theatre-js/theatre"},
+    {"label": "HyperFrames", "url": "https://github.com/heygen-com/hyperframes"},
+    {"label": "claude-animated-shorts", "url": "https://github.com/mromidev/claude-animated-shorts"},
+    {"label": "Cari Impeccable", "url": "https://github.com/search?q=pbakaus%20impeccable&type=repositories"},
+    {"label": "Cari Sakuga VFX", "url": "https://github.com/search?q=sakuga%20vfx%20finktheartist&type=repositories"}
+   ]
+  },
+  {
+   "jenis": "Kumpulan repo",
+   "nama": "7 repo gratis untuk menganimasikan tangan dan jari (daftar @thegreatest_sv)",
+   "url": "https://x.com/thegreatest_sv/status/2127031529847095450",
+   "dari": [5],
+   "apa": "Daftar alat riset untuk gerak tangan: HaMeR (satu foto tangan menjadi model 3D lengkap dengan sendi), WiLoR (membangun ulang semua tangan di video secara 3D per frame), FreeMoCap (motion capture dari webcam murah, 9,4K bintang), MediaPipe (21 titik tangan secara langsung dari kamera HP, 37K bintang), MuJoCo Menagerie (model fisika termasuk tangan robot 24 sendi), MyoSuite (model tangan berbasis otot, terlihat tendon mana menarik tulang mana), dan Kinovea (memperlambat video dan mengukur sudut jari). Penulis menyebut prompt lengkapnya ada di komentar pertama.",
+   "kenapa": "Ini bahan baku untuk seri video sains anatomi yang bisa Anda sasar ke guru Sains dan pelajar kedokteran Malaysia. MediaPipe juga bisa dipakai di game edukasi web: murid menjawab soal dengan mengangkat jari di depan kamera HP.",
+   "untuk_anda": "Buat satu video BM \"Jari anda tiada otot\" dengan enjin 3D yang sudah ada, lalu prototipkan game kecil \"Kira dengan jari\" memakai MediaPipe Hands untuk murid sekolah rendah.",
+   "tautan": [
+    {"label": "FreeMoCap", "url": "https://github.com/freemocap/freemocap"},
+    {"label": "Kinovea", "url": "https://github.com/Kinovea/Kinovea"},
+    {"label": "Cari MediaPipe", "url": "https://github.com/search?q=google-ai-edge%20mediapipe&type=repositories"},
+    {"label": "Cari MyoSuite", "url": "https://github.com/search?q=myosuite&type=repositories"},
+    {"label": "Cari HaMeR", "url": "https://github.com/search?q=geopavlakos%20hamer&type=repositories"}
+   ]
+  },
+  {
+   "jenis": "Repo",
+   "nama": "papercraft (skill Claude gaya kertas lipat dari @xikhar)",
+   "url": "https://x.com/xikhar/status/2127262118605185472",
+   "dari": [6],
+   "apa": "Skill yang membuat Claude menghasilkan animasi bergaya kertas potong dan lipat. Penulis berterima kasih atas lebih dari 1.800 bintang dan memberi perintah pasangnya: npx skills add xikhar/papercraft. Postingannya mendapat 313 suka dalam 2 jam.",
+   "kenapa": "Gaya kertas cocok dengan dunia sekolah (kraf, buku, kad) dan berbeda dari gaya 3D yang sudah sering Anda pakai, sejalan dengan keinginan Anda agar setiap video punya gaya berbeda.",
+   "untuk_anda": "Pasang skill ini lalu buat satu video atau cover carousel cikgu dengan gaya papercraft. Kalau hasilnya bagus, tambahkan sebagai gaya ke-50 di Prompt Generator Video.",
+   "tautan": [
+    {"label": "Cari papercraft", "url": "https://github.com/search?q=xikhar%20papercraft&type=repositories"}
+   ]
+  },
+  {
+   "jenis": "Alat",
+   "nama": "Format Finder (skill Claude dari @kanekallaway)",
+   "url": "https://x.com/kanekallaway/status/2127229704683815233",
+   "dari": [1],
+   "apa": "Alur kerja Claude untuk menemukan format konten: Anda cukup menjelaskan niche, lalu Claude menyusun matriks format yang paling berhasil di niche tersebut. Skill dan alurnya tidak dipublikasikan; penulis mengirimnya lewat DM kepada yang berkomentar \"Format\". Postingan ini mendapat 247 balasan dari 14K tayangan.",
+   "kenapa": "Isi skillnya belum bisa dicek, tapi idenya sederhana dan bisa Anda buat sendiri: Anda sudah punya indeks 75+ video lama dan data riset carousel, yang bisa jadi bahan matriks format nyata untuk niche guru dan bidan.",
+   "untuk_anda": "Buat prompt \"Pencari Format\" sendiri: masukan niche (cikgu, bidan, UMKM), keluaran tabel 10 format dengan contoh hook dalam BM/ID. Pakai sebagai bonus Masterclass atau isi DM untuk kata kunci TOOLS.",
+   "tautan": [
+    {"label": "Lihat postingan", "url": "https://x.com/kanekallaway/status/2127229704683815233"}
+   ]
+  }
+ ],
+ "aksi": [
+  {
+   "judul": "Video BM \"Jari anda tiada otot\" gaya keratan 3D",
+   "langkah": "Tiru struktur #5: buka dengan fakta mengejutkan dalam 2 detik, tunjukkan jari dibelah dua dengan tendon bergerak, beri angka sudut sendi di layar, lalu tutup dengan \"Bahagian badan mana seterusnya? Komen di bawah\". Pakai enjin keratan dari video habuk mata 3D supaya tidak mulai dari nol.",
+   "produk": "Video cikgu · Prompt Generator Video",
+   "usaha": "2 jam"
+  },
+  {
+   "judul": "Thread \"Video ini tanpa kamera, semua kode\" versi Indonesia",
+   "langkah": "Ambil celah dari #8 dan #9: unggah satu video terbaik Anda dengan teks pembuka \"Setiap frame video ini kode. Tanpa kamera, tanpa editor.\", lalu jelaskan tiga langkah singkat dan tutup dengan \"Komen VIDEO untuk prompt-nya\". Posting di X dan Threads.",
+   "produk": "Prompt Generator Video · Masterclass AI",
+   "usaha": "30 menit"
+  },
+  {
+   "judul": "Prompt \"Pencari Format\" untuk niche guru dan bidan",
+   "langkah": "Tulis satu prompt yang meminta Claude membuat matriks 10 format (nama format, contoh hook BM/ID, panjang ideal, CTA) berdasarkan niche. Uji untuk niche cikgu dan bidan, lalu simpan hasilnya sebagai bonus DM kata kunci TOOLS.",
+   "produk": "Prompt Generator · Mentoring",
+   "usaha": "45 menit"
+  },
+  {
+   "judul": "Uji skill papercraft sebagai gaya video baru",
+   "langkah": "Jalankan npx skills add xikhar/papercraft, lalu buat satu klip 10 detik bertema sekolah (buku terbuka, pensil, papan hitam dari kertas). Kalau hasilnya rapi, tambahkan ke daftar gaya di Prompt Generator Video.",
+   "produk": "Prompt Generator Video",
+   "usaha": "1 jam"
+  }
+ ],
+ "postingan": [
+  {"no": 1, "penulis": "kanekallaway", "nama": "Kallaway", "url": "https://x.com/kanekallaway/status/2127229704683815233", "tanggal": "2026-11-30T09:30:00+07:00", "tanggal_label": "5 jam lalu", "statistik": "247 · 14 · 251 · 14K", "ringkasan": "Kallaway memperkenalkan Format Finder, alur kerja Claude yang membuat matriks format konten terbaik setelah Anda menjelaskan niche. Skill dan alurnya dikirim lewat DM kepada yang berkomentar \"Format\".", "teks": "The easiest way to use AI to find new content formats.\n\nIt's called the Format Finder.\n\nAll you have to do is describe your niche and Claude will build this matrix of all the best-performing formats.\n\nComment \"Format\" and I'll send through the Claude skill and workflow"},
+  {"no": 2, "penulis": "Aygramm_", "nama": "Ayomide Adeji", "url": "https://x.com/Aygramm_/status/2127077001861406746", "tanggal": "2026-11-29T23:30:00+07:00", "tanggal_label": "29 Nov, 23.30", "statistik": "309 · 35 · 509 · 26K", "ringkasan": "Film horor pendek yang setiap frame-nya dibuat dari kode dengan Claude Opus 5.5 dan three.js, tanpa kamera, Blender, atau AI video. Penulis menawarkan alur kerjanya kepada yang berkomentar ROOM.", "teks": "Every frame of this horror short is code. I made it with Claude.\n\nNo camera. No Blender. No AI video.\n\nVideos like this pull millions of views on Instagram and YouTube. This one is just Opus 5.5 × three.js.\n\nComment ROOM and I'll send you my workflow."},
+  {"no": 3, "penulis": "paul_popov", "nama": "Paul", "url": "https://x.com/paul_popov/status/2127150456942035367", "tanggal": "2026-11-30T04:30:00+07:00", "tanggal_label": "10 jam lalu", "statistik": "7 · 11 · 248 · 11K", "ringkasan": "Paul meluncurkan hooktrack.app/library, perpustakaan lebih dari 5.000 promo app viral yang dibedah per format, hook, dan posisi app. Ada juga MCP agar Claude bisa mencarikan format untuk app Anda. Klaim jumlahnya belum dicek.", "teks": "Mobbin, but for viral app promos\n\nMeet hooktrack.app/library\n\n5,000+ posts broken down: format, hook, app placement\n\n+ Claude MCP to find formats for your app"},
+  {"no": 4, "penulis": "flxrnc", "nama": "Florence", "url": "https://x.com/flxrnc/status/2126783283652436012", "tanggal": "2026-11-29T04:00:00+07:00", "tanggal_label": "29 Nov, 04.00", "statistik": "21 · 60 · 748 · 47.2K", "ringkasan": "Daftar 17 repo GitHub agar animasi buatan Fable 5.2 dan Opus 5.5 tidak terlihat seperti AI, diurutkan dari gerak, cerita, logo, efek, 3D, sampai pemeriksaan akhir. Postingan mengutip artikelnya sendiri tentang 9 pelajaran dari 40 film Fable 5.2.", "teks": "Your animations still look like AI? I fixed mine with these 17 GitHub repos\n\na f*cking goldmine for Fable 5.2 and Opus 5.5 animators\n\nMotion. Stories. Logos. Effects. 3D. Taste.\n\nclaude-animation-skills → 11 animation skills for reels, no footage needed\nclaude-animated-shorts → animated story shorts, 2D heroes in 3D worlds\nmg-styles-15 → 15 ready motion styles to choose from\nrossark-motion-skill → any logo or icon, animated at 60 fps\nSakuga VFX → anime-style bursts and smoke on every button\nTheatre.js → a motion editor that runs in your browser\nMotion Canvas → explainer videos you build from code\nanidoodle → playful hand-drawn loops, made with code\nGSAP → smooth motion for any website\nLottie → After Effects animations that load in a flash\nManim → turns math into clean, simple visuals\nThree.js → 3D scenes anyone can watch in a browser\nBlender MCP → tell Claude the scene, it builds it in Blender\nHyperFrames → describe a video, Claude makes it in HTML\nRemotion → turn React code into real MP4s\nRemotion Skills → Remotion's own video tricks for your agent\nImpeccable → fixes what looks off before you post\n\nScript → style → animate → review → publish."},
+  {"no": 5, "penulis": "thegreatest_sv", "nama": "kiosa", "url": "https://x.com/thegreatest_sv/status/2127031529847095450", "tanggal": "2026-11-29T20:26:00+07:00", "tanggal_label": "29 Nov, 20.26", "statistik": "38 · 109 · 838 · 55.8K", "ringkasan": "Claude Opus 5.5 menganimasikan jari yang dibelah dua untuk menunjukkan bahwa jari digerakkan tendon dari lengan bawah, lengkap dengan sudut sendi dan peta tekanan. Penulis lalu membagikan 7 repo gratis untuk pelajar, desainer, fisioterapis, dan seniman 3D.", "teks": "NOBODY WILL HIRE YOU IN 2027 WITHOUT THESE TOOLS\n\nYou'd scroll past this in your X feed. Stop for 5 seconds and watch how your own finger works.\n\nI asked Claude Opus 5.5 to animate a real finger cut in half: there's no muscle inside your finger. Forearm tendons pull it like strings, one to the middle bone, one through its split to the tip, held to the bone by tiny pulleys. Joint angles tracked live + a tap-pressure heatmap.\n\nstudents, designers, physios, 3D artists - save these 7 free repos:\n\n1. HaMeR (CVPR 2024) one photo of a hand -> full 3D hand mesh, every finger joint\n2. WiLoR (CVPR 2025) finds every hand in a video and rebuilds it in 3D, frame by frame\n3. FreeMoCap (9.4k stars) research-grade motion capture from cheap webcams, hands included\n4. MediaPipe (37k stars) 21 hand landmarks in real time from any phone camera\n5. MuJoCo Menagerie (2.4k stars) ready physics models incl. a 24-joint robotic hand to simulate finger motion\n6. MyoSuite (1.3k stars) muscle-driven hand models: see which tendon pulls which bone\n7. Kinovea (440+ stars) slow-mo any video and measure finger angles frame by frame\n\nthe full prompt is in the first comment\n\nwhich body part should I animate next? drop it in the comments"},
+  {"no": 6, "penulis": "xikhar", "nama": "Shikhar", "url": "https://x.com/xikhar/status/2127262118605185472", "tanggal": "2026-11-30T12:30:00+07:00", "tanggal_label": "2 jam lalu", "statistik": "22 · 16 · 313 · 7.3K", "ringkasan": "Pembuat skill papercraft berterima kasih atas lebih dari 1.800 bintang dan membagikan contoh animasi gaya kertas yang baru. Perintah pasangnya disertakan, dan ia menjanjikan hal baru dalam waktu dekat.", "teks": "Thank you for over 1800 stars! Here's some more papercraft. \n\nTry it: npx skills add xikhar/papercraft\n\nAlso I had great success with something new, which I'll be sharing soon."},
+  {"no": 7, "penulis": "IV2FI", "nama": "Victor - V2F", "url": "https://x.com/IV2FI/status/2126995859707666645", "tanggal": "2026-11-29T18:05:00+07:00", "tanggal_label": "29 Nov, 18.05", "statistik": "17 · 14 · 215 · 13.5K", "ringkasan": "Victor mendemokan Hum, alat yang meniru gaya edit sebuah kanal YouTube hanya dari link kanal dan 20 detik suara narasi. Contohnya memakai gaya Kurzgesagt, OverSimplified, dan 3Blue1Brown. Tautan alatnya tidak ada di postingan.", "teks": "(diterjemahkan dari bahasa Prancis) You can now give Hum the link to your channel so the AI can replicate your editing style.\n\nDemo with 3 excellent channels (Kurzgesagt, OverSimplified, 3Blue1Brown): I simply gave it the link to their channel, then dropped 20 seconds of their voiceover into hum, and it did everything."},
+  {"no": 8, "penulis": "weiyux2021", "nama": "动物园园长", "url": "https://x.com/weiyux2021/status/2127016005671194818", "tanggal": "2026-11-29T19:30:00+07:00", "tanggal_label": "29 Nov, 19.30", "statistik": "197 · 188 · 2.2K · 350K", "ringkasan": "Akun berbahasa Mandarin membagikan video buatan Claude dengan satu kalimat provokatif bahwa Claude akan menghancurkan industri film dan televisi. Tidak ada penjelasan cara pembuatan, tapi tayangannya mencapai 350K.", "teks": "(diterjemahkan dari bahasa Mandarin) Claude will destroy the entire film and television industry……"},
+  {"no": 9, "penulis": "hanifproduktif", "nama": "Hanif | AI For Productivity", "url": "https://x.com/hanifproduktif/status/2127269348066963526", "tanggal": "2026-11-30T12:30:00+07:00", "tanggal_label": "2 jam lalu", "statistik": "5 · 4 · 47 · 2.1K", "ringkasan": "Kreator AI Indonesia mengutip postingan #8 dengan reaksi singkat bahwa Claude bisa meniru apa saja. Tayangannya jauh lebih kecil dari sumbernya karena hanya berisi reaksi tanpa tambahan nilai.", "teks": "wtf gila cok claude bisa replicate anything"},
+  {"no": 10, "penulis": "0xMovez", "nama": "Movez", "url": "https://x.com/0xMovez/status/2127050304856195145", "tanggal": "2026-11-29T21:41:00+07:00", "tanggal_label": "29 Nov, 21.41", "statistik": "99 · 669 · 5.2K · 526K", "ringkasan": "Movez membagikan kursus 1 jam dari Google tentang membangun agen AI dengan Gemini 4 Neon, dari pola desain, evals, sampai memori agen. Disertakan juga file GEMINI.md (Google Docs) untuk ditempel ke Antigravity.", "teks": "f*ck, Google just released a 1-hour course on building AI agents with Gemini 4 Neon\n\nthey also made GEMINI .md file that you can paste into Antigravity, with all the design patterns from the course\n\nfull-course with Gemini .md below ↓\n\n• 00:00 - AI agents designs patterns \n• 08:10 - building Evals with Gemini Neon \n• 21:10 - graph engineering for Neon agents \n• 37:42 - building AI agents loops from sratch\n• 42:20 - 4 levels of Neon agentic memory \n\nGemini.md (paste into Antigravity): docs.google.com/document/d/1hf…\n\nwatch this course today or just send this post to Antigravity to set up the right agentic system"}
+ ]
+}
