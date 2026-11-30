@@ -1,5 +1,305 @@
 window.RUNS = [
  {
+  "id": "2026-11-30-1742-x",
+  "waktu": "2026-11-30T17:42:00+07:00",
+  "sumber": "X",
+  "kueri": "Timeline For you (di-scroll 9 kali)",
+  "catatan_sumber": "17 postingan dikumpulkan dari timeline @AuzanHasfi (diambil sekitar pukul 15.30 WIB); iklan dilewati otomatis oleh penyaring dan postingan yang sudah masuk run sebelumnya dibuang. Dipilih 10 yang paling relevan; CloakBrowser (alat penembus anti-bot), ajakan mencari mutual, rilis alat bongkar biner rea, Oyen TV tanpa keterangan, dan animasi Seedance tidak dipakai. Postingan @Y0urDumble, @0xrivvian, dan @hanifproduktif dibuka utuh. Koneksi ekstensi Chrome putus tiga kali saat membuka halaman @thecreativesys dan @kunal_twts, jadi postingan lain memakai teks yang terlihat di timeline (sebagian terpotong \"Show more\") dan ini ditandai di ringkasannya. Tab browser tidak bisa ditutup karena ekstensi terputus.",
+  "ringkas": "Daftar repo video kini bergeser dari \"alat animasi\" ke \"alat membangun dunia 3D dan model video open-source\", sementara satu situs gaji Malaysia membuktikan bahwa alat web sederhana dengan data lokal bisa tembus 141K tayangan.",
+  "pembuka": [
+   "Benang merah jam ini: kreator video AI tidak lagi cukup memamerkan satu animasi, mereka membagikan seluruh perkakas. Daftar 16 repo @Y0urDumble (215K tayangan, 6K simpan) membagi alat ke empat tahap, yaitu gerak, 3D, video AI, dan render, sedangkan @0xrivvian menyusun 16 repo untuk membangun dunia 3D kecil dari denah ruangan sampai gunung. Di sisi lain, format \"kartun 2D di dunia 3D\" dan \"komedi papercraft tanpa editor video\" terus muncul dari kreator Prancis dan India, tanda gaya ini sudah menyebar ke pasar non-Inggris.",
+   "Tiga hal yang paling layak diambil Auzan. Pertama, situs \"How cooked is your job? Malaysia edition\" dari @drahfa (141K tayangan, 441 repost) adalah bukti kuat bahwa alat web satu halaman dengan data resmi Malaysia (DOSM, JobStreet, JPA) bisa viral; versi \"gaji cikgu\" atau \"beban cikgu\" sangat cocok dengan konten Anda. Kedua, kit dunia 3D @0xrivvian (KayKit, EZ-Tree, model-viewer) bisa langsung memperkaya set game Clawd dan video isometrik Anda tanpa menggambar dari nol. Ketiga, video papercraft @kunal_twts yang seluruh suaranya memakai TTS lokal India (Sarvam bulbul) menunjukkan jalan yang sama untuk Anda: cerita lokal, suara lokal, semua frame kode."
+  ],
+  "skor_peluang": 7,
+  "insight": [
+   {
+    "label": "Peluang",
+    "judul": "Alat web dengan data gaji Malaysia tembus 141K tayangan",
+    "isi": "#5 dari @drahfa hanya membagikan tautan malaysia-cooked-jobs.awanbox.com, sebuah alat yang memberi tahu seberapa \"gosong\" pekerjaan Anda berdasarkan data gaji Malaysia 2025 sampai 2026 (median gaji sektor formal DOSM Q2 2026 RM 3.000 per bulan, JobStreet, PERKESO, JPA). Hasilnya 1,5K suka, 441 repost, dan 141K tayangan, jauh di atas postingan pendek lain di timeline jam ini. Repost yang tinggi menandakan orang ingin membandingkan dirinya dengan teman, pola yang juga ada di video beban dan gaji cikgu yang pernah Anda buat. Klaim akurasi datanya belum bisa dicek dari postingan.",
+    "rujukan": [
+     5
+    ]
+   },
+   {
+    "label": "Alat",
+    "judul": "Daftar repo video kini memasukkan model video open-source",
+    "isi": "Berbeda dengan daftar 17 repo yang dibahas run sebelumnya (lebih ke skill animasi), #1 menambahkan kategori \"AI VIDEO\": ComfyUI, Wan 2.1, HunyuanVideo, dan LTX-Video, ditambah React Three Fiber dan Babylon.js untuk 3D. Postingan ini dapat 2,9K suka dan 6K simpan dari 215K tayangan, rasio simpan dua kali suka. Pesannya untuk penonton: kode untuk gerak dan tata letak, model video untuk klip yang sulit digambar, lalu FFmpeg untuk menyatukan.",
+    "rujukan": [
+     1
+    ]
+   },
+   {
+    "label": "Format",
+    "judul": "Cerita lokal dengan suara lokal: kartun kode menyebar ke Prancis dan India",
+    "isi": "#7 dari kreator Prancis memuji gaya kartun klasik yang seluruhnya digambar kode oleh Opus 5.5 dari sebuah cerita, dengan detail rahang dan janggut yang jatuh saat tokoh mendapat kabar buruk. #8 dari India membuat komedi papercraft skala 1:50 berjudul \"Bas ek chai\" (seorang stickman cuma ingin satu cangkir chai), semua suara memakai Sarvam bulbul dan semua frame dibuat di Claude Code. Angkanya masih kecil (39 dan 18 suka), tapi pola yang sama terlihat: gaya visual global, bahasa dan cerita lokal. Ini persis posisi yang bisa Anda isi untuk pasar Indonesia dan Malaysia.",
+    "rujukan": [
+     7,
+     8
+    ]
+   },
+   {
+    "label": "Copywriting",
+    "judul": "Pertanyaan satu kalimat memancing ribuan balasan",
+    "isi": "#10 dari Google AI Studio hanya bertanya \"Apa yang kamu bangun dengan Gemini 4 Neon akhir pekan ini?\" dan mendapat 2,1K balasan serta 1,5 juta tayangan. #9 dari @notdomyt juga cuma satu kalimat, \"niche faceless mana yang benar-benar menghasilkan?\", dan mengumpulkan 1K suka dari 97K tayangan (isi gambarnya tidak terbaca). Untuk akun Anda, pertanyaan pendek seperti \"Cikgu, app apa yang paling anda perlukan di kelas?\" bisa jadi pengumpul ide sekaligus bahan konten berikutnya.",
+    "rujukan": [
+     9,
+     10
+    ]
+   },
+   {
+    "label": "Tren",
+    "judul": "Kreator Indonesia mulai membahas Claude Duet sebagai manajer proyek",
+    "isi": "#4 dari @hanifproduktif menjelaskan beda Claude App dan Claude Duet: Duet memeriksa semua proyek dan sesi lalu menindaklanjuti pekerjaan yang macet, \"sama kayak lo punya project manager pribadi\". Angkanya masih kecil (41 suka, 3,5K tayangan), tapi ini topik baru yang belum dibahas di run sebelumnya dan ditulis dalam bahasa Indonesia santai. Anda yang menjalankan puluhan proyek sekaligus punya cerita nyata untuk topik ini; fitur yang disebut belum saya cek sendiri.",
+    "rujukan": [
+     4
+    ]
+   }
+  ],
+  "sorotan": [
+   {
+    "jenis": "Kumpulan repo",
+    "nama": "16 repo untuk membangun dunia 3D kecil (daftar @0xrivvian)",
+    "url": "https://x.com/0xrivvian/status/2127039999585493428",
+    "dari": [
+     3
+    ],
+    "apa": "Daftar yang disusun mengikuti alur \"rencanakan, dirikan, bentuk tanah, isi, pindai benda nyata, tampilkan\": Arcada (sketsa denah dengan dinding, pintu, perabot), Pascal Editor (desain bangunan di browser, agen AI bisa ikut), Furniture Bits dan City Builder Bits dari KayKit (model low poly gratis), Blosm dan BlenderGIS (kota dan medan nyata ke Blender), TouchTerrain (lanskap nyata siap cetak 3D), EZ-Tree (pohon diatur dengan slider), Blockbench dan Goxel (pemodelan low poly dan kubus), OpenSCAD (bentuk solid dari kode), Meshroom dan TRELLIS.2 (foto jadi model 3D), SuperSplat (membersihkan pindaian gaussian splat), Material Maker (tekstur dari node), dan model-viewer (memasang model di halaman web, termasuk AR). Penulis mengaku model kecil di videonya murni kode tanpa aplikasi 3D.",
+    "kenapa": "Game Clawd, Dunia Clawd, dan video isometrik Anda selama ini membangun set dari primitif three.js. Aset KayKit dan EZ-Tree memberi isi ruangan, kota, dan pohon yang rapi tanpa menggambar sendiri, sedangkan model-viewer cocok untuk app belajar seperti BioLab atau BrainEye yang ingin menampilkan model 3D di HP.",
+    "untuk_anda": "Ambil satu paket KayKit (perabot atau kota), periksa lisensinya di repo, lalu minta Claude Code memuatnya ke satu level Dunia Clawd atau ke set kelas untuk video cikgu berikutnya. Untuk pohon dan taman sekolah, coba EZ-Tree dan simpan hasilnya sebagai aset bersama lintas project.",
+    "tautan": [
+     {
+      "label": "Arcada",
+      "url": "https://github.com/mehanix/arcada"
+     },
+     {
+      "label": "Blosm",
+      "url": "https://github.com/vvoovv/blosm"
+     },
+     {
+      "label": "EZ-Tree",
+      "url": "https://github.com/dgreenheck/ez-tree"
+     },
+     {
+      "label": "model-viewer",
+      "url": "https://github.com/google/model-viewer"
+     },
+     {
+      "label": "Cari KayKit",
+      "url": "https://github.com/search?q=KayKit-Game-Assets&type=repositories"
+     },
+     {
+      "label": "Cari TRELLIS.2",
+      "url": "https://github.com/search?q=microsoft%20TRELLIS.2&type=repositories"
+     }
+    ]
+   },
+   {
+    "jenis": "Kumpulan repo",
+    "nama": "16 repo editing video dalam 4 tahap (daftar @Y0urDumble)",
+    "url": "https://x.com/Y0urDumble/status/2126764498581131625",
+    "dari": [
+     1
+    ],
+    "apa": "Dibagi empat bagian. Gerak: GSAP, Motion (pegas dan animasi tata letak untuk React), anime.js, Theatre.js. 3D: Three.js, React Three Fiber, Blender MCP, Babylon.js. Video AI: ComfyUI, Wan 2.1, HunyuanVideo, LTX-Video. Render: Remotion, HyperFrames, Motion Canvas, FFmpeg. Penulis menyebut total 810K+ bintang GitHub dan mengarahkan ke artikelnya tentang membangun studio gerak 2.5D dengan Opus 5.5, yang dibuka dengan contoh kartun 65 detik tentang guci perunggu yang (menurut klaimnya) ditonton 27 juta kali dalam 8 hari.",
+    "kenapa": "Bagian render dan gerak sudah Anda kuasai (Remotion, HyperFrames, three.js). Yang baru adalah bagian video AI open-source: Wan 2.1, HunyuanVideo, dan LTX-Video bisa menghasilkan klip sinematik tanpa biaya kredit, tapi butuh GPU besar sehingga tidak praktis di Mac biasa. Angka 27 juta tayangan belum bisa dicek.",
+    "untuk_anda": "Jangan pindah alur kerja; tetap kode untuk semua frame. Pakai daftar ini sebagai bahan konten: thread atau carousel \"16 alat video gratis, mana yang sebenarnya saya pakai\" dengan contoh video Anda sendiri, lalu arahkan ke Prompt Generator Video lewat CTA Komen VIDEO.",
+    "tautan": [
+     {
+      "label": "GSAP",
+      "url": "https://github.com/greensock/GSAP"
+     },
+     {
+      "label": "Three.js",
+      "url": "https://github.com/mrdoob/three.js"
+     },
+     {
+      "label": "ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+     },
+     {
+      "label": "LTX-Video",
+      "url": "https://github.com/Lightricks/LTX-Video"
+     },
+     {
+      "label": "Cari Wan 2.1",
+      "url": "https://github.com/search?q=Wan-Video%20Wan2.1&type=repositories"
+     },
+     {
+      "label": "Cari HunyuanVideo",
+      "url": "https://github.com/search?q=Tencent-Hunyuan%20HunyuanVideo&type=repositories"
+     }
+    ]
+   },
+   {
+    "jenis": "Alat",
+    "nama": "How cooked is your job? Malaysia edition",
+    "url": "https://x.com/drahfa/status/2127201244423021053",
+    "dari": [
+     5
+    ],
+    "apa": "Alat web yang membandingkan gaji sebuah pekerjaan dengan patokan gaji Malaysia 2025 sampai 2026, memakai data DOSM (median gaji karyawan sektor formal Q2 2026 RM 3.000 per bulan), JobStreet, MYFutureJobs/PERKESO, PayGap Asia, Levels.fyi, Hays, dan JPA. Ini versi Malaysia dari tren \"how cooked is your job?\" yang dimulai @Ananth7e.",
+    "kenapa": "Ini contoh langsung bahwa pasar Malaysia mau membagikan alat kecil berbasis data lokal. Anda sudah punya bahan serupa dari video beban dan gaji cikgu serta beban cikgu lelaki vs perempuan (data DOSM).",
+    "untuk_anda": "Buat alat satu halaman \"Kalkulator beban cikgu\": masukkan jumlah kelas, tugas tambahan, jam di rumah, lalu tampilkan jam kerja sebenarnya dibanding gaji per jam. Bagikan di Threads dan X dengan sumber data yang jelas, lalu pakai hasilnya sebagai bahan video berikutnya.",
+    "tautan": [
+     {
+      "label": "Situs alat",
+      "url": "https://malaysia-cooked-jobs.awanbox.com"
+     }
+    ]
+   },
+   {
+    "jenis": "Model open-source",
+    "nama": "HungerG, model rahasia di OpenCode yang ternyata dari StepFun",
+    "url": "https://x.com/mikenevermiss/status/2127327663144484991",
+    "dari": [
+     2
+    ],
+    "apa": "Menurut @mikenevermiss, pada 24 November OpenCode menambahkan model tanpa nama bernama HungerG, gratis untuk pelanggan OpenCode Go selama seminggu, konteks 1 juta token, multimodal, dan tanpa pelatihan dari data pengguna. Model itu disebut sebagai tampilan awal model andalan berikutnya dari StepFun. Teks lengkap tidak terbaca karena terpotong.",
+    "kenapa": "Anda sedang membagi kerja ke beberapa model untuk menghemat biaya. Model murah dengan konteks 1 juta token berguna untuk tugas berat seperti membaca banyak file project sekaligus, tapi belum ada angka kualitas yang bisa dibandingkan.",
+    "untuk_anda": "Cukup dipantau. Kalau StepFun merilis modelnya secara terbuka, uji untuk tugas ringan seperti menulis variasi thread, bukan untuk kode game atau video.",
+    "tautan": []
+   }
+  ],
+  "aksi": [
+   {
+    "judul": "Alat web \"Kalkulator beban cikgu\" bergaya How cooked is your job",
+    "langkah": "Minta Claude Code membuat satu index.html: input jumlah waktu mengajar, tugas tambahan, dan jam kerja di rumah, lalu keluarkan gaji per jam sebenarnya dan label lucu dari \"masih segar\" sampai \"sudah gosong\". Pakai data DOSM dan JPA yang sudah Anda kumpulkan untuk video beban cikgu, tulis sumbernya di bawah, deploy ke Netlify, lalu bagikan di Threads dan X dengan pertanyaan \"Cikgu, tahap mana anda?\".",
+    "produk": "Konten cikgu · Masterclass AI (lpmalay)",
+    "usaha": "2 sampai 3 jam"
+   },
+   {
+    "judul": "Isi satu level Dunia Clawd dengan aset KayKit",
+    "langkah": "Buka daftar #3, unduh satu paket KayKit (perabot atau kota) setelah memeriksa lisensinya, lalu minta Claude Code mengganti kotak-kotak primitif di satu level Dunia Clawd dengan model itu. Rekam 15 detik sebelum dan sesudah untuk konten \"game edukasi naik kelas dengan aset gratis\".",
+    "produk": "Koleksi game Clawd · Prompt Generator",
+    "usaha": "2 jam"
+   },
+   {
+    "judul": "Video komedi pendek \"Cuma mau satu kopi\" versi Jember",
+    "langkah": "Tiru struktur #8, bukan ceritanya: satu tokoh dengan satu keinginan kecil (misalnya guru yang cuma ingin minum kopi sebelum bel) lalu lima gangguan beruntun dari murid, kepala sekolah, grup WA, dan seterusnya. Gambar semua frame dengan enjin 3D yang sudah ada dan pakai suara ElevenLabs yang biasa Anda pakai. Durasi 40 sampai 60 detik, CTA Komen VIDEO.",
+    "produk": "Video cikgu · Prompt Generator Video",
+    "usaha": "Setengah hari"
+   },
+   {
+    "judul": "Satu postingan pertanyaan pendek di X dan Threads",
+    "langkah": "Belajar dari #9 dan #10: tulis satu kalimat tanpa penjelasan, misalnya \"Cikgu, app apa yang paling anda perlukan di kelas tapi belum ada?\". Kumpulkan balasannya selama 24 jam, lalu jadikan tiga jawaban teratas sebagai ide app atau prompt baru di Prompt Generator.",
+    "produk": "Prompt Generator · Bank konten",
+    "usaha": "10 menit"
+   }
+  ],
+  "postingan": [
+   {
+    "no": 1,
+    "penulis": "Y0urDumble",
+    "nama": "Dumble",
+    "url": "https://x.com/Y0urDumble/status/2126764498581131625",
+    "tanggal": "2026-11-29T02:45:00+07:00",
+    "tanggal_label": "29 Nov, 02.45",
+    "statistik": "50 · 318 · 2,9K · 215,2K",
+    "ringkasan": "Dumble membagikan 16 repo GitHub gratis untuk mengedit video bersama Opus 5.5, dibagi ke empat tahap: gerak, 3D, video AI, dan render. Postingan ini mengutip artikelnya sendiri tentang membangun studio gerak 2.5D, yang dibuka dengan klaim kartun 65 detik tentang guci perunggu ditonton 27 juta kali. Disimpan 6K kali.",
+    "teks": "I've become a GOD in video editing, these 16 free GitHub repos are the reason why...\n\nplug them into Opus 5.5 and you can animate, build 3D, generate video and render the final MP4.\n\nMOTION\nGSAP → pro timelines and easing for every move\nMotion → springs and layout animation for React\nanime.js → light, fast animation engine\nTheatre.js → a keyframe editor right in the browser\n\n3D\nThree.js → real 3D in any browser tab\nReact Three Fiber → Three.js scenes written as React\nBlender MCP → Claude builds whole 3D scenes in Blender\nBabylon.js → a full 3D game engine for the web\n\nAI VIDEO\nComfyUI → node graphs that generate images and video\nWan 2.1 → open video model, a prompt in, a clip out\nHunyuanVideo → open model for cinematic video clips\nLTX-Video → fast video generation, near real time\n\nRENDER\nRemotion → build videos like you build a website\nHyperFrames → HTML compositions rendered to MP4\nMotion Canvas → animated explainers written in code\nFFmpeg → encodes the final frames into a clean MP4\n\n810K+ GitHub stars combined. all free.\n\nbookmark this and build your first editing agent using the guide below ↓"
+   },
+   {
+    "no": 2,
+    "penulis": "mikenevermiss",
+    "nama": "MIKE",
+    "url": "https://x.com/mikenevermiss/status/2127327663144484991",
+    "tanggal": "2026-11-30T15:20:00+07:00",
+    "tanggal_label": "30 Nov, sekitar 15.20",
+    "statistik": "1 · 4 · 117",
+    "ringkasan": "Mike menyebut model rahasia HungerG yang muncul gratis di OpenCode pada 24 November ternyata tampilan awal model andalan berikutnya dari StepFun, dengan konteks 1 juta token dan multimodal. Teks terpotong di timeline, sisanya tidak terbaca.",
+    "teks": "the free mystery model sitting in OpenCode last week was an early look at StepFun's next flagship.\n\non Nov 24, OpenCode added a stealth model called HungerG: free for OpenCode Go subscribers that week, 1M context, multimodal, no training on your data.\n\nno name, no lab, no launch …"
+   },
+   {
+    "no": 3,
+    "penulis": "0xrivvian",
+    "nama": "rivvian",
+    "url": "https://x.com/0xrivvian/status/2127039999585493428",
+    "tanggal": "2026-11-29T21:00:00+07:00",
+    "tanggal_label": "29 Nov, 21.00",
+    "statistik": "3 · 16 · 101 · 5,7K",
+    "ringkasan": "Rivvian menyusun 16 repo untuk membangun dunia 3D kecil, dari denah ruangan, kota, medan, perabot, pindaian foto, sampai menampilkan model di web. Ia menyebutnya taman bermain untuk Fable 5.2 dan Opus 5.5, dan mengutip artikel @0xclayo tentang mengarahkan film dengan Fable 5.2.",
+    "teks": "I found the whole kit for building tiny 3D worlds, rooms to mountains\n\nhonestly, a playground for Fable 5.2 and Opus 5.5\n\nRooms. Cities. Terrain. Props. Scans. Finishing.\n\nArcada → sketch a floor plan with walls, doors and furniture\nPascal Editor → design buildings in your browser, AI agents can join\nFurniture Bits → 50+ free low poly pieces to fill a room\nCity Builder Bits → free little models for a toy-sized city\nBlosm → pulls real cities and terrain into Blender\nBlenderGIS → turns map and elevation data into 3D land\nTouchTerrain → makes 3D printable models of real landscapes\nEZ-Tree → grows trees you shape with sliders\nBlockbench → easy low poly modeling for beginners\nGoxel → build anything out of tiny cubes\nOpenSCAD → write code, get precise solid shapes\nMeshroom → rebuilds an object in 3D from your photos\nTRELLIS.2 → one picture in, textured 3D asset out\nSuperSplat → clean up gaussian splat scans in your browser\nMaterial Maker → build textures from nodes and paint your models\nmodel-viewer → put your model on any web page, AR included\n\nplan it → raise it → shape the land → fill it → scan the real thing → show it\n\nthe little model in this video is plain code, no 3D app touched\n\nroom first or mountain first? then film it with the notes quoted below ↓"
+   },
+   {
+    "no": 4,
+    "penulis": "hanifproduktif",
+    "nama": "Hanif | AI For Productivity",
+    "url": "https://x.com/hanifproduktif/status/2127215504498831611",
+    "tanggal": "2026-11-30T08:37:00+07:00",
+    "tanggal_label": "30 Nov, 08.37",
+    "statistik": "12 · 4 · 41 · 3,5K",
+    "ringkasan": "Hanif menjelaskan beda Claude App dan Claude Duet dengan bahasa santai: Duet lebih proaktif, memeriksa semua proyek dan sesi, lalu menindaklanjuti pekerjaan yang macet. Ia menyamakannya dengan punya manajer proyek pribadi.",
+    "teks": "Apa bedanya Claude App dan Claude Duet?\n\nClaude Duet itu lebih proaktif ngejar ngejar kita wkwk.\n\nClaude duet bakal cek SEMUA project dan session lo terus dia bakal follow up project yg stuck atau pending dari kita\n\nSama kayak lo punya project manager pribadi"
+   },
+   {
+    "no": 5,
+    "penulis": "drahfa",
+    "nama": "f(x) 🇲🇾",
+    "url": "https://x.com/drahfa/status/2127201244423021053",
+    "tanggal": "2026-11-30T07:30:00+07:00",
+    "tanggal_label": "30 Nov, sekitar 07.30",
+    "statistik": "35 · 441 · 1,5K · 141K",
+    "ringkasan": "Kreator Malaysia membagikan versi Malaysia dari alat \"How cooked is your job?\", lengkap dengan daftar sumber data gaji 2025 sampai 2026 seperti DOSM, JobStreet, PERKESO, dan JPA. Ia mengutip postingan asli @Ananth7e.",
+    "teks": "How cooked is your job? Malaysia edition. \n\nMalaysia Salary Benchmarks (2025–2026): DOSM (Formal Sector Employee Wages Q2 2026 median RM 3,000/mo), JobStreet, MYFutureJobs / PERKESO, PayGap Asia, Levels.fyi, Hays, & JPA. \n\nmalaysia-cooked-jobs.awanbox.com"
+   },
+   {
+    "no": 6,
+    "penulis": "viktoroddy",
+    "nama": "Viktor Oddy",
+    "url": "https://x.com/viktoroddy/status/2127185310090219567",
+    "tanggal": "2026-11-30T06:30:00+07:00",
+    "tanggal_label": "30 Nov, sekitar 06.30",
+    "statistik": "9 · 25 · 256 · 13K",
+    "ringkasan": "Viktor membagikan daftar situs untuk desain dengan AI: motionsites.ai berisi 900+ prompt untuk situs 3D dan berbasis scroll yang bisa ditempel ke Claude, studio.motionsites.ai untuk menyunting situs di browser, dan godly.website sebagai galeri situs kelas penghargaan. Sisa daftar terpotong di timeline.",
+    "teks": "If you design with AI, save this post.\n\n1. motionsites.ai → 900+ prompts for 3D and scroll-based websites. Paste into Claude, ship.\n\n2. studio.motionsites.ai → build and edit the whole site in your browser, no setup\n\n3. godly.website → the best award-level …"
+   },
+   {
+    "no": 7,
+    "penulis": "thecreativesys",
+    "nama": "The Creative System",
+    "url": "https://x.com/thecreativesys/status/2127047430848073834",
+    "tanggal": "2026-11-29T21:30:00+07:00",
+    "tanggal_label": "29 Nov, sekitar 21.30",
+    "statistik": "5 · 4 · 39 · 3,1K",
+    "ringkasan": "Kreator Prancis memprediksi gaya kartun klasik akan meledak di YouTube Shorts, menunjuk detail rahang dan janggut tokoh yang jatuh saat mendapat kabar buruk. Semua digambar kode oleh Opus 5.5 dari sebuah cerita; sisa teks terpotong.",
+    "teks": "(diterjemahkan dari bahasa Prancis) This old-school cartoon style is going to blow up on YouTube Shorts 😭\n\nLook at the details: the guy gets some bad news, his jaw drops, his beard drops with it, and the guy behind him takes a step back\n\nEverything is drawn in code by Opus 5.5 from a story—the characters, the …"
+   },
+   {
+    "no": 8,
+    "penulis": "kunal_twts",
+    "nama": "Kunal",
+    "url": "https://x.com/kunal_twts/status/2127255046559838475",
+    "tanggal": "2026-11-30T11:30:00+07:00",
+    "tanggal_label": "30 Nov, sekitar 11.30",
+    "statistik": "14 · 1 · 18 · 810",
+    "ringkasan": "Kunal membuat komedi papercraft skala 1:50 berbahasa Hindi, \"Bas ek chai\", tentang stickman yang cuma ingin satu cangkir chai tapi dihalangi pot bunga, anjing, banteng, layangan, pesta nikah, dan monyet. Semua suara memakai Sarvam bulbul, semua frame kode di Claude Code; cara pembuatannya ada di balasan yang tidak sempat terbaca.",
+    "teks": "made a 1:50 papercraft comedy without opening a video editor.\n\n\"बस एक चाय\": a stickman wakes up and wants one chai. a flowerpot, a dog, a bull, a kite, a wedding and a monkey have other plans.\n\nevery voice is @SarvamAI bulbul. every frame is code. built end to end in claude code.\n\nhow it was made, below"
+   },
+   {
+    "no": 9,
+    "penulis": "notdomyt",
+    "nama": "Dominik",
+    "url": "https://x.com/notdomyt/status/2126955179337556002",
+    "tanggal": "2026-11-29T15:00:00+07:00",
+    "tanggal_label": "29 Nov",
+    "statistik": "8 · 60 · 1K · 97K",
+    "ringkasan": "Dominik hanya menulis satu pertanyaan tentang niche faceless yang benar-benar menghasilkan uang, dengan lampiran gambar yang tidak terbaca dalam pengambilan ini. Formatnya menarik 1K suka dan 97K tayangan.",
+    "teks": "which faceless niches actually pay?"
+   },
+   {
+    "no": 10,
+    "penulis": "GoogleAIStudio",
+    "nama": "Google AI Studio",
+    "url": "https://x.com/GoogleAIStudio/status/2127068635894030460",
+    "tanggal": "2026-11-29T22:30:00+07:00",
+    "tanggal_label": "29 Nov, sekitar 22.30",
+    "statistik": "2,1K · 512 · 5,7K · 1,5M",
+    "ringkasan": "Akun resmi Google AI Studio bertanya apa yang orang bangun dengan Gemini 4 Neon akhir pekan ini. Satu kalimat tanpa penjelasan ini memancing 2,1K balasan dan 1,5 juta tayangan.",
+    "teks": "What are you building with Gemini 4 Neon this weekend?"
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-1506-x",
   "waktu": "2026-11-30T15:06:00+07:00",
   "sumber": "X",
