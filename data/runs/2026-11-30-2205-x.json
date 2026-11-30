@@ -1,0 +1,231 @@
+{
+ "id": "2026-11-30-2205-x",
+ "waktu": "2026-11-30T22:05:00+07:00",
+ "sumber": "X",
+ "kueri": "Timeline For you (di-scroll sekitar 12 kali)",
+ "catatan_sumber": "24 postingan baru dikumpulkan dari timeline @AuzanHasfi setelah membuang yang sudah muncul di run sebelumnya; 1 iklan di halaman balasan dilewati. Dipilih 10 yang paling relevan. Postingan dengan repo, artikel, atau teks terpotong (#1, #3, #4, #5, #6, #7, #9) dibuka satu per satu supaya terbaca utuh. Repo cth9191/animate juga lewat di timeline, tapi sudah dibahas di run 21.05 sehingga tidak diulang.",
+ "ringkas": "Saluran AI yang meledak minggu ini bukan yang visualnya paling mewah, melainkan yang punya format serial dengan cerita sederhana (stickman, sejarah, survival 100 pemain), dan alat untuk membuat format itu kini tersedia gratis sebagai skill Claude Code.",
+ "pembuka": [
+  "Benang merah jam ini sangat jelas: format mengalahkan kemewahan. Tiga postingan terbesar membahas saluran yang tumbuh dalam hitungan hari, yaitu cerita survival 100 remaja yang dapat 10,6 juta tayangan dari 10 video (#1), saluran sejarah faceless dengan 7,24 juta tayangan dari 12 Shorts (#2), dan video stickman sederhana yang mengumpulkan 10,5 juta tayangan dari 9 Shorts dalam 3 hari (#3). Di sisi lain, ada pengakuan jujur dari @wayofzorro yang menghabiskan lebih dari $320 kredit untuk meniru gaya animasi viral dan gagal (#5). Pelajarannya: penonton membeli cerita dan rasa penasaran, bukan render yang mahal.",
+  "Ada tiga hal yang paling layak Anda ambil. Pertama, pola \"serial dengan penghitung\" dari #1 (\"99 pemain tersisa… 87 pemain tersisa\" lalu \"Follow untuk part 2\") bisa langsung dipinjam untuk serial kuis atau cerita cikgu, dan cocok dengan game edukasi Clawd yang memang berbasis level. Kedua, OpenGame (#7) adalah repo open-source yang mengubah agen koding menjadi studio game dengan 25 template termasuk format 9:16 dan pembuat trailer otomatis; ini relevan langsung untuk koleksi game Clawd dan Prompt Generator. Ketiga, Unslop Anything (#6) adalah skill pemeriksa desain \"rasa AI\" dengan 33 aturan, persis masalah yang selama ini Anda hindari (emoji sebagai ikon, gradasi berlebihan, kartu bersarang)."
+ ],
+ "skor_peluang": 8,
+ "insight": [
+  {
+   "label": "Format",
+   "judul": "Serial dengan penghitung membuat orang menunggu bagian berikutnya",
+   "isi": "#1 mengulas akun yang baru 4 hari mengunggah dan sudah punya 41,1 ribu pengikut serta 10,6 juta tayangan dari 10 video. Rumusnya: dewa mengumpulkan 100 remaja, masing-masing memilih satu kekuatan, lalu tiap episode dibuka dengan penghitung (\"99 pemain tersisa\") dan ditutup di momen paling tegang dengan \"Follow untuk part 2\". Pola ini cocok untuk serial \"100 murid, hanya satu yang lulus ujian\" atau kuis matematika bertahap yang mengarah ke game Clawd. Angka pengikut dan tayangan berasal dari penulis postingan dan belum bisa dicek.",
+   "rujukan": [1]
+  },
+  {
+   "label": "Tren",
+   "judul": "Video sederhana dengan naskah relatable mengalahkan karakter 3D",
+   "isi": "#3 (73,9 ribu tayangan, 1 ribu suka, 145 repost) menegaskan bahwa stickman sudah cukup: saluran yang diulas mengumpulkan 10,5 juta tayangan dari 9 Shorts dalam 3 hari. Dua kuncinya menurut penulis: naskah berasal dari situasi hidup sehari-hari sehingga orang membagikannya, dan figur yang sangat sederhana sehingga otak cepat mencernanya. #2 menunjukkan pola serupa di topik sejarah dengan judul berupa pertanyaan (\"kenapa ada orang yang mau membayar calon pembunuhnya?\"). Ini kabar baik untuk video cikgu Anda: kekuatannya ada di naskah, bukan di set 3D.",
+   "rujukan": [2, 3]
+  },
+  {
+   "label": "Peluang",
+   "judul": "Kreator viral sering tidak punya produk, dan di situlah celahnya",
+   "isi": "#1 mencatat bahwa pemilik akun 10,6 juta tayangan itu tidak punya tautan atau produk di profilnya, lalu mengusulkan langganan episode awal, integrasi merek, game atau kuis \"kekuatan mana yang kamu pilih\", dan panduan membuat serial dengan AI. Anda sudah punya sisi yang hilang itu: sistem Komen TOOLS/VIDEO, DM otomatis, dan Prompt Generator. Pesan untuk konten Anda: setiap format viral yang Anda tiru sebaiknya langsung punya pintu ke produk sejak video pertama.",
+   "rujukan": [1]
+  },
+  {
+   "label": "Copywriting",
+   "judul": "Kejujuran soal kegagalan mendapat kepercayaan",
+   "isi": "#5 dari @wayofzorro hanya berisi daftar kegagalan setelah menghabiskan lebih dari $320 kredit (suasana tidak dapat, grafis jauh, audio meleset, ada tokoh dengan wajah di perut) dan ditutup dengan \"input manusia masih dibutuhkan\". Hasilnya 10,9 ribu tayangan dan 100 suka, lalu ia membuat sayembara $300 untuk gaya yang sama. Di #4, postingan tutorial 12 menit gratis menarik 117 balasan dari 5,9 ribu tayangan karena orang berkomentar \"simpan\". Untuk Anda, cerita \"saya coba, ini yang gagal, ini yang akhirnya jalan\" lebih dipercaya guru daripada klaim hasil instan.",
+   "rujukan": [4, 5]
+  },
+  {
+   "label": "Permintaan",
+   "judul": "Pasar Indonesia lapar animasi lokal dan cara cuan dari AI",
+   "isi": "#8 tentang trailer film Kancil dari studio pembuat Jumbo meledak dengan 233 ribu tayangan, 10 ribu suka, dan 906 repost, termasuk dari akun luar negeri. #9 dari kreator Indonesia mengaku mendapat laba bersih sekitar Rp6–7 juta sebulan berjualan kelas buatan AI di Shopee setelah dipotong pajak Rp1 juta, biaya Shopee Rp1 juta, dan iklan Rp500 ribu, lalu berhenti karena biaya platform mahal. #10 menunjukkan orang Indonesia mulai mencoba ElevenLabs gratis dan merasa kreditnya cepat habis. Tiga sinyal ini mendukung konten berbahasa Indonesia tentang animasi edukasi dan jualan produk digital di luar marketplace.",
+   "rujukan": [8, 9, 10]
+  }
+ ],
+ "sorotan": [
+  {
+   "jenis": "Repo",
+   "nama": "OpenGame (nexu-io)",
+   "url": "https://x.com/RoundtableSpace/status/2127413592702206341",
+   "dari": [7],
+   "apa": "Agen game open-source yang bisa dipasang ke DeepSeek, Claude Code, Codex, Gemini, atau agen koding lokal. Satu prompt diklaim bisa menghasilkan game aksi 3D, balap, atau dunia terbuka yang bisa dimainkan. Ada 25 template bawaan dalam gaya 3D, voxel, anime, piksel, dan format vertikal 9:16. Kode, aset seni, video, musik, suara, SFX, dan 3D berbasis Three.js semuanya terbuka. Repo ini juga otomatis membuat sampul dan trailer gameplay, serta punya jalur publikasi ke WeChat Mini Games, TikTok, dan Douyin.",
+   "kenapa": "Koleksi game Clawd Anda sudah dibangun dengan Three.js dan Claude Code, jadi arsitekturnya serumpun. Yang paling menarik bukan pembuat gamenya, tetapi pembuat trailer gameplay otomatis dan template 9:16, dua hal yang selama ini Anda kerjakan manual untuk video promo game. Klaim \"satu prompt jadi game\" perlu diuji sendiri sebelum dibagikan.",
+   "untuk_anda": "Kloning repo, uji satu template 9:16 dengan tema kuis matematika, dan bandingkan hasilnya dengan template Prompt Generator Anda. Kalau trailer otomatisnya layak, pakai untuk membuat video promo cepat setiap game Clawd baru. Hasil uji bisa jadi konten \"saya coba OpenGame, ini jujurnya\".",
+   "tautan": [
+    {"label": "Repo OpenGame", "url": "https://github.com/nexu-io/opengame"}
+   ]
+  },
+  {
+   "jenis": "Alat",
+   "nama": "Unslop Anything (erkamyaman)",
+   "url": "https://x.com/rammcodes/status/2127403800659181964",
+   "dari": [6],
+   "apa": "Skill AI dari pembuat Rust Anything yang memeriksa dan memperbaiki tampilan aplikasi atau situs yang terasa \"buatan AI\". Isinya 33 aturan deteksi: desain generik, pola UI yang berulang, kartu bersarang yang tidak perlu, ikon palsu, gradasi berlebihan, navigasi dan kontrol yang rusak, serta masalah aksesibilitas. Skill ini bisa memperbaiki otomatis sambil menjaga identitas desain yang sudah ada. Menurut pembuatnya, aturannya disusun dari wawasan lebih dari 5 juta ulasan aplikasi. Bisa dipakai di Claude Code, Codex, Cursor, OpenCode, Gemini CLI, dan GitHub Copilot.",
+   "kenapa": "Anda sudah punya aturan sendiri agar UI elegan dan tidak \"AI slop\" (ikon, bukan emoji). Skill ini bisa menjadi pemeriksa kedua yang konsisten untuk app PWA, LP, dan game sebelum dirilis. Angka 5 juta ulasan adalah klaim pembuat dan belum bisa dicek.",
+   "untuk_anda": "Jalankan pada satu LP (misalnya lpindo) dan satu app (misalnya Grammo), catat temuan sebelum dan sesudah, lalu putuskan apakah aturannya layak dimasukkan ke prompt di Prompt Generator sebagai lapisan \"anti tampilan AI\". Perbandingan sebelum-sesudah ini juga konten carousel yang bagus.",
+   "tautan": [
+    {"label": "Repo unslop-anything", "url": "https://github.com/erkamyaman/unslop-anything"}
+   ]
+  },
+  {
+   "jenis": "Repo",
+   "nama": "Stickman Video Director (kaomei)",
+   "url": "https://x.com/AveryRunsAI/status/2126972686425309359",
+   "dari": [3],
+   "apa": "Skill yang dipakai @AveryRunsAI untuk meniru video stickman viral. Disertai artikel berisi prompt Claude untuk menulis naskah yang memancing rasa penasaran dan langkah lengkap mengubah topik atau naskah apa pun menjadi video stickman jadi dengan satu prompt. Penulis membagikan prompt-nya gratis di kolom komentar.",
+   "kenapa": "Gaya stickman murah dirender dan cepat diproduksi, cocok untuk skit guru dan murid. Memori Anda mencatat preferensi tokoh 3D, bukan stickman, untuk video cikgu; jadi repo ini lebih berguna sebagai bahan studi struktur naskah dan sebagai gaya tambahan di Prompt Generator Video, bukan pengganti gaya utama Anda.",
+   "untuk_anda": "Baca struktur naskahnya (situasi sehari-hari, kait rasa penasaran) lalu terapkan ke satu video cikgu dengan enjin 3D Anda. Pertimbangkan menambahkan \"stickman relatable\" sebagai gaya ke-50 di Prompt Generator Video, dengan contoh berbahasa Indonesia/Melayu.",
+   "tautan": [
+    {"label": "Repo stickman-video-director", "url": "https://github.com/kaomei/stickman-video-director"}
+   ]
+  },
+  {
+   "jenis": "Artikel",
+   "nama": "5 format video YouTube terbesar dijadikan prompt Claude (@theoardley)",
+   "url": "https://x.com/Vynqorxe/status/2127369942060413276",
+   "dari": [1],
+   "apa": "Artikel yang dikutip di #1. Penulisnya mengubah 5 format video YouTube terkenal menjadi prompt Claude, masing-masing disertai video terburuk dan terbaik dari saluran aslinya sebagai pembanding. Menurut penulis, panduan pertamanya dibaca 712.132 kali dan disimpan 5.925 orang.",
+   "kenapa": "Membandingkan video terburuk dan terbaik dari saluran yang sama adalah cara mengajar yang kuat: penonton melihat apa yang membedakan hasil, bukan sekadar contoh bagus. Ini juga format yang bisa Anda pakai untuk menjual Prompt Generator Video.",
+   "untuk_anda": "Buat thread \"3 gaya video edukasi, versi gagal vs versi jalan\" dengan dua klip dari video Anda sendiri per gaya, lalu tutup dengan Komen VIDEO. Isi lengkap artikel belum dibaca di run ini, jadi tidak ada tautan langsung.",
+   "tautan": []
+  }
+ ],
+ "aksi": [
+  {
+   "judul": "Uji coba serial \"100 murid, tinggal berapa?\" dengan penghitung",
+   "langkah": "Tulis naskah 3 episode pendek (masing-masing 30–40 detik): 100 murid masuk ujian matematika ajaib, setiap episode satu soal menyingkirkan sebagian murid. Buka dengan angka besar \"100 murid tersisa → 73 murid tersisa\", tutup di momen soal paling sulit dengan \"Follow untuk part 2\" dan \"Komen GAME untuk main sendiri\". Produksi pakai enjin 3D cikgu yang sudah ada.",
+   "produk": "Koleksi game Clawd · Prompt Generator",
+   "usaha": "2–3 jam untuk 3 episode"
+  },
+  {
+   "judul": "Uji OpenGame untuk trailer game Clawd",
+   "langkah": "Kloning nexu-io/opengame, jalankan satu template 9:16 lewat Claude Code dengan tema kuis matematika, dan coba fitur trailer gameplay otomatis. Catat berapa lama, berapa token, dan seberapa layak hasilnya dibanding video promo buatan Anda. Jadikan catatan itu thread jujur di X dan Threads.",
+   "produk": "Koleksi game Clawd · Prompt Generator",
+   "usaha": "1–2 jam"
+  },
+  {
+   "judul": "Audit satu LP dengan Unslop Anything",
+   "langkah": "Pasang skill unslop-anything di Claude Code, jalankan pada lpindo atau lpmalay tanpa fitur perbaikan otomatis dulu. Simpan daftar temuan, perbaiki yang masuk akal, lalu buat carousel 5 slide \"tanda LP kamu kelihatan buatan AI\" dengan tangkapan layar sebelum-sesudah dan CTA Komen TOOLS.",
+   "produk": "Masterclass AI · Prompt Generator",
+   "usaha": "1 jam"
+  },
+  {
+   "judul": "Thread berbahasa Indonesia: kenapa saya tidak jualan kelas AI di Shopee",
+   "langkah": "Pakai angka #9 sebagai pembuka (laba Rp6–7 juta, tapi potongan pajak, biaya platform, dan iklan sekitar Rp2,5 juta) lalu jelaskan alur Anda sendiri: konten → Komen kata kunci → DM otomatis → checkout langsung. Sebut sumber angkanya sebagai pengakuan kreator lain, bukan data Anda.",
+   "produk": "Masterclass AI · Mentoring 1-on-1",
+   "usaha": "30 menit"
+  }
+ ],
+ "postingan": [
+  {
+   "no": 1,
+   "penulis": "Vynqorxe",
+   "nama": "VynqorxeAI",
+   "url": "https://x.com/Vynqorxe/status/2127369942060413276",
+   "tanggal": "2026-11-30T19:00:00+07:00",
+   "tanggal_label": "3 jam lalu",
+   "statistik": "4 · 36 · 2,3K",
+   "ringkasan": "Ulasan akun serial AI yang baru 4 hari berjalan tapi sudah punya 41,1 ribu pengikut dan 10,6 juta tayangan dari 10 video, dengan cerita 100 remaja berkekuatan super di tengah kiamat zombi. Penulis membedah pola penghitung pemain dan \"Follow untuk part 2\", lalu menyoroti bahwa akun itu belum punya produk dan mengusulkan lima cara memonetisasinya. Postingan mengutip artikel @theoardley tentang 5 format video YouTube yang dijadikan prompt Claude.",
+   "teks": "Holy F*CK... he started filming 4 days ago, and he already has 41.1K followers and 10.6M views. This guy is a damn genius 🤯\n\nRight now:\n→ 10.6M views\n→ 41.1K followers\n→ 10 videos\n\nThe story hooks you from the very first second. A deity gathers 100 teenagers and gives each of them one superpower. Someone picks speed, someone picks fire, someone picks an ice body. And the main character picks a bank card with unlimited money. And then the zombie apocalypse begins. Only one will survive\n\nEvery episode ends at the most exciting moment, with a counter like \"99 players left… 87 players left\" at the start and \"Follow for part 2\" at the end. People follow because they need to know who will be the last one standing. That's where 41K followers in 4 days came from\n\nBut he doesn't understand how to make money from this. His profile has no link and no product, just \"New part every day. Start at Part 1.\" By my estimate, with an audience like this he could have made $10K+ in just these 4 days\n\nWhat he could sell in his place:\n→ a paid subscription: new parts first and exclusive endings\n→ brand integrations from gaming and mobile companies right inside the story\n→ a game or quiz \"Which superpower would you pick?\"\n→ merch with the characters and the golden card\n→ a guide on \"how to make series like this with AI\"\n\nThe whole scheme in one line:\nsurvival series → millions of views → followers waiting for the next part → subscription, ads, game → money 💸\n\nOne series. One AI. One person 👀"
+  },
+  {
+   "no": 2,
+   "penulis": "seergioo_gil",
+   "nama": "Sergio Gil",
+   "url": "https://x.com/seergioo_gil/status/2127386562673746430",
+   "tanggal": "2026-11-30T20:00:00+07:00",
+   "tanggal_label": "2 jam lalu",
+   "statistik": "1 · 8 · 456",
+   "ringkasan": "Sergio sedang mencoba meniru gaya saluran sejarah faceless yang mendapat 7,24 juta tayangan dari 12 Shorts (satu Short tembus 2 juta dalam 5 hari, 23,3 ribu subscriber), yang konon dibuat dengan Opus 5.5. Ia memakai Sonnet 5.5 agar biayanya setara dan berjanji membuat template gratis. Topik saluran aslinya berupa pertanyaan sejarah yang memancing rasa penasaran.",
+   "teks": "I'm already cooking to replicate this NEW VIRAL style, \n\nused sonnet 5.5 for a fair price-equivalent Calliope agent comparison (which is much cheaper than Opus 5.5), but will test it with Opus and video models too\n\nwill make a template for you all and democratize the style\n\n[Kutipan @seergioo_gil] WHAT IS THIS?! this faceless AI history channel got 7.24M views from just 12 Shorts 💀\n\n23.3k subs\n12 posts\none Short hit 2M views in 5 days\n\napparently made by Opus 5.5\n\ntopics:\n- how did 22 orphans save millions of lives?\n- why would someone pay to keep their future killer"
+  },
+  {
+   "no": 3,
+   "penulis": "AveryRunsAI",
+   "nama": "Avery",
+   "url": "https://x.com/AveryRunsAI/status/2126972686425309359",
+   "tanggal": "2026-11-29T16:33:00+07:00",
+   "tanggal_label": "29 Nov, 16.33",
+   "statistik": "28 · 145 · 1K · 73,9K",
+   "ringkasan": "Avery mengulas saluran stickman yang mengumpulkan 10,5 juta tayangan dari 9 Shorts dalam 3 hari dan lebih dari 5 juta suka di satu klip. Kuncinya menurut Avery adalah naskah dari situasi hidup yang relatable dan figur stickman yang sederhana. Ia meniru videonya memakai skill Stickman Video Director dan membagikan prompt-nya gratis di komentar.",
+   "teks": "Another one!! you don't need fancy 3D characters to pull millions of views on short videos!\n\nThis guy just racked up 10.5M views from 9 Shorts in 3 days  and monetized his page with over 5M likes on a single clip here is how🤯👇\n\nI recreated this viral video below using the Stickman Video Director, and dropped the prompt for FREE in comment.\n\n📌The secret is firstly he used a very relatable life scenario as the script so people keep sharing\n\n📌Secondly, he used nothing but simple stickman figure the brain can easily comprehend.\n\nIn the quoted article below, you have:\n\n- The exact Claude prompt to write viral, curiosity-hooked scripts.\n\n- The complete setup to turn any topic or script into a finished stickman video with ONE PROMPT in minutes\n\nInstall the skill here👉 github.com/kaomei/stickman-video-director\n\nRemember to Bookmark. 👇🔖"
+  },
+  {
+   "no": 4,
+   "penulis": "0xtobiet_",
+   "nama": "Tobi",
+   "url": "https://x.com/0xtobiet_/status/2127289231433204104",
+   "tanggal": "2026-11-30T13:30:00+07:00",
+   "tanggal_label": "30 Nov, 13.30",
+   "statistik": "117 · 43 · 270 · 5,9K",
+   "ringkasan": "Tobi membagikan video tutorial gratis 12 menit dari kreator bernama tobarra yang membangun saluran YouTube dengan rata-rata 200 ribu sampai 3 juta tayangan per video, dengan kerja 1–2 jam sehari memakai Claude Opus 5.5. Teksnya sangat pendek, tapi balasannya mencapai 117, kebanyakan berupa \"simpan\".",
+   "teks": "this guy built a YouTube channel that averages 200k to 3M views working just 1-2 hours a day\n\na free 12 minute tutorial with Claude Opus 5.5.\n\nsave it for later"
+  },
+  {
+   "no": 5,
+   "penulis": "wayofzorro",
+   "nama": "Zorro",
+   "url": "https://x.com/wayofzorro/status/2127054221652672549",
+   "tanggal": "2026-11-29T21:56:00+07:00",
+   "tanggal_label": "29 Nov, 21.56",
+   "statistik": "9 · 2 · 100 · 10,9K",
+   "ringkasan": "Zorro mengaku menghabiskan lebih dari $320 kredit untuk meniru gaya animasi ilustrasi editorial saluran Zelva dan gagal: suasana, grafis, dan audio tidak tercapai, bahkan ada tokoh dengan wajah di perut. Kesimpulannya, input manusia masih dibutuhkan. Setelahnya ia membuka sayembara $300 untuk siapa pun yang paling mendekati gaya tersebut.",
+   "teks": "I spent over $320 on credits to try to replicate and failed miserably.. \n\n-atmosphere wasn't there\n-graphics weren't close \n-audio was completely off\n-some dude had a face in his stomach somehere\n\nLesson: Human input is still needed."
+  },
+  {
+   "no": 6,
+   "penulis": "rammcodes",
+   "nama": "Ram Maheshwari",
+   "url": "https://x.com/rammcodes/status/2127403800659181964",
+   "tanggal": "2026-11-30T21:06:00+07:00",
+   "tanggal_label": "30 Nov, 21.06",
+   "statistik": "10 · 2 · 31 · 891",
+   "ringkasan": "Pengumuman Unslop Anything, skill AI yang mendeteksi dan memperbaiki tampilan aplikasi atau situs yang terasa buatan AI, dengan 33 aturan deteksi termasuk ikon palsu, gradasi berlebihan, dan kartu bersarang. Pembuatnya mengklaim aturan itu berasal dari wawasan 5 juta lebih ulasan aplikasi. Tautan repo diberikan di balasan pertama penulis.",
+   "teks": "BRUH... SOMEONE JUST BROKE THE LAWS OF AI 🗿🔥\n\nThe creator of Rust Anything just launched \"Unslop Anything\", an AI skill that helps remove generic AI-generated UI and UX from your apps and websites.\n\nIt comes with:\n\n~ 33 built-in design detection rules \n~ Detects generic AI-looking designs \n~ Finds repetitive UI patterns \n~ Flags unnecessary nested cards \n~ Catches fake icons and excessive gradients \n~ Identifies broken navigation and controls \n~ Checks accessibility issues \n~ Automatically fixes detected problems \n~ Helps preserve your existing design identity\n\nThe creator built it using insights from 5 million+ app reviews to identify what people actually dislike about poorly designed apps.\n\nIt works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI and GitHub Copilot.\n\nMaybe we're finally getting rid of the infamous AI slop aesthetic. 😆\n\n[Balasan penulis] Source 🔗: github. com/erkamyaman/unslop-anything"
+  },
+  {
+   "no": 7,
+   "penulis": "RoundtableSpace",
+   "nama": "0xMarioNawfal",
+   "url": "https://x.com/RoundtableSpace/status/2127413592702206341",
+   "tanggal": "2026-11-30T21:45:00+07:00",
+   "tanggal_label": "30 Nov, 21.45",
+   "statistik": "10 · 10,2K",
+   "ringkasan": "Perkenalan OpenGame, agen game open-source yang bekerja dengan Claude Code, Codex, Gemini, DeepSeek, atau agen lokal, dan diklaim bisa membuat game 3D yang bisa dimainkan dari satu prompt. Ada 25 template (3D, voxel, anime, piksel, 9:16), semua aset terbuka, pembuat sampul dan trailer otomatis, serta jalur publikasi ke WeChat Mini Games, TikTok, dan Douyin.",
+   "teks": "SAVE THIS IF YOU'VE EVER HAD A GAME IDEA. \n\nOPENGAME JUST TURNED YOUR CODING AGENT INTO A FULL GAME STUDIO.\n\n>It's an open-source Super Game Agent that works with DeepSeek, Claude Code, Codex, Gemini or any local coding agent\n>One prompt takes you from idea to playable 3D action, racing or open-world games\n>25 built-in templates across 3D, voxel, anime, pixel and 9:16 formats\n>Code, art, video, music, voice, SFX and Three.js 3D are all open\n>Auto-generates covers and gameplay trailers\n>Publishing paths for WeChat Mini Games, TikTok and Douyin\n\nIS THE NEXT VIRAL MINI-GAME ALREADY BEING BUILT BY AN AGENT?\n\nGitHub - nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral..."
+  },
+  {
+   "no": 8,
+   "penulis": "nichizuey",
+   "nama": "ち",
+   "url": "https://x.com/nichizuey/status/2127238985747702031",
+   "tanggal": "2026-11-30T11:00:00+07:00",
+   "tanggal_label": "11 jam lalu",
+   "statistik": "18 · 906 · 10K · 233K",
+   "ringkasan": "Akun luar negeri memuji industri animasi Indonesia sambil mengutip pengumuman film Kancil dari Visinema Studios, studio pembuat Jumbo. Postingan ini menjadi yang paling ramai di pengumpulan jam ini dengan 233 ribu tayangan dan 10 ribu suka. Bukan soal AI, tapi menunjukkan antusiasme besar terhadap animasi bertema cerita rakyat Indonesia.",
+   "teks": "Dang, indonesian animation industry is hungry asf\n\n[Kutipan @Adriandhy, diterjemahkan dari bahasa Indonesia] Wait, Kancil? How did it turn out like this?\nAnyway, first up: KANCIL!\nFrom the studio that made JUMBO!\n\nLET'S GOOOO! Here goes! What we've been cooking up for years is finally ready!! 🔥🔥🔥\n\n#KancilFilm #VisinemaStudios"
+  },
+  {
+   "no": 9,
+   "penulis": "tirtaVEX",
+   "nama": "Tirta",
+   "url": "https://x.com/tirtaVEX/status/2127274778759450763",
+   "tanggal": "2026-11-30T12:33:00+07:00",
+   "tanggal_label": "30 Nov, 12.33",
+   "statistik": "4 · 23 · 1,9K",
+   "ringkasan": "Kreator Indonesia bercerita sebulan penuh (Oktober) mengeksplorasi agen AI dengan Gemini 3.8 Flash, lalu berjualan sebagai seller di Shopee, salah satu contohnya kelas buatan AI. Setelah pajak sekitar Rp1 juta, biaya Shopee Rp1 juta, dan iklan Rp500 ribu, laba bersihnya sekitar Rp6–7 juta. Ia berhenti di Shopee pada November karena biayanya mahal, pernah kena Rp70 ribu biaya layanan untuk satu pesanan.",
+   "teks": "(diterjemahkan dari bahasa Indonesia) I spent a full month (October) exploring AI Agents, and yep!\n\nThe AI I used was Gemini 3.8 Flash! Google's official model, uncensored by default, racing along, looking for loopholes. Sell!\n\nAnd that month of whipping it into action paid off on Shopee, not as an affiliate but as a seller.\n\nThis is my sales chart for the past month, thanks to AI.\n\nWhat am I selling? That's a secret! hahaha.. You can also sell classes created with AI!\n\nI often talk about the product I sell indirectly in my tweets, so I won't name it.\n\nFrom those results, I paid the government about 1 million in taxes, 1 million in Shopee fees, and 500K on Shopee ads.\n\nMy net profit is around 6–7 million. I'm not sure of the exact amount because I don't have that much on hand right now haha..\n\nAnd officially, I'm done experimenting with Shopee this November.\n\nShopee is so expensive. Once, I got hit with a 70K fee on a single order for service charges.\n\nSo whip your AI while you still can!"
+  },
+  {
+   "no": 10,
+   "penulis": "satriahelmy",
+   "nama": "Helmy",
+   "url": "https://x.com/satriahelmy/status/2127389107454419048",
+   "tanggal": "2026-11-30T21:00:00+07:00",
+   "tanggal_label": "1 jam lalu",
+   "statistik": "1 · 10 · 467",
+   "ringkasan": "Kreator Indonesia mencoba ElevenLabs versi gratis dan menilai suaranya jelas lebih bagus daripada TTS Google AI, tapi kreditnya sangat terbatas. Postingan kecil, tapi mencerminkan pertanyaan umum pemula Indonesia: suara AI mana yang bagus dan murah.",
+   "teks": "(diterjemahkan dari bahasa Indonesia) Trying out elevenlabs free. I think it's definitely better than Google AI TTS. But the credits are very limited."
+  }
+ ]
+}
