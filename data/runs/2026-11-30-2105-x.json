@@ -1,0 +1,251 @@
+{
+  "id": "2026-11-30-2105-x",
+  "waktu": "2026-11-30T21:05:00+07:00",
+  "sumber": "X",
+  "kueri": "Timeline For you (di-scroll 12 kali)",
+  "catatan_sumber": "21 postingan terkumpul dari timeline @AuzanHasfi (diambil sekitar pukul 21.00 WIB); 2 iklan dilewati dan 1 postingan sudah ada di run sebelumnya, sehingga tersisa 18 kandidat. Dipilih 10 yang paling relevan; iklan MAGI-2, kisah Zelva, klaim GTA 6 di MacBook dari @morbianai (tidak bisa dicek dan tidak relevan), video transisi produk dari @VaneAILab dan @Soutine_sayno, pohon Natal ASCII, paket SFX gratis @yunocreates, dan edit Jensen Huang tidak dipakai. Postingan @Jimosax, @anstapnever, @thecreativesys, @treyscalez, @AveryRunsAI, @ahmedgagan11, @RoundtableSpace, dan artikel @CelticMatheus dibuka utuh. Nama repo make-the-film dan animate diambil dari kartu tautan GitHub di postingan atau balasan penulisnya; tautan di daftar @anstapnever terpotong oleh X, jadi hanya repo yang alamatnya tertulis lengkap yang ditautkan langsung. Tab browser sudah ditutup.",
+  "ringkas": "Artikel seorang kreator Brasil membuktikan dengan angka Studio bahwa Short buatan AI yang sama bisa melompat dari 1.800 ke 521 ribu tayangan hanya karena cara posting, dan resepnya (frame pertama wajah, komentar satu kata, sampul seragam) hampir persis sistem \"Komen TOOLS\" yang sudah Anda pakai.",
+  "pembuka": [
+    "Benang merah jam ini bukan lagi alat baru, melainkan cara memakai alat yang sudah ada dengan lebih disiplin. Dua skill video gratis muncul hampir bersamaan (make-the-film, 57 baris, dan animate dengan 7 gaya), daftar 15 repo animasi kembali beredar, tetapi postingan yang paling ramai justru membahas angka: artikel @CelticMatheus (309K tayangan, 1,7K suka) tentang 10 kebiasaan posting, dan @theoardley tentang satu format Short yang diulang 33 kali sampai satu di antaranya tembus 15 juta tayangan. Di sisi lain, ada juga gelombang penjual skill \"faceless\" berbayar dengan klaim besar yang belum bisa dibuktikan.",
+    "Tiga hal paling layak Anda ambil: pertama, daftar periksa 48 jam dari artikel @CelticMatheus (target 75% penonton bertahan, cari detik kurva retensi jatuh, jangan hapus Short yang macet) untuk diterapkan pada video cikgu berikutnya. Kedua, pola \"satu format, banyak objek\" dari @theoardley yang bisa diubah jadi seri edukasi, misalnya satu benda dipotong menjadi pecahan untuk materi matematika. Ketiga, prompt ring carousel dari @treyscalez yang sangat terstruktur (inputs, direction, structure, build) dan layak masuk Prompt Generator Video sebagai gaya baru untuk promo produk."
+  ],
+  "skor_peluang": 8,
+  "insight": [
+    {
+      "label": "Copywriting",
+      "judul": "Komentar satu kata terbukti mengalahkan ajakan subscribe, lengkap dengan angka",
+      "isi": "Di artikel #1, @CelticMatheus menunjukkan Short pertamanya hanya mendapat 4 komentar, sedangkan Short yang memakai ajakan \"Comenta DEZ\" di akhir mendapat 2.972 komentar. Ajakan \"subscribe\" di tengah video ternyata membuat kurva retensi jatuh tepat di detik 21. Ini mengonfirmasi sistem \"Komen TOOLS/VIDEO\" Anda dari sisi data: kuncinya kata tunggal di akhir video, bukan di tengah. Bedanya, ia juga menulis judul maksimal 50 karakter yang dimulai \"Bagaimana jika\" dan tanpa tagar.",
+      "rujukan": [1]
+    },
+    {
+      "label": "Format",
+      "judul": "Satu format diulang 33 kali, baru satu yang meledak",
+      "isi": "Postingan #2 dari @theoardley membedah kanal yang membuat Short \"benda dipotong 1.000 kali\" untuk 33 objek dalam 24 hari. Hanya 3 yang lewat 1 juta tayangan (burger 1,2 juta, kiwi 3,2 juta, jeruk nipis 15 juta), dan jeruk nipis itu justru percobaan ke-17. Pesannya jelas: jangan berhenti sebelum belasan percobaan. Artikel #1 mendukung hal yang sama dari arah lain, karena Short yang macet di 1.836 tayangan naik ke 5.333 setelah ada Short lain yang meledak.",
+      "rujukan": [2, 1]
+    },
+    {
+      "label": "Alat",
+      "judul": "Skill video gratis berlomba menjadi semakin pendek dan semakin lokal",
+      "isi": "make-the-film dari @Jimosax (#3) hanya 57 baris dan diklaim cukup untuk film pendek tanpa model video maupun Blender, dengan 387 suka dan 20K tayangan. animate dari cth9191 (#4) menawarkan 7 gaya dan dirender di komputer sendiri; seorang pembalas menjelaskan alat ini menggambar setiap frame dengan kode lalu merender lewat Chromium headless dan ffmpeg, serta mewajibkan persetujuan tabel ketukan, frame gaya, dan storyboard dulu. Cara kerja itu sama dengan skill video-tipografi-suara dan canvas-film-studio milik Anda, jadi nilai jualnya ada pada konten dan gaya, bukan pada mesin.",
+      "rujukan": [3, 4]
+    },
+    {
+      "label": "Tren",
+      "judul": "Animasi berlapis menggantikan generator video untuk cerita rakyat",
+      "isi": "#8 dari @AveryRunsAI mengangkat kreator Jepang yang membuat klip anime Momotaro tanpa model video: lapisan cel statis dari Codex, panggung 3D Three.js, lalu api, riak air, dan tempo diatur Claude Code. Keunggulannya, langit cerah bisa diganti salju atau jeda air 0,2 detik diubah dengan satu baris kode tanpa mengulang seluruh klip. Engagement-nya masih kecil (6 suka, 529 tayangan), tetapi idenya cocok untuk cerita rakyat Nusantara seperti Malin Kundang atau Hang Tuah dalam versi edukasi.",
+      "rujukan": [8]
+    },
+    {
+      "label": "Permintaan",
+      "judul": "Maskot dan animasi onboarding jadi pembeda aplikasi berbayar",
+      "isi": "@cesaralvarezll (#7, 1,5K tayangan dalam satu jam) membedah aplikasi bayi yang diklaim menghasilkan 1 juta dolar per bulan dengan maskot lucu, suara dan animasi di onboarding, lalu paywall keras mingguan atau 6 bulanan. Di postingan sebelumnya ia menyebut aplikasi tutor AI 200 ribu dolar per bulan dengan pola yang sama: profil dibangun lewat percakapan dengan maskot. Angka pendapatan ini tidak bisa saya cek, tetapi pola onboarding-nya relevan untuk app Bidan Virda Care dan game Clawd yang sudah punya maskot.",
+      "rujukan": [7]
+    }
+  ],
+  "sorotan": [
+    {
+      "jenis": "Artikel",
+      "nama": "De 1.800 a 2,3 milhões de views em 21 dias (artikel @CelticMatheus)",
+      "url": "https://x.com/CelticMatheus/status/2127073056484905020",
+      "dari": [1],
+      "apa": "Artikel berbahasa Portugis sekitar 7 menit baca tentang kanal Shorts 100% AI \"Vida de Bloco\" yang mulai 8 November, kini 15.084 pelanggan dan 2,3 juta tayangan di bulan November. Isinya 10 kebiasaan dalam 3 tahap. Sebelum posting: frame pertama berupa wajah yang sedang bereaksi dengan judul di atasnya (retensi naik dari 63,8% ke 82,2%), dan ajakan komentar satu kata menggantikan ajakan subscribe. Saat posting: judul maksimal 50 karakter tanpa tagar, sampul dibuat sendiri dengan wajah yang selalu sama, deskripsi dan tag hanya untuk Short tutorial (82% tayangan tutorial datang dari pencarian, sedangkan Short cerita 146 ribu dari 151.969 tayangan awal datang dari feed), video terkait diarahkan ke video panjang, label konten AI dijawab jujur, dan dijadwalkan selalu pukul 08.00. Sesudah posting: cek persentase penonton bertahan (target 75%), durasi rata-rata, dan detik kurva retensi jatuh; jangan hapus Short yang macet. Di akhir artikel ia menjual komunitas berbayar berisi skill Claude.",
+      "kenapa": "Ini daftar periksa paling konkret yang muncul sejauh ini, dengan angka dari YouTube Studio, bukan teori. Beberapa poin sudah Anda jalankan (cover judul pembuka, Komen TOOLS), tetapi tiga hal belum: sampul seragam untuk tab Shorts, jadwal tetap, dan pembacaan kurva retensi per detik untuk mencari titik jatuh.",
+      "untuk_anda": "Jadikan bagian 48 jam sebagai lembar kerja tetap setelah setiap video cikgu: catat persentase bertahan, durasi rata-rata, dan detik jatuhnya kurva di satu tabel. Bandingkan juga Short cerita (cikgu tertidur, kenapa masih cikgu) dengan Short tutorial (Prompt Generator) untuk melihat apakah pola feed lawan pencarian berlaku di akun Anda.",
+      "tautan": [
+        {"label": "Postingan artikel", "url": "https://x.com/CelticMatheus/status/2127073056484905020"}
+      ]
+    },
+    {
+      "jenis": "Repo",
+      "nama": "make-the-film (JamesDimachkie)",
+      "url": "https://x.com/Jimosax/status/2127275816841310270",
+      "dari": [3],
+      "apa": "Skill agen open-source sepanjang 57 baris untuk membuat film pendek dan motion graphics murni dengan kode, tanpa model video dan tanpa Blender. Dipasang dengan satu perintah \"npx skills add JamesDimachkie/make-the-film\" dan disebut jalan di Claude Code, Codex, Cursor, dan Gemini CLI. Penulisnya menjelaskan film 2D dan piksel cukup memakai CPU, sedangkan shader 3D seperti contoh videonya butuh GPU kuat dan effort maksimal. Skill ini tidak membersihkan file render sisa; seorang pembalas mencatat render kode bisa meninggalkan sekitar 1 GB per percobaan.",
+      "kenapa": "Ukurannya yang hanya 57 baris membuatnya mudah dibaca habis dan dibandingkan dengan skill video-tipografi-suara atau canvas-film-studio Anda yang jauh lebih panjang. Kalau hasil 57 baris sudah sebagus contohnya, itu petunjuk bagian mana dari skill Anda yang sebenarnya penting.",
+      "untuk_anda": "Baca isinya, lalu uji dengan satu brief yang sama yang pernah Anda pakai untuk video cikgu. Bandingkan hasilnya dengan skill Anda, dan tambahkan langkah hapus folder frame sementara ke skill Anda sendiri karena masalah 1 GB itu juga berlaku untuk render Anda.",
+      "tautan": [
+        {"label": "GitHub make-the-film", "url": "https://github.com/JamesDimachkie/make-the-film"}
+      ]
+    },
+    {
+      "jenis": "Repo",
+      "nama": "animate (cth9191)",
+      "url": "https://x.com/RoundtableSpace/status/2127390942357291100",
+      "dari": [4],
+      "apa": "Skill Claude Code gratis untuk animasi prosedural dalam berbagai gaya dalam satu file, dipromosikan dengan 7 gaya video pendek yang dirender di komputer sendiri. Menurut balasan @victor_explore, skill ini menggambar semua frame dengan kode, merender lewat Chromium headless dan ffmpeg, membutuhkan Node 18 ke atas, Playwright, dan ffmpeg, serta memaksa pengguna menyetujui tabel ketukan, frame gaya, dan storyboard sebelum render.",
+      "kenapa": "Alur persetujuan bertahap (ketukan, frame gaya, storyboard) sama dengan gerbang persetujuan di skill studio-video-edukasi yang Anda jual. Artinya pasar mulai menerima alur ini sebagai standar, dan pembeli skill Anda akan membandingkan dengan alat gratis seperti ini.",
+      "untuk_anda": "Pasang dan lihat 7 gayanya. Kalau ada gaya yang belum ada di Prompt Generator Video (saat ini 49 gaya), tulis versi prompt Anda sendiri dengan contoh BM/ID. Di halaman jualan skill, tonjolkan yang tidak dimiliki alat gratis: bahasa Melayu/Indonesia, suara Daud, takarir dwibahasa, dan topik cikgu.",
+      "tautan": [
+        {"label": "GitHub animate", "url": "https://github.com/cth9191/animate"}
+      ]
+    },
+    {
+      "jenis": "Kumpulan repo",
+      "nama": "15 repo untuk animator Fable 5.2 dan Opus 5.5 (daftar @anstapnever)",
+      "url": "https://x.com/anstapnever/status/2127379809265488234",
+      "dari": [5],
+      "apa": "Daftar yang disusun mengikuti alur ide, bentuk, gerak, poles, dan ekspor: Excalidraw dan Rough.js untuk gaya sketsa tangan, ui-ux-pro-max (80 tampilan dengan warna dan huruf yang serasi), Magic UI untuk komponen UI beranimasi, Three.js, Blender MCP, Manim untuk matematika bergaya 3Blue1Brown, GSAP untuk tempo, huashu-motion untuk video launch dengan musiknya sendiri, Taste Skill dan Impeccable untuk menilai selera dan mencari cacat, Remotion Skills, HyperFrames, Remotion, dan FFmpeg. Disertai artikel panduan motion design dengan Fable 5.2 dari 15 November.",
+      "kenapa": "Sebagian besar sudah Anda pakai (Remotion, HyperFrames, Three.js), jadi yang baru adalah Rough.js, Manim, Taste Skill, dan Impeccable. Manim paling relevan untuk konten matematika dan game Clawd, sedangkan Rough.js cocok untuk gaya papan tulis guru.",
+      "untuk_anda": "Uji Manim untuk satu video pendek materi pecahan atau persamaan, dan Rough.js untuk satu adegan papan tulis di video cikgu. Taste Skill dan Impeccable bisa dicoba sebagai langkah kritik sebelum render. Tautan beberapa repo terpotong oleh X, jadi gunakan pencarian GitHub untuk yang tidak tertulis lengkap.",
+      "tautan": [
+        {"label": "Three.js", "url": "https://github.com/mrdoob/three.js"},
+        {"label": "GSAP", "url": "https://github.com/greensock/GSAP"},
+        {"label": "FFmpeg", "url": "https://github.com/FFmpeg/FFmpeg"},
+        {"label": "Cari Manim", "url": "https://github.com/search?q=manim&type=repositories"},
+        {"label": "Cari Rough.js", "url": "https://github.com/search?q=roughjs&type=repositories"},
+        {"label": "Cari Taste Skill", "url": "https://github.com/search?q=taste-skill&type=repositories"},
+        {"label": "Cari Impeccable", "url": "https://github.com/search?q=impeccable%20pbakaus&type=repositories"}
+      ]
+    },
+    {
+      "jenis": "Alat",
+      "nama": "Prompt ring carousel (@treyscalez)",
+      "url": "https://x.com/treyscalez/status/2127349747153297619",
+      "dari": [6],
+      "apa": "Prompt lengkap untuk Opus 5.5 yang mengubah 4 sampai 10 gambar menjadi kartu persegi bersudut bulat yang tersusun melingkar seperti bianglala, dimiringkan dalam perspektif 3D, dengan tiga putaran cepat ber-motion blur yang diselingi gerak tenang. Prompt dibagi ke blok inputs (MP4 1080x1350, 30 fps, sekitar 9 detik, latar abu-abu #D9DDE2), direction, structure (jadwal per detik dari 0,0 sampai 9,0), dan build (Python, OpenCV, NumPy, frame dialirkan langsung ke ffmpeg dengan crf 17, kartu 380 px, bayangan blur 18 px, kurva power 5 in-out, kemiringan kartu maksimal 14 derajat).",
+      "kenapa": "Struktur prompt ini adalah contoh yang baik untuk Prompt Generator Video: angka pasti, jadwal per detik, dan aturan teknis, sehingga hasilnya bisa diulang. Formatnya 4:5, cocok untuk feed IG.",
+      "untuk_anda": "Tambahkan sebagai gaya ke-50 di Prompt Generator Video dengan contoh BM/ID, misalnya ring berisi tangkapan layar 8 game Clawd atau 6 testimoni Bidan Virda. Pakai juga untuk pembuka video promo Masterclass AI.",
+      "tautan": [
+        {"label": "Postingan dengan prompt", "url": "https://x.com/treyscalez/status/2127349747153297619"}
+      ]
+    }
+  ],
+  "aksi": [
+    {
+      "judul": "Pasang daftar periksa 48 jam untuk setiap Short cikgu",
+      "langkah": "Buat satu tabel sederhana (spreadsheet atau catatan) dengan kolom: judul, tanggal, persentase bertahan, durasi rata-rata, detik kurva retensi jatuh, jumlah komentar kata kunci. Isi untuk 5 video cikgu terakhir hari ini dari YouTube Studio atau statistik TikTok/IG. Cari pola: apakah ada titik jatuh yang selalu muncul di detik yang sama, misalnya saat kartu judul atau CTA muncul di tengah.",
+      "produk": "Konten cikgu · sistem Komen TOOLS",
+      "usaha": "1 jam"
+    },
+    {
+      "judul": "Seri \"1 benda, 100 potongan\" untuk materi pecahan",
+      "langkah": "Ambil pola #2: satu objek dipotong berulang kali. Buat versi edukasi dengan three.js atau Canvas: buah dipotong menjadi 2, 4, 8, lalu 100 bagian dengan angka pecahan muncul di tiap potongan, ditutup \"Komen VIDEO\". Rencanakan minimal 15 objek (durian, roti canai, martabak, kek lapis) dan jangan menilai format ini sebelum percobaan ke-15.",
+      "produk": "Konten guru/cikgu · game Clawd",
+      "usaha": "Setengah hari untuk templat, 30 menit per episode"
+    },
+    {
+      "judul": "Tambah gaya ring carousel ke Prompt Generator Video",
+      "langkah": "Salin struktur prompt @treyscalez (inputs, direction, structure, build), terjemahkan ke BM dan ID, lalu uji dengan 8 tangkapan layar game Clawd. Kalau hasilnya rapi, masukkan sebagai gaya baru di generator.edugamelabs.com/prompt-video dan gunakan video hasilnya sebagai materi promosi gaya ke-50.",
+      "produk": "Prompt Generator Video",
+      "usaha": "2 jam"
+    },
+    {
+      "judul": "Uji make-the-film dan animate terhadap skill Anda",
+      "langkah": "Pasang make-the-film dengan npx skills add JamesDimachkie/make-the-film dan animate dari GitHub cth9191, lalu beri keduanya brief yang sama (misalnya 20 detik \"cikgu tertidur di meja\"). Bandingkan hasil dengan skill studio-video-edukasi Anda dari segi waktu, kualitas, dan bahasa. Catat tiga keunggulan skill Anda untuk halaman jualan, dan pinjam ide langkah pembersihan file render.",
+      "produk": "Skill studio-video-edukasi · Masterclass AI",
+      "usaha": "2 jam"
+    }
+  ],
+  "postingan": [
+    {
+      "no": 1,
+      "penulis": "CelticMatheus",
+      "nama": "Matheus Celtic",
+      "url": "https://x.com/CelticMatheus/status/2127073056484905020",
+      "tanggal": "2026-11-29T23:45:00+07:00",
+      "tanggal_label": "29 Nov, sekitar 23.45",
+      "statistik": "43 · 98 · 1,7K · 309K",
+      "ringkasan": "Kreator Brasil ini menulis artikel tentang kanal Shorts 100% AI miliknya yang tiga video pertamanya macet di 1.800 tayangan, lalu mencapai 2,3 juta tayangan dalam 21 hari. Ia membagikan 10 kebiasaan sebelum, saat, dan 48 jam sesudah posting, lengkap dengan angka retensi dari YouTube Studio, lalu menutup dengan tawaran komunitas berbayar berisi skill Claude.",
+      "teks": "(diterjemahkan dari bahasa Portugis) My first 3 Shorts got stuck at 1,800 views.\n\n21 days later, the channel had 2.3 million.\n\nSame AI. What changed was the way I posted.\n\nThe step-by-step is in this article 👇\nArticle\nDe 1.800 a 2,3 milhões de views em 21 dias: o jeito certo de postar Shorts com IA no Youtube"
+    },
+    {
+      "no": 2,
+      "penulis": "theoardley",
+      "nama": "Theo",
+      "url": "https://x.com/theoardley/status/2127394799976108158",
+      "tanggal": "2026-11-30T20:30:00+07:00",
+      "tanggal_label": "30 Nov, sekitar 20.30",
+      "statistik": "5 · 245 (data baru, tayangan belum tampil)",
+      "ringkasan": "Theo membedah kanal YouTube yang membuat Short animasi benda dipotong 1.000 kali untuk 33 objek dalam 24 hari. Hanya tiga yang lewat 1 juta tayangan, dan jeruk nipis yang mencapai 15 juta adalah percobaan ke-17. Ia menyarankan mencoba variasi serupa dan tidak berhenti sebelum percobaan ke-17.",
+      "teks": "15M views on a YouTube Short: an animated lime getting cut 1,000 times\n\nthe channel made that SAME Short with 33 things in 24 days. ONLY 3 passed 1M:\n\n-> burger 1.2M\n-> kiwi 3.2M\n-> lime 15M\n\nthe lime was number 17\n\n3 weeks in it tried 10,000 cuts. the first one, a turkey: 1.6M\n\ntry: 30 things vs 1,000 hammer hits (or vs a 100-floor drop). don't stop before 17\n\nsave it for the next format u test"
+    },
+    {
+      "no": 3,
+      "penulis": "Jimosax",
+      "nama": "James",
+      "url": "https://x.com/Jimosax/status/2127275816841310270",
+      "tanggal": "2026-11-30T12:37:00+07:00",
+      "tanggal_label": "30 Nov, 12.37",
+      "statistik": "48 · 21 · 387 · 20K",
+      "ringkasan": "James merilis make-the-film sebagai open source, yaitu skill 57 baris untuk membuat film pendek murni dengan kode tanpa model video dan tanpa Blender. Di balasannya ia memberi perintah pasang satu baris dan menjelaskan film 2D cukup dengan CPU, sedangkan shader 3D butuh GPU kuat.",
+      "teks": "Creativity has been democratized. Fable 5.2 + make-the-film made the video below.\n\nmake-the-film is now open source: a 57 line skill for making short films from scratch in pure code (No video models, no Blender).\n\nGive your coding agent a few sentences and let it handle the rest."
+    },
+    {
+      "no": 4,
+      "penulis": "RoundtableSpace",
+      "nama": "0xMarioNawfal",
+      "url": "https://x.com/RoundtableSpace/status/2127390942357291100",
+      "tanggal": "2026-11-30T20:15:00+07:00",
+      "tanggal_label": "30 Nov, 20.15",
+      "statistik": "7 · 3 · 15 · 20K",
+      "ringkasan": "Akun ini mempromosikan animate, skill Claude Code gratis dari cth9191 yang membuat video animasi pendek dalam 7 gaya dan dirender di komputer sendiri. Balasan teratas menjelaskan alat ini bukan model video, melainkan menggambar frame dengan kode dan merender lewat Chromium headless serta ffmpeg.",
+      "teks": "Stop paying for AI video subscriptions.\n\nanimate is a free Claude Code skill that makes short animated videos in 7 styles, rendered on your own PC.\n\n→ Install the skill\n→ Describe the video you want\n→ Claude Code builds and renders it locally\nGitHub - cth9191/animate: Procedural animation in any style for Claude Code: short single-file..."
+    },
+    {
+      "no": 5,
+      "penulis": "anstapnever",
+      "nama": "anstap",
+      "url": "https://x.com/anstapnever/status/2127379809265488234",
+      "tanggal": "2026-11-30T19:30:00+07:00",
+      "tanggal_label": "30 Nov, 19.30",
+      "statistik": "1 · 26 · 27 · 776",
+      "ringkasan": "Anstap membagikan 15 repo GitHub untuk animator yang memakai Fable 5.2 dan Opus 5.5, disusun dari sketsa, bentuk, gerak, poles, sampai ekspor. Daftarnya mencakup Excalidraw, Rough.js, Manim, GSAP, Remotion, HyperFrames, dan FFmpeg, disertai artikel panduan motion design untuk pemula.",
+      "teks": "I won't promise you Pixar in one prompt. I'll show you the 15 GitHub repos that get you 90% there\n\nthis is f*cking gold for every Fable 5.2 and Opus 5.5 animator\n\nMotion. Math. Launches. UI. Taste. Render.\n\nExcalidraw → quick hand-drawn sketches your agent builds on\nRough.js → every line looks drawn by hand\nui-ux-pro-max → 80 looks, with colors and fonts that actually match\nMagic UI → animated UI pieces, ready to paste\nThree.js → 3D scenes that run in any browser tab\nBlender MCP → your idea, built as a real Blender scene\nManim → math that moves like 3Blue1Brown\nGSAP → smooth timing for every moving part\nhuashu-motion → launch videos with their own music\nTaste Skill → your agent finally knows what looks good\nImpeccable → a sharp eye that catches every flaw\nRemotion Skills → video craft, taught straight to your agent\nHyperFrames → write a web page, export a video\nRemotion → build a video like you build a website\nFFmpeg → turns it all into one clean MP4\n\nIdea → shape → motion → polish → export."
+    },
+    {
+      "no": 6,
+      "penulis": "treyscalez",
+      "nama": "trey",
+      "url": "https://x.com/treyscalez/status/2127349747153297619",
+      "tanggal": "2026-11-30T18:05:00+07:00",
+      "tanggal_label": "30 Nov, sekitar 18.05",
+      "statistik": "6 · 4 · 19 · 770",
+      "ringkasan": "Trey membuat efek ring carousel untuk video launch SaaS dengan Opus 5.5 murni dari kode dan membagikan prompt lengkapnya. Prompt itu mengatur ukuran, jadwal per detik, kurva easing, dan cara render dengan Python, OpenCV, dan ffmpeg.",
+      "teks": "this carousel effect fits really good with saas launch videos\n\ni made this one with opus 5.5 completely with code\n\nu can add the images u want for the effect, at least 4 to 10 images \n\nu can also fix the timing and add an object u want the effect to be circulating \n\nhere's the prompt ->\n<inputs>\n- My images: the 4 to 10 images I attach to this chat. Use every one, in the order I attach them.\n- Output: one MP4, 1080x1350 (4:5), 30 fps, about 9 seconds, no sound.\n- Background: flat light grey (#D9DDE2) unless I name another color.\n</inputs>\n<direction>\nMake a \"ring carousel\" motion graphic using only code. No After Effects, no AI video tools, no stock footage. ..."
+    },
+    {
+      "no": 7,
+      "penulis": "cesaralvarezll",
+      "nama": "César Álvarez",
+      "url": "https://x.com/cesaralvarezll/status/2127377175963636017",
+      "tanggal": "2026-11-30T20:00:00+07:00",
+      "tanggal_label": "30 Nov, sekitar 20.00",
+      "statistik": "2 · 26 · 1,5K",
+      "ringkasan": "César membedah aplikasi bayi yang diklaim berpendapatan 1 juta dolar per bulan: onboarding dengan maskot lucu, suara, animasi, dan pengumpulan data bayi di awal, lalu paywall keras dengan paket mingguan atau 6 bulanan. Ia menyimpulkan maskot yang mudah diingat dan paywall keras sama-sama menaikkan konversi.",
+      "teks": "This baby app is making  $1M MRR with a hard paywall:\n\nOnboarding\n- Cute mascot\n- Engaging sounds and animations\n- Collects key baby data upfront\n\nPaywall\n- Hard paywall\n- Two subscription options: weekly or 6 months\n- Weekly plan offers: 1 week free trial or 50% off the first week\n\nThis app combines two things that increase conversion: a memorable mascot and a hard paywall"
+    },
+    {
+      "no": 8,
+      "penulis": "AveryRunsAI",
+      "nama": "Avery",
+      "url": "https://x.com/AveryRunsAI/status/2127394660364485078",
+      "tanggal": "2026-11-30T20:29:00+07:00",
+      "tanggal_label": "30 Nov, 20.29",
+      "statistik": "1 · 1 · 6 · 529",
+      "ringkasan": "Avery mengangkat kreator Jepang yang membuat klip anime Momotaro tanpa model video, memakai lapisan cel statis dari Codex, adegan 3D Three.js, serta api, riak air, dan tempo yang diatur Claude Code. Karena semuanya kode, detail kecil seperti cuaca atau jeda air bisa diubah tanpa membuat ulang seluruh klip.",
+      "teks": "The most frustrating part of video generation with AI is when you finally nail a character's motion,\n\nBut want to change the background or a small detail and have to reroll the whole clip.\n\n🤯A Japanese creator built an entire Momotaro anime clip with zero video-gen model.\n\nHe used static cel layers from Codex, a 3D scene in Three.js, and code-driven fire, ripples, and timing via Claude Code.\n\nyou can easily Swap sunny skies for snow, toggle off the demon while the cave fire keeps burning, or tweak a 0.2s water delay with one line of code."
+    },
+    {
+      "no": 9,
+      "penulis": "thecreativesys",
+      "nama": "The Creative System",
+      "url": "https://x.com/thecreativesys/status/2127379619154423917",
+      "tanggal": "2026-11-30T19:30:00+07:00",
+      "tanggal_label": "30 Nov, 19.30",
+      "statistik": "2 · 4 · 322",
+      "ringkasan": "Akun berbahasa Prancis ini membagikan prompt gratis untuk Claude yang mengubah kisah nyata, legenda, atau pertanyaan \"bagaimana jika\" menjadi video adegan per adegan, dan diklaim bisa jalan di komputer berdaya rendah. Video aslinya disebut mencapai 1,7 juta tayangan; angka ini belum bisa dicek.",
+      "teks": "(diterjemahkan dari bahasa Prancis) This kind of video is going to blow up on YouTube, and the prompt is free—all you have to do is open Claude 🥵\n\nYou give it a true story, a legend, or a “what if,” the length, and your voice, and it gives you the video scene by scene\n\nThe prompt is designed to run even on a low-powered PC, so you don’t need to pay for an AI video subscription\n\nThe original video has 1.7 MILLION views, so imagine making one a day and seeing what takes off"
+    },
+    {
+      "no": 10,
+      "penulis": "ahmedgagan11",
+      "nama": "Ahmed Gagan",
+      "url": "https://x.com/ahmedgagan11/status/2126986174711697730",
+      "tanggal": "2026-11-29T17:26:00+07:00",
+      "tanggal_label": "29 Nov, 17.26",
+      "statistik": "12 · 14 · 195 · 12,7K",
+      "ringkasan": "Ahmed mengklaim satu kanal faceless mencapai 28 ribu pelanggan dalam 14 video dengan satu skill Claude dan biaya 2 dolar per Short. Di balasannya ia menjual skill \"AI Story Shorts\" lewat Gumroad; seorang pembalas menantang bukti hasilnya, dan klaim itu belum bisa dicek.",
+      "teks": "This YT video format is a GOLDMINE 🤯\n\nA channel using the same pipeline reached 28k subscribers in just 14 videos and is farming MILLIONS OF VIEWS 👀\n\nAll this from just a single claude skill and each short costs just $2 💀\n\nIf you're not doing faceless content creation in 2027, you're NGMI."
+    }
+  ]
+}
