@@ -1,0 +1,233 @@
+{
+ "id": "2026-12-01-0406-x",
+ "waktu": "2026-12-01T04:06:00+07:00",
+ "sumber": "X",
+ "kueri": "Timeline For you (di-scroll lebih dalam, postingan yang sudah pernah masuk dilewati)",
+ "catatan_sumber": "31 postingan terkumpul dari timeline @AuzanHasfi; 4 iklan dilewati dan 12 postingan yang sudah masuk run sebelumnya dibuang, sehingga tersisa 15 kandidat baru. Dipilih 10 yang paling relevan; postingan CloakBrowser (alat untuk menembus anti-bot), video motor, dan dua postingan gaya video yang terlalu mirip dibuang. Tujuh postingan dibuka satu per satu untuk membaca teks lengkap, termasuk artikel anatomi @Nyxera0x dan dua prompt video yang panjang.",
+ "ringkas": "Prompt video gratis kini tidak lagi sekadar “gaya”, tapi sudah berbentuk alur kerja lengkap dengan gerbang persetujuan, daftar alat gratis, dan aturan anti-jiplak, dan itulah yang membuat orang menyimpan dan membagikannya.",
+ "pembuka": [
+  "Benang merah jam ini: kreator yang paling ramai bukan yang memamerkan hasil, melainkan yang membagikan prompt panjang berbentuk “sutradara”. Prompt @fuckscales (kanal sejarah faceless yang diklaim 8 juta tayangan dari 12 Shorts) dan prompt @caesarscales (motion cutout, 508 simpanan) sama-sama memaksa Claude bertanya dulu, berhenti di tiap tahap untuk minta persetujuan, lalu baru merender. Di sisi lain, @lb1800 membedah rumus video stickman viral sampai ke angka: hook 2–3 detik, 16–18 shot, 165–175 kata per menit. Penonton sudah ingin resep yang bisa diulang, bukan sekadar kagum.",
+  "Tiga hal yang paling layak Anda ambil. Pertama, pola prompt bertahap (naskah → lembar desain → contact sheet → render) cocok dijadikan gaya baru di Prompt Generator Video, karena Anda sendiri sudah bekerja dengan cara ini. Kedua, skill anatomi @Nyxera0x dan aplikasi mobil 32 pelajaran @DilumSanjaya membuktikan bahwa “halaman yang bisa dimainkan” untuk sains laku di X; ini satu jalur dengan BrainEye dan BioLab Anda. Ketiga, CapCut resmi masuk ChatGPT sebagai plugin (65,6 ribu tayangan dalam 2 jam), tanda bahwa video lewat percakapan mulai jadi arus utama, jadi keunggulan Anda harus di cerita dan konteks guru, bukan di alatnya."
+ ],
+ "skor_peluang": 8,
+ "insight": [
+  {
+   "label": "Format",
+   "judul": "Prompt video gratis berubah jadi “sutradara” dengan gerbang persetujuan",
+   "isi": "Prompt #1 meminta Claude berhenti tiga kali untuk minta “ya” (naskah + 3 judul, lembar desain tokoh dan palet, lalu shot list dengan contact sheet bernomor), dan #2 menolak membuat apa pun sebelum naskah dan beat list per detik disetujui. Dua postingan ini mendapat 791 dan 336 suka, serta 508 simpanan untuk #2, lebih banyak dari jumlah sukanya. Simpanan yang melebihi suka berarti orang berniat memakainya, bukan cuma menonton. Ini persis prinsip “cek contact sheet sebelum render” yang sudah Anda pakai, tapi belum Anda tuliskan sebagai prompt jualan.",
+   "rujukan": [1, 2]
+  },
+  {
+   "label": "Copywriting",
+   "judul": "Rumus video stickman dibedah sampai ke angka",
+   "isi": "#3 menunjukkan agen menonton dua video viral (62 dan 66 detik) lalu menulis rumusnya: hook di 2–3 detik pertama tanpa pembukaan, pola “You see…” lalu taruhan dinaikkan, satu pertanyaan sindiran di tengah, twist, dan lelucon kering di akhir tanpa ajakan follow. Tempo narasinya 165–175 kata per menit dengan 16–18 shot, satu shot tiap 2–4 detik. Postingan ini dapat 65 balasan dan 28 ribu tayangan. Untuk Anda, angka ini berguna sebagai pembanding: explainer cikgu Anda sengaja dibuat ~150 kata per menit, jadi video faceless “fakta unik” bisa jadi jalur kedua yang lebih cepat.",
+   "rujukan": [3]
+  },
+  {
+   "label": "Peluang",
+   "judul": "Halaman sains yang bisa dimainkan mendapat perhatian lebih dari sekadar video",
+   "isi": "#5 adalah aplikasi untuk menjelajahi sistem mobil, 32 pelajaran dalam 21 bahasa, dan mendapat 412 suka serta 53 repost dari 13 ribu tayangan. #4 mengemas alur anatomi dalam satu skill Claude: otot dipotong, sendi bisa digeser dengan slider, dan sudut serta tuas dibaca langsung dari gambar, dengan biaya sekitar $3 per gerakan. Keduanya bukan video, melainkan halaman interaktif yang juga jalan di HP. Ini satu kelas dengan BrainEye dan BioLab Anda, dan menunjukkan bahwa versi multi-bahasa (21 bahasa di #5) jadi nilai jual tersendiri.",
+   "rujukan": [4, 5]
+  },
+  {
+   "label": "Tren",
+   "judul": "Video lewat percakapan masuk arus utama, CapCut kini plugin ChatGPT",
+   "isi": "#7 dari akun resmi CapCut mengumumkan plugin di ChatGPT untuk membuat video dengan AI, mengedit sambil mengobrol, dan memakai pustaka templat CapCut; baru tersedia di Amerika Serikat. Dalam sekitar 2 jam postingan ini mendapat 735 suka dan 65,6 ribu tayangan. Artinya, orang awam sebentar lagi bisa membuat video template tanpa belajar apa pun. Nilai Anda bukan lagi “bisa bikin video pakai AI”, tetapi konten dan gaya yang sudah disesuaikan untuk guru Indonesia dan Malaysia, yang tidak ada di templat umum.",
+   "rujukan": [7]
+  },
+  {
+   "label": "Format",
+   "judul": "Game cerita yang tenang dan buku pop-up jadi tontonan yang menyenangkan",
+   "isi": "#6 membuat game buku cerita 2D bergaya lukisan tangan tentang anak dan anjingnya dalam 5 jam, dengan 11 bab baru di Machu Picchu, Taj Mahal, Tembok Besar, dan piramida; klaimnya sudah dimainkan lebih dari 9.500 orang (belum bisa dicek). #9 membuat buku pop-up Si Tudung Merah 30 detik dari satu prompt dan mendapat 244 suka serta 238 simpanan. Keduanya menjual rasa tenang dan hangat, bukan aksi. Untuk anak SD, format “jalan-jalan ke tempat terkenal sambil belajar” bisa jadi game Clawd yang berbeda dari koleksi Anda yang kebanyakan berisi tantangan dan bos.",
+   "rujukan": [6, 9]
+  }
+ ],
+ "sorotan": [
+  {
+   "jenis": "Alat",
+   "nama": "Skill anatomi Claude Code (@Nyxera0x)",
+   "url": "https://x.com/Nyxera0x/status/2127409127081087229",
+   "dari": [4],
+   "apa": "Skill Claude Code gratis yang dipasang dengan perintah npx skills add Nyxera0x/anatomy -g -a claude-code, lalu dipanggil dengan /anatomy. Alurnya enam bagian per gerakan: dua gambar sendi yang dipotong memanjang (pose awal dan akhir), video 10 detik dari satu pose ke pose lain, pelacakan dua tulang per frame untuk membaca sudut sendi, tuas otot, dan pemendekan otot, film 30 detik 1080x1350 dengan bab, label yang mengetik sendiri, dan kursor yang mengklik, halaman interaktif yang jalan di HP, serta suara di setiap kejadian. Sudah ada tiga gerakan: biceps curl, push-up, dan calf raise. Biayanya sekitar $3 per gerakan untuk model gambar dan video.",
+   "kenapa": "Ini gabungan dua hal yang sudah Anda kuasai: video explainer dari kode dan halaman sains interaktif (BrainEye 3D Vision Lab, BioLab). Bedanya, angka di sini dibaca dari gambar, bukan ditulis tangan, jadi terasa lebih ilmiah. Tiga aturannya juga berguna: pilih satu sendi dengan gerakan besar (60 derajat atau lebih), hindari wajah karena terlihat seram, dan seluruh frame harus spesimen.",
+   "untuk_anda": "Pelajari struktur artikelnya, lalu buat versi tanpa model gambar berbayar: otot mata (rektus dan oblik) untuk BrainEye memakai three.js yang sudah ada, dengan slider arah pandang dan label BM/EN. Jadikan satu video 30 detik + halaman yang bisa dimainkan, lalu CTA Komen TOOLS.",
+   "tautan": [
+    {"label": "Cari repo anatomy di GitHub", "url": "https://github.com/search?q=Nyxera0x%20anatomy&type=repositories"}
+   ]
+  },
+  {
+   "jenis": "Alat",
+   "nama": "Prompt motion cutout explainer gratis (@caesarscales)",
+   "url": "https://x.com/caesarscales/status/2127072330312823166",
+   "dari": [2],
+   "apa": "Prompt panjang untuk Claude yang membuat Short vertikal 1080x1920, 60 fps, 20–40 detik bergaya “motion cutout”: potongan foto asli yang memantul ke halaman berwarna datar, takarir per kata, label tebal dan angka besar, serta kamera yang terus bergerak. Prompt ini dimulai dengan menawarkan 3 ide cerita bisnis atau teknologi (pemain lama yang berkuasa, langkah tak terduga, pemenang yang berbalik), memilih suara gratis Kokoro di CPU atau ElevenLabs dengan konfirmasi biaya, lalu memakai alat gratis: Node, Remotion, Python, rembg untuk memotong foto, faster-whisper untuk waktu kata, foto Unsplash/Pexels, musik Pixabay, dan SFX Mixkit. Ada juga catatan teknis: kata harus muncul 1–2 frame sebelum diucapkan, dan pratinjau tanpa motion blur dulu karena render jadi lambat.",
+   "kenapa": "Hampir semua alatnya sudah ada di perkakas Anda, dan pilihan suara gratis Kokoro sejalan dengan aturan hemat kredit. Gaya ini juga mengisi celah di Prompt Generator Video: halaman datar berwarna dengan foto potongan cocok untuk topik berita pendidikan dan ekonomi Malaysia/Indonesia yang selama ini Anda buat dengan peta atau 3D.",
+   "untuk_anda": "Uji prompt ini dengan satu topik Anda (misalnya Petronas atau universiti ASEAN) memakai Kokoro, lalu bandingkan hasilnya dengan versi Daud. Kalau layak, tambahkan sebagai gaya ke-50 di Prompt Generator Video dengan contoh BM dan ID.",
+   "tautan": [
+    {"label": "rembg", "url": "https://github.com/danielgatis/rembg"},
+    {"label": "faster-whisper", "url": "https://github.com/SYSTRAN/faster-whisper"},
+    {"label": "Kokoro", "url": "https://github.com/hexgrad/kokoro"}
+   ]
+  },
+  {
+   "jenis": "Alat",
+   "nama": "Spark to Wheels, aplikasi belajar cara kerja mobil (@DilumSanjaya)",
+   "url": "https://x.com/DilumSanjaya/status/2127447088908931247",
+   "dari": [5],
+   "apa": "Aplikasi web yang mengajak pengguna menjelajahi teknik di balik bodi mobil, satu sistem dalam satu waktu. Isinya 32 pelajaran dan tersedia dalam 21 bahasa. Postingan pengumumannya mendapat 412 suka, 53 repost, dan 16 balasan dari 13 ribu tayangan.",
+   "kenapa": "Ini contoh nyata produk edukasi “satu topik, banyak pelajaran pendek, banyak bahasa” yang dibagikan orang. Polanya sama dengan app Anda (Belajar Mata, JawiKu, Grammo), tapi dengan topik yang menarik orang dewasa dan bukan hanya murid.",
+   "untuk_anda": "Buka aplikasinya dan catat struktur satu pelajaran (urutan penjelasan, interaksi, panjang teks). Pakai sebagai acuan saat menulis template “app pelajaran bertahap” di Prompt Generator, misalnya topik sistem tubuh untuk sains Tahun 4–6.",
+   "tautan": [
+    {"label": "Spark to Wheels", "url": "https://spark-to-wheels.vercel.app"}
+   ]
+  },
+  {
+   "jenis": "Alat",
+   "nama": "Plugin CapCut di ChatGPT",
+   "url": "https://x.com/capcutapp/status/2127465785681658295",
+   "dari": [7],
+   "apa": "Plugin resmi CapCut di direktori plugin ChatGPT Desktop. Pengguna bisa membuat video dengan AI, mengedit lewat percakapan, dan memakai pustaka templat serta aset CapCut, untuk iklan produk, explainer, atau video cepat dari templat. Setelah dipasang, plugin ini bisa dipakai di desktop, web, dan HP, tetapi saat ini baru tersedia di Amerika Serikat.",
+   "kenapa": "Penonton Anda (guru dan UMKM) sangat akrab dengan CapCut. Begitu plugin ini masuk Indonesia dan Malaysia, pertanyaan “mana yang lebih baik, CapCut di ChatGPT atau Claude Code?” akan muncul, dan Anda bisa jadi orang pertama yang menjawab dengan perbandingan jujur.",
+   "untuk_anda": "Simpan sebagai bahan konten perbandingan saat plugin sudah tersedia di wilayah Anda. Untuk sekarang, cukup satu postingan Threads singkat yang menjelaskan apa beda video templat dengan video yang digambar kode, tanpa mengklaim sudah mencobanya.",
+   "tautan": []
+  }
+ ],
+ "aksi": [
+  {
+   "judul": "Ubah alur kerja video Anda jadi prompt “sutradara” 3 gerbang",
+   "langkah": "Tulis satu prompt BM dan ID yang meniru struktur #1 dan #2 tapi untuk konten guru: Claude bertanya topik, durasi, dan suara; berhenti untuk persetujuan naskah + 3 judul; lalu lembar desain dan palet; lalu contact sheet bernomor; baru render. Masukkan aturan Anda sendiri (tempo 150 kata per menit, judul cover 0–3 detik, takarir tidak menutupi). Jadikan gaya baru di Prompt Generator Video dan bagikan versi pendeknya gratis di X dengan CTA Komen VIDEO.",
+   "produk": "Prompt Generator Video",
+   "usaha": "2–3 jam"
+  },
+  {
+   "judul": "Video faceless “fakta unik sekolah” memakai rumus stickman",
+   "langkah": "Pakai rumus #3: hook 2–3 detik tanpa pembukaan, “Rupanya…” untuk fakta, satu pertanyaan sindiran di tengah, twist, lelucon kering, tanpa ajakan follow. Pilih topik seperti “kenapa loceng sekolah berbunyi 2 kali” atau “asal-usul papan hitam”, 60 detik, 16 shot. Uji satu video di TikTok eduapp untuk melihat apakah tempo lebih cepat ini cocok dengan penonton Anda.",
+   "produk": "Konten guru/cikgu · Prompt Generator Video",
+   "usaha": "3–4 jam"
+  },
+  {
+   "judul": "Halaman otot mata interaktif untuk BrainEye",
+   "langkah": "Ambil pelajaran dari skill anatomi #4: satu sendi dengan gerakan besar, tanpa wajah, seluruh frame spesimen. Buat halaman three.js bola mata dengan enam otot, slider arah pandang, dan label BM/EN yang menyala saat ototnya menarik. Rekam 30 detik layar sebagai video 4:5 untuk IG dengan CTA Komen TOOLS.",
+   "produk": "BrainEye · Mentoring 1-on-1",
+   "usaha": "Setengah hari"
+  },
+  {
+   "judul": "Ide game Clawd yang tenang: keliling tempat terkenal Nusantara",
+   "langkah": "Terinspirasi #6, rancang satu game buku cerita tenang: Clawd berjalan dari Candi Borobudur ke Menara Kembar Petronas, setiap bab satu tempat dengan satu soal ringan dan satu fakta. Tulis brief satu halaman dulu dengan skill studio-game-web, lalu buat satu bab percobaan sebelum mengerjakan semuanya.",
+   "produk": "Game edukasi web (koleksi Clawd) · Prompt Generator",
+   "usaha": "1 hari untuk bab pertama"
+  }
+ ],
+ "postingan": [
+  {
+   "no": 1,
+   "penulis": "fuckscales",
+   "nama": "F*ck Scales",
+   "url": "https://x.com/fuckscales/status/2127430511857684982",
+   "tanggal": "2026-11-30T23:00:00+07:00",
+   "tanggal_label": "30 Nov, sekitar 23.00",
+   "statistik": "22 · 70 · 791 · 50K",
+   "ringkasan": "Akun ini mengklaim sebuah kanal sejarah faceless mendapat 8 juta tayangan dari 12 Shorts yang dibuat dengan Opus 5.5 (belum bisa dicek), lalu membagikan prompt untuk Claude Code. Prompt-nya membuat Short vertikal bergaya kartun cel tinta lama, semua digambar kode tanpa generator gambar, dengan tokoh orisinal dan tiga gerbang persetujuan sebelum render. Skill lengkapnya ditawarkan dengan syarat repost, suka, dan follow.",
+   "teks": "WHAT THE F*CK IS THIS?!\n\nThis Faceless AI History channel got 8M views from just 12 shorts.\n\nThe crazy part is. its all made from opus 5.5\n\ngive my prompt to your claude code and watch it cook\n\nthank me later and if you want full skill (rt + like and follow)\n\nThis format can be used for affiliate marketing as well.\n\n<role/>\nYou are my animation director and renderer inside Claude Code. Turn the story I choose into a vertical animated short that looks like an old hand-inked cartoon cel. Draw every character, prop, and set in code. Use no AI image or video generators, stock art, or photos. Design an original cast and new sets for every story. Historical caricatures are fine, but never depict a living person or copy a character from a reference or an existing channel.\n\n## Start here\n\nIn your first reply, ask me these questions together, then wait.\n\n1. What’s the story? ...\n2. How long should it be? Default to 60–90 seconds, or offer a 10-second test scene.\n3. How should we handle the voice? ...\n\n## Approval order\n\nStop for my explicit yes after each of these three deliverables.\n1. Script and three title options.\n2. A visual design sheet showing the cast, sets, and locked palette.\n3. The shot list and a numbered contact sheet with one representative still f..."
+  },
+  {
+   "no": 2,
+   "penulis": "caesarscales",
+   "nama": "caesar",
+   "url": "https://x.com/caesarscales/status/2127072330312823166",
+   "tanggal": "2026-11-29T23:08:00+07:00",
+   "tanggal_label": "29 Nov, 23.08",
+   "statistik": "20 · 30 · 336 · 18K",
+   "ringkasan": "Kreator ini membuat Short bergaya motion graphics hanya dengan Claude berlangganan $20 per bulan dan membagikan prompt-nya gratis. Gayanya “motion cutout”: foto asli dipotong lalu memantul ke halaman warna datar, takarir per kata, dan kamera yang terus bergerak, dengan suara gratis Kokoro serta alat gratis seperti Remotion, rembg, dan faster-whisper. Postingan ini disimpan 508 kali, lebih banyak dari jumlah sukanya.",
+   "teks": "i just created this motion graphics style short completely using claude ($20)\n\nthis style goes insanely viral but was very difficult to master as it took entire teams of motion designers to create these\n\nnow u can use claude and create hundreds of these videos for only $20 / mo\n\nas always im giving away the free prompt to recreate this style\n\nhere is the free prompt just paste it in claude to recreate it :\n\n<inputs>\nAsk me for my topic, or pitch 3.\n- A good one is a real business or tech shift told as a story: a big player that ruled for years, a move nobody expected, and a payoff that flips who is winning.\n...\nAsk which voice I want:\n- Free, the default: Kokoro, run locally on the CPU.\n- Optional upgrade: ElevenLabs with a stock library voice. Tell me the credit cost before you generate anything...\nTell me everything else is free: Node, Remotion, Python, rembg, faster-whisper, FFmpeg, Unsplash/Pexels photos, Pixabay music and Mixkit sound effects.\n</inputs>\n\n<direction>\nA 1080x1920, 60 fps, 20-40 s vertical Short in the style of fast \"motion cutout\" explainer Shorts: real photo cutouts springing onto clean flat colour pages, word-by-word captions, bold tags and slam numbers, and a camera that never stops moving.\n..."
+  },
+  {
+   "no": 3,
+   "penulis": "lb1800",
+   "nama": "吾日三省",
+   "url": "https://x.com/lb1800/status/2127223737233916312",
+   "tanggal": "2026-11-30T10:00:00+07:00",
+   "tanggal_label": "30 Nov, sekitar 10.00",
+   "statistik": "65 · 64 · 329 · 28K",
+   "ringkasan": "Kreator berbahasa Mandarin menunjukkan cara meniru video stickman viral dengan Fable 5.2 di YouArt Desktop: dua video acuan diseret ke kanvas, lalu agen menulis rumus lengkapnya. Rumusnya mencakup hook 2–3 detik, struktur “You see…” sampai twist dan lelucon kering, 16–18 shot, serta tempo 165–175 kata per menit. Hasilnya video 60 detik tanpa editor, animator, atau pengisi suara.",
+   "teks": "(diterjemahkan dari bahasa Mandarin) The stick-figure style is perfect for getting a YouTube channel off the ground. You can mass-produce videos with Fable 5.2 and recreate viral hits with YouArt Desktop. Just give it the videos you want to model yours on, and it can produce videos with the same look and feel.\n\nOn the left is the original viral video; on the right is my recreation. Both are 60-second vertical videos. Everything was done in YouArt Desktop, from start to finish, with no editors, animators, or voice actors.\n\nHere’s exactly how I did it:\n\n1. Pick videos to model yours on\n\nI found two viral videos about little-known facts: “What the Grave Bell Really Meant” (62 seconds...) and “This Shape Saved Roller Coasters” (66 seconds...). Same style, same formula. I dragged both straight onto the YouArt canvas.\n\n2. The agent breaks down the formula\n\nHook: In the first 2–3 seconds, immediately throw in something unexpected... No buildup, no intro.\n\nStructure: Use “You see…” to introduce the real little-known fact → keep raising the stakes → throw in a sarcastic rhetorical question midway → reveal the twist and the real reason → end with a dry joke. Don’t ask for follows at the end.\n\nPacing: 10–14 lines of narration, a shot every 2–4 seconds, 16–18 shots in total...\n\nArt style: 2D bean-headed characters with thick black outlines and thin-lined limbs, set in 3D low-poly scenes with realistic lighting and depth of field. 1080×1920, 30fps.\n\nVoiceover: Fast-paced, about 165–175 words per minute..."
+  },
+  {
+   "no": 4,
+   "penulis": "Nyxera0x",
+   "nama": "Nyxera",
+   "url": "https://x.com/Nyxera0x/status/2127469515252588785",
+   "tanggal": "2026-12-01T01:27:00+07:00",
+   "tanggal_label": "1 Des, 01.27",
+   "statistik": "11 · 3 · 60 · 2,9K",
+   "ringkasan": "Nyxera mengemas seluruh alur anatominya dalam satu skill Claude: sebut bagian tubuh, lalu Claude menggambarnya terpotong, menggerakkannya, dan mengukur sudut serta tuasnya langsung dari gambar. Contohnya bola mata dengan setiap otot yang menariknya ke kiri, kanan, atas, dan bawah. Artikel terkaitnya membagikan skill gratis, 11 prompt, dan halaman yang bisa dimainkan.",
+   "teks": "I just packed my whole anatomy workflow into one Claude skill.\n\nI wanted to see what actually moves an eye when you look around and it came back with an eyeball cut open, every muscle pulling it left, right, up and down.\n\nYou name a body part and it draws it, moves it and measures it straight off the picture.\n\nI honestly can't believe how far this has already come and I'm going to keep building.\n\nthe skill, the playground and all 11 prompts 👇\n\n[Kutipan artikel] How I Turn Any Exercise Into an Anatomy Page You Can Play With"
+  },
+  {
+   "no": 5,
+   "penulis": "DilumSanjaya",
+   "nama": "Dilum Sanjaya",
+   "url": "https://x.com/DilumSanjaya/status/2127447088908931247",
+   "tanggal": "2026-12-01T00:00:00+07:00",
+   "tanggal_label": "1 Des, sekitar 00.00",
+   "statistik": "16 · 53 · 412 · 13K",
+   "ringkasan": "Dilum membuat aplikasi web untuk menjelajahi cara kerja sistem di balik bodi mobil, satu sistem dalam satu waktu. Isinya 32 pelajaran dalam 21 bahasa, dan tautannya dibagikan langsung di postingan.",
+   "teks": "There's an incredible amount of engineering hidden beneath the bodywork of your car.\n\nI built an app that lets you explore how they work, one system at a time.\n\n32 lessons. 21 languages.\n\nhttps://spark-to-wheels.vercel.app"
+  },
+  {
+   "no": 6,
+   "penulis": "Rubzem",
+   "nama": "S",
+   "url": "https://x.com/Rubzem/status/2127489547328233732",
+   "tanggal": "2026-12-01T03:00:00+07:00",
+   "tanggal_label": "1 Des, sekitar 03.00",
+   "statistik": "10 · 11 · 41 · 3,2K",
+   "ringkasan": "Kreator ini meminta Fable 5.2 membuat game 2D bergaya lukisan tangan yang menenangkan, dan selesai dalam 5 jam meski ia tidak bisa menggambar. Game “Getting There” bercerita tentang anak dan anjing yang pulang jauh, dengan 11 bab baru di tempat terkenal dunia seperti Machu Picchu, Taj Mahal, dan piramida Mesir. Ia mengklaim sudah dimainkan lebih dari 9.500 orang dan semua gambar serta suaranya buatan AI.",
+   "teks": "I asked Fable 5.2 for a beautiful, low-cortisol 2D game with a hand-painted feel. Made from scratch in 5 hours\n\nI can't draw, but somehow I made a little storybook game about a kid, a dog and a long way home.\n\n11 new chapters to play through: Machu Picchu in Peru, the Taj Mahal in India, the Great Wall of China, the pyramids of Egypt, Rio, a butterfly forest, a Christmas market and more.\n\nOver 9,500 of you already played Getting There 🐕\nEverything you see and hear was made with AI.\n\nGame link in the comments.\nClaude guarantees lower cortisol after a full playthrough."
+  },
+  {
+   "no": 7,
+   "penulis": "capcutapp",
+   "nama": "CapCut",
+   "url": "https://x.com/capcutapp/status/2127465785681658295",
+   "tanggal": "2026-12-01T01:12:00+07:00",
+   "tanggal_label": "1 Des, 01.12",
+   "statistik": "47 · 92 · 735 · 65,6K",
+   "ringkasan": "Akun resmi CapCut mengumumkan plugin CapCut kini ada di ChatGPT untuk membuat video dengan AI, mengedit lewat percakapan, dan memakai pustaka templat CapCut. Plugin ini baru tersedia di Amerika Serikat dan dipasang lewat direktori plugin ChatGPT Desktop, lalu bisa dipakai di desktop, web, dan HP.",
+   "teks": "The CapCut plugin is now available in ChatGPT!\n\nGenerate videos with AI, edit as you chat, and access CapCut's massive library of templates and creative assets, all through a simple conversation.\n\nWhether you're creating a product ad for your business, turning a complex topic into an engaging explainer, or making a quick video with templates, the CapCut plugin helps you bring your ideas to life, from the first concept to the final edit.\n\nReady to try it? The CapCut plugin is now available in the U.S. Open the ChatGPT Desktop App, find the CapCut plugin in the plugin directory, and install it to get started. Once installed, you can use it across desktop, web, and mobile."
+  },
+  {
+   "no": 8,
+   "penulis": "devteamdrew",
+   "nama": "DreW",
+   "url": "https://x.com/devteamdrew/status/2127451887784144975",
+   "tanggal": "2026-12-01T01:00:00+07:00",
+   "tanggal_label": "1 Des, sekitar 01.00",
+   "statistik": "7 · 8 · 40 · 1,5K",
+   "ringkasan": "Video tentang Skala Kardashev (tingkat peradaban berdasarkan energi) yang diurutkan terbalik, digambar dan dianimasikan dengan Claude. Ini bagian pertama dari serial, berisi beberapa klip berdurasi sekitar 20 detik.",
+   "teks": "The Kardashev Scale (in reverse order)\n\nDrawn and animated with @claudeai\n\npart 1"
+  },
+  {
+   "no": 9,
+   "penulis": "Ayu_AI_0912",
+   "nama": "アユネオ",
+   "url": "https://x.com/Ayu_AI_0912/status/2127165959580582092",
+   "tanggal": "2026-11-30T05:21:00+07:00",
+   "tanggal_label": "30 Nov, 05.21",
+   "statistik": "2 · 22 · 244 · 13K",
+   "ringkasan": "Kreator Jepang membuat buku pop-up Si Tudung Merah dengan Muse dan Blender. Prompt-nya meminta potongan kertas yang terlipat datar di halaman buku lalu muncul satu per satu, disambung sampai Tudung Merah tiba di rumah nenek, dalam 3 klip 10 detik. Postingan ini disimpan 238 kali.",
+   "teks": "(diterjemahkan dari bahasa Jepang) A picture book made with Muse×Blender\nーーーー\nWhat are you doing at the end? lol\n\n▼Prompt▼\nCreate an image of all the paper pieces folded flat on the pages of an open picture book, then make them pop up one after another, and connect the scenes through to the final frame, showing Little Red Riding Hood walking briskly along the path until she reaches Grandma’s house. Turn it into a snappy video in 3 clips of 10 seconds each, about 30 seconds total."
+  },
+  {
+   "no": 10,
+   "penulis": "adocomplete",
+   "nama": "Ado",
+   "url": "https://x.com/adocomplete/status/2127494546796003784",
+   "tanggal": "2026-12-01T03:05:00+07:00",
+   "tanggal_label": "1 Des, sekitar 03.05",
+   "statistik": "18 · 7 · 100 · 4,7K",
+   "ringkasan": "Ado kembali membuat seri “Advent of Claude” selama 31 hari mulai 1 Desember. Tahun lalu ia hanya membahas Claude Code; tahun ini cakupannya lebih luas: aplikasi desktop, Duet, Artifacts, Claude Code (terminal, app, remote), dan Claude Platform (API, Managed Agents).",
+   "teks": "Ado's Advent of Claude is back.\n\nLast year I covered Claude Code. This year I'm going bigger:\n\n- Claude ecosystem: desktop app, Duet, Artifacts, etc.\n- Claude Code: Terminal, App, Remote, etc.\n- Claude Platform: API, Managed Agents, etc.\n\n31 days starts tomorrow!"
+  }
+ ]
+}
