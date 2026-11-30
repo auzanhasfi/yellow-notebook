@@ -1,5 +1,269 @@
 window.RUNS = [
  {
+  "id": "2026-12-01-0351-x",
+  "waktu": "2026-12-01T03:51:00+07:00",
+  "sumber": "X",
+  "kueri": "Timeline For you (di-scroll sekitar 19 kali)",
+  "catatan_sumber": "35 postingan dikumpulkan dari timeline @AuzanHasfi; iklan sudah tersaring otomatis oleh pengumpul (tidak ada yang lolos berlabel Ad/Promoted), dan postingan yang sudah muncul di run sebelumnya dibuang sehingga tersisa 23 postingan baru. Dipilih 10 yang paling relevan. Postingan #1, #2, #3, #4, #5, #6, dan #7 dibuka di halaman statusnya agar terbaca utuh, termasuk balasan penulis untuk tautan aplikasi (#3) dan prompt (#2). Nama repo di #5 diambil dari tautan asli di postingan, lalu deskripsinya dicek lewat GitHub. Postingan @fuckscales tentang saluran sejarah faceless (46 ribu tayangan) sengaja tidak dimasukkan karena isinya sama dengan saluran yang sudah dibahas di run 22.05.",
+  "ringkas": "Pertanyaan terbesar jam ini bukan lagi \"bisakah Claude membuat video\", melainkan \"Claude dipasangkan dengan alat apa\": Python, Remotion, Three.js, atau Blender menghasilkan kualitas yang sangat berbeda, dan pilihan itu kini jadi bahan konten sendiri.",
+  "pembuka": [
+   "Benang merah jam ini adalah perkakas di belakang Claude. Postingan Turki yang membandingkan satu adegan Galata dibuat lewat empat alat (Python, Remotion, Three.js, Blender) mendapat 42,1 ribu tayangan dan 873 simpan (#1), sementara klip film pendek buatan Claude lewat Blender meledak ke 65,4 ribu tayangan dan 1,5 ribu suka dengan klaim \"habis sudah zaman model video\" (#2). Di sisi lain, ada sinyal kuat bahwa materi pelajaran interaktif gratis dan aplikasi anak berbayar sama-sama dicari: aplikasi fisika rotasi 10 pelajaran untuk SMA (#3) dan data aplikasi game edukasi anak yang diklaim berpendapatan $1,8 juta per bulan (#4), meski satu balasan langsung mengingatkan bahwa orang tua di India jarang membayar aplikasi anak.",
+   "Tiga hal yang paling layak Anda ambil. Pertama, format perbandingan \"satu adegan, empat alat\" dari #1 sangat cocok untuk Anda karena Anda memang memakai Canvas, Remotion, dan Three.js; video perbandingan dengan materi guru akan sekaligus mempromosikan Prompt Generator Video. Kedua, pola aplikasi #3 (tebak dulu, lalu uji, ditambah paket cetak untuk guru berisi lembar kerja, kunci jawaban, dan rencana kelas 15 menit) adalah cetak biru yang bisa langsung ditiru untuk game Clawd dan modul guru. Ketiga, harga kit skill $6 di #7 dan ongkos $16 per 32 detik video AI di #10 memberi patokan nyata untuk menakar harga produk digital Anda dan menjelaskan kenapa video dari kode lebih hemat."
+  ],
+  "skor_peluang": 8,
+  "insight": [
+   {
+    "label": "Format",
+    "judul": "\"Satu adegan, empat alat\" jadi konten perbandingan yang paling disimpan",
+    "isi": "#1 dari @theozguratillay menampilkan adegan Galata yang sama dibuat Claude lewat Python (bentuk datar 2D, cocok untuk grafik), Remotion (vektor bersih, cocok untuk 100 video dari satu templat), Three.js (3D di peramban, cocok untuk game), dan Blender (cahaya realistis, tetapi sekitar 20 detik per frame). Hasilnya 42,1 ribu tayangan, 561 suka, dan 873 simpan; jumlah simpan yang lebih besar dari suka menunjukkan orang menganggapnya rujukan. Kalimat kuncinya \"bedanya bukan di prompt, tapi di alat yang dipakai bersama Claude\" langsung menjawab keluhan umum \"kenapa video saya seperti PowerPoint\". Anda bisa membuat versi Indonesia/Malaysia dengan adegan kelas atau Jember.",
+    "rujukan": [
+     1
+    ]
+   },
+   {
+    "label": "Tren",
+    "judul": "Blender mulai dipakai sebagai mesin render Claude, dengan klaim yang perlu dicek",
+    "isi": "#2 adalah postingan terbesar jam ini: 65,4 ribu tayangan, 1,5 ribu suka, 73 balasan, dengan klaim film pendek dibuat \"Opus 5.6/Next\" lewat Blender. Prompt-nya (dari pengguna Discord) meminta film sekitar 20 detik berkualitas setara Pixar dan menyuruh Claude membangun sendiri model, tekstur, rig, pencahayaan, animasi, efek suara, dan musik. Nama model \"Opus 5.6\" belum resmi dan tidak bisa dicek; yang bisa dipegang adalah arahnya, yaitu kode yang mengendalikan perangkat 3D sungguhan. #6 menunjukkan arah serupa di bidang medis, dengan animasi anatomi kaki 30 detik dan daftar 7 repo seperti OpenSim dan 3D Slicer.",
+    "rujukan": [
+     2,
+     6
+    ]
+   },
+   {
+    "label": "Permintaan",
+    "judul": "Pelajaran interaktif \"tebak dulu, lalu uji\" plus paket cetak guru",
+    "isi": "#3 dari @techartist_ (4,5 ribu tayangan, 151 suka, 96 simpan) membuat aplikasi web gratis tentang gerak rotasi untuk ujian AP Physics 1 dalam 10 pelajaran, dari torsi sampai momentum sudut. Yang menarik bukan hanya simulasinya, tetapi paket guru yang menyertainya: satu lembar kerja per pelajaran dengan kunci jawaban, rencana kelas 15 menit, daftar kesalahan umum murid, dan \"Spin Test\" versi kertas dengan skema penilaian. Balasan yang muncul memuji urutan \"tebak dulu lalu uji\". Ini persis kombinasi yang bisa Anda tawarkan ke cikgu: game Clawd untuk murid, lembar kerja cetak untuk guru.",
+    "rujukan": [
+     3
+    ]
+   },
+   {
+    "label": "Peluang",
+    "judul": "Aplikasi anak dibayar orang tua, tapi pasarnya tidak sama di semua negara",
+    "isi": "#4 dari @k2_build (12 ribu tayangan, 157 suka) mengutip data Peekly bahwa satu aplikasi game edukasi anak menghasilkan $1,8 juta per bulan, menyusul klaim sebelumnya tentang aplikasi bayi $1,4 juta per bulan. Angka ini berasal dari alat estimasi pihak ketiga dan tidak bisa dicek. Balasan paling relevan justru dari @akshattak: orang tua di India hampir tidak pernah membayar aplikasi anak. Untuk pasar Indonesia dan Malaysia, pelajarannya adalah menjual ke guru atau sekolah (lisensi kelas, modul soal guru) lebih realistis daripada langganan orang tua, sementara game gratis berfungsi sebagai pintu masuk.",
+    "rujukan": [
+     4
+    ]
+   },
+   {
+    "label": "Alat",
+    "judul": "Kit skill dokumenter dijual murah, dan biaya video AI makin terlihat jelas",
+    "isi": "#7 menjual kit skill Claude untuk dokumenter bergaya animasi 2D seharga $6, berisi 60 ide topik, dua gaya visual, templat prompt, skrip penyuntingan otomatis, dan panduan PDF; postingannya baru 429 tayangan sehingga belum terbukti laku. #10 membuka biaya nyata gaya ilustrasi cerita: 32 detik video dengan Qwen Image 3, Seedance 2.5, Kling 3.0, dan ElevenLabs v4 menghabiskan sekitar $16. #9 membuktikan cerita semut dan semangka bisa digambar penuh dengan JavaScript oleh Claude tanpa biaya model video. Perbandingan $16 per 32 detik dengan hampir nol rupiah untuk video kode adalah argumen jualan yang kuat untuk Prompt Generator Video.",
+    "rujukan": [
+     7,
+     9,
+     10
+    ]
+   }
+  ],
+  "sorotan": [
+   {
+    "jenis": "Repo",
+    "nama": "free-claude-code (Alishahryar1)",
+    "url": "https://x.com/RitOnchain/status/2127477408278466937",
+    "dari": [
+     5
+    ],
+    "apa": "Proyek open-source (lisensi AGPL v3, sekitar 74,7 ribu bintang di GitHub saat dicek) yang menjadi perantara antara alat koding seperti Claude Code, Codex, OpenCode, Cline, Aider, dan Antigravity CLI dengan model dari penyedia lain. Menurut README-nya, proyek ini mendukung 12 alat, menjaga streaming dan pemakaian tool, bisa diakses dari terminal, IDE, ponsel, dan peramban, serta mengklaim akses ke lebih dari 1,3 miliar token gratis dari model-model seperti DeepSeek. README menegaskan proyek ini tidak berafiliasi dengan Anthropic.",
+    "kenapa": "Postingan menyebutnya \"Claude Code versi China\" dan mendapat 132 simpan dari 5,6 ribu tayangan. Artinya, banyak orang ingin memakai alur kerja Claude Code tanpa biaya langganan. Namun yang berjalan di belakangnya adalah model lain, bukan Claude, sehingga hasil video dan game kemungkinan berbeda kualitasnya. Ketentuan layanan tiap penyedia model juga perlu dicek sendiri sebelum dipakai serius.",
+    "untuk_anda": "Jangan jadikan alat utama produksi. Gunakan sebagai bahan konten edukatif yang jujur, misalnya thread \"Claude Code gratis? Ini yang sebenarnya terjadi: alatnya sama, otaknya beda\" lalu uji satu prompt video dari Prompt Generator Video di Claude asli dan di model gratis, tunjukkan perbedaannya. Ini menjawab pertanyaan murid Masterclass yang ingin mulai tanpa biaya.",
+    "tautan": [
+     {
+      "label": "Repo GitHub",
+      "url": "https://github.com/alishahryar1/free-claude-code"
+     }
+    ]
+   },
+   {
+    "jenis": "Kumpulan repo",
+    "nama": "7 repo anatomi dan biomekanik (@thegreatest_sv)",
+    "url": "https://x.com/thegreatest_sv/status/2127470943589085663",
+    "dari": [
+     6
+    ],
+    "apa": "Daftar alat open-source untuk visual medis yang menyertai animasi kaki 30 detik buatan Claude (otot betis, pergelangan, ligamen yang menyala merah, potongan sagital, tampilan sinar-X). Isinya: OpenSim (model otot dan sendi), SOFA (fisika jaringan lunak waktu nyata), 3D Slicer (mengubah MRI/CT menjadi anatomi 3D), Z-Anatomy (atlas 3D berlabel), DeepLabCut (melacak sendi dari video ponsel tanpa penanda), FEBio (biomekanik elemen hingga), dan MediaPipe (titik tubuh dari webcam). CTA-nya \"komen ANK\" untuk mendapat prompt.",
+    "kenapa": "Anda punya proyek BrainEye, TriEye, BioLab 3D, dan video habuk mata 3D, jadi visual medis sudah menjadi salah satu ceruk Anda. Repo seperti Z-Anatomy dan 3D Slicer bisa menjadi sumber bentuk anatomi yang lebih akurat untuk Three.js. Pola CTA satu kata (\"ANK\") juga sama dengan sistem Komen TOOLS/VIDEO Anda.",
+    "untuk_anda": "Cek apakah Z-Anatomy dan 3D Slicer bisa mengekspor model yang dapat dimuat di Three.js untuk BrainEye Vision Lab. Untuk konten, buat satu video pendek 3D \"apa yang terjadi di mata saat kamu main HP 3 jam\" memakai enjin video habuk mata yang sudah ada, dengan CTA Komen TOOLS.",
+    "tautan": [
+     {
+      "label": "3D Slicer",
+      "url": "https://github.com/Slicer/Slicer"
+     },
+     {
+      "label": "Cari OpenSim di GitHub",
+      "url": "https://github.com/search?q=opensim-org&type=repositories"
+     },
+     {
+      "label": "Cari Z-Anatomy di GitHub",
+      "url": "https://github.com/search?q=Z-Anatomy&type=repositories"
+     }
+    ]
+   },
+   {
+    "jenis": "Alat",
+    "nama": "Unity Spark",
+    "url": "https://x.com/unitygames/status/2127464900964348407",
+    "dari": [
+     8
+    ],
+    "apa": "Cara baru dari Unity untuk membuat dan membagikan game langsung di peramban, untuk semua tingkat kemampuan. Beta tertutup dimulai 2 Desember dan pendaftaran daftar tunggu dibuka lewat tautan di postingan (10 ribu tayangan, 127 suka).",
+    "kenapa": "Ini tanda bahwa perusahaan mesin game besar ikut masuk ke pasar \"siapa saja bisa bikin game di peramban\", pasar yang selama ini Anda garap lewat Prompt Generator dan koleksi game Clawd. Belum jelas apakah Unity Spark memakai AI atau seberapa bebas hasilnya dibagikan.",
+    "untuk_anda": "Daftar daftar tunggunya untuk memantau fitur, lalu siapkan satu konten perbandingan \"bikin game kuis di Unity Spark vs satu prompt di Prompt Generator\" saat beta dibuka. Posisi Anda: game jadi satu folder statis milik sendiri, bisa ditaruh di Netlify tanpa akun platform.",
+    "tautan": []
+   },
+   {
+    "jenis": "Alat",
+    "nama": "Rotational Motion (@techartist_)",
+    "url": "https://x.com/techartist_/status/2127449724924121111",
+    "dari": [
+     3
+    ],
+    "apa": "Aplikasi web gratis 10 pelajaran interaktif tentang gerak rotasi (torsi, momen inersia, menggelinding, momentum sudut) untuk siswa SMA yang menghadapi AP Physics 1. Murid diminta menebak dulu, lalu menguji di simulasi dengan tampilan mobil kecil di lintasan kayu di atas kertas buku. Guru mendapat paket cetak: lembar kerja per pelajaran dengan kunci jawaban, rencana kelas 15 menit, daftar kesalahan umum, dan tes kertas dengan skema penilaian.",
+    "kenapa": "Ini contoh paling rapi jam ini tentang bagaimana satu app edukasi melayani dua pembeli sekaligus: murid (interaktif) dan guru (bahan siap cetak). Pola yang sama bisa Anda pakai untuk menaikkan nilai game Clawd dan Modul Soal Guru.",
+    "untuk_anda": "Pelajari urutan pelajaran dan isi paket gurunya, lalu buat satu template di Prompt Generator: \"app pelajaran tebak-lalu-uji + lembar kerja cetak\" untuk satu topik KSSM/Kurikulum Merdeka, misalnya pecahan atau gaya dan gerak.",
+    "tautan": []
+   }
+  ],
+  "aksi": [
+   {
+    "judul": "Video perbandingan \"satu kelas, tiga alat\" untuk Prompt Generator Video",
+    "langkah": "Ambil satu adegan sederhana (cikgu menulis di papan, murid mengangkat tangan) dan buat tiga versi 6 detik dengan Canvas 2D, Remotion, dan Three.js dari prompt yang hampir sama. Susun berjajar dalam satu video potret, beri label alat dan kegunaannya (grafik, templat massal, 3D/game), tutup dengan \"Alat mana yang kamu pilih?\" dan Komen VIDEO. Versi BM untuk Malaysia, versi ID untuk Threads.",
+    "produk": "Prompt Generator Video · Masterclass AI",
+    "usaha": "3–4 jam"
+   },
+   {
+    "judul": "Tambahkan paket cetak guru ke satu game Clawd",
+    "langkah": "Pilih satu game yang sudah live (misalnya Lastik Clawd atau Bola Hamster Clawd). Buat halaman cetak berisi 1 lembar kerja per level, kunci jawaban, rencana kelas 15 menit, dan daftar 3 kesalahan umum murid. Taruh tombol \"Unduh paket guru\" di menu game, lalu umumkan di Threads dengan tangkapan layar lembar kerjanya.",
+    "produk": "Koleksi game Clawd · Modul Soal Guru",
+    "usaha": "2–3 jam"
+   },
+   {
+    "judul": "Thread jujur: \"Claude Code gratis? Ini bedanya\"",
+    "langkah": "Uji free-claude-code di mesin cadangan dengan satu prompt game kuis dari Prompt Generator, lalu bandingkan hasilnya dengan Claude asli. Tulis thread 5 bagian berisi tangkapan layar kedua hasil, waktu yang dibutuhkan, dan catatan bahwa otak di belakangnya adalah model lain. Akhiri dengan saran mulai dari paket Claude paling murah dan tautan Masterclass.",
+    "produk": "Masterclass AI · Prompt Generator",
+    "usaha": "2 jam"
+   },
+   {
+    "judul": "Hitung dan tampilkan ongkos per detik video Anda",
+    "langkah": "Ambil satu video explainer terbaru Anda, hitung biaya nyatanya (TTS ElevenLabs + langganan Claude dibagi jumlah video), lalu bandingkan dengan patokan $16 per 32 detik dari #10. Jadikan satu kartu carousel \"Video AI generator: Rp8 ribu per detik. Video dari kode: ...\" untuk LP Prompt Video dan konten Threads.",
+    "produk": "Prompt Generator Video · LP Prompt Video",
+    "usaha": "1 jam"
+   }
+  ],
+  "postingan": [
+   {
+    "no": 1,
+    "penulis": "theozguratillay",
+    "nama": "Özgür Atilla",
+    "url": "https://x.com/theozguratillay/status/2127462676272222493",
+    "tanggal": "2026-12-01T01:00:00+07:00",
+    "tanggal_label": "1 Des, 01.00",
+    "statistik": "11 · 38 · 561 · 42,1K",
+    "ringkasan": "Kreator Turki menunjukkan satu adegan Galata yang dibuat Claude dengan empat alat berbeda, dari Python sampai Blender, dan menjelaskan kegunaan masing-masing. Pesannya: kualitas video Claude lebih ditentukan oleh alat yang dipakai daripada isi prompt. Ditutup dengan pertanyaan alat mana yang biasa dipakai, dan disimpan 873 kali.",
+    "teks": "(diterjemahkan dari bahasa Turki) When you make videos with Claude, some look like animated films and others look like PowerPoint. :D\n\nthe real difference isn't in the prompt, but in which tool you use with Claude.\n\nI had Claude make the same Galata scene with 4 different tools, left to right:\n\n1. Python: flat 2D shapes. ideal for animating charts and diagrams\n2. Remotion: clean vector animation. use this if you're churning out 100 videos from the same template\n3. Three.js: real-time 3D in the browser. for games and interactive scenes\n4. Blender: physically accurate lighting. the best-looking, but ~20 seconds to render per frame\n\nchoosing the right tool matters just as much as the prompt.\n\nwhich one do you usually use?"
+   },
+   {
+    "no": 2,
+    "penulis": "chetaslua",
+    "nama": "Chetaslua",
+    "url": "https://x.com/chetaslua/status/2127470136512954771",
+    "tanggal": "2026-12-01T01:29:00+07:00",
+    "tanggal_label": "1 Des, 01.29",
+    "statistik": "73 · 78 · 1,5K · 65,4K",
+    "ringkasan": "Klip film pendek yang diklaim dibuat \"Opus 5.6/Next\" dengan Blender, disertai klaim bahwa model generator video dan gambar sudah tamat. Di balasan, penulis membagikan prompt dari pengguna Discord yang meminta film 20 detik setara Pixar dengan semua aset dibuat sendiri. Nama model belum resmi dan tidak bisa dicek.",
+    "teks": "Opus 5.6/Next, using Blender. \n\nIt's over for video/image gen models.\n\n[Balasan penulis] Prompt by tuskedfriend on Discord =>\n\nCreate an around 20-second animated short at Pixar-level cinema quality. Build every asset yourself from scratch: models, textures, rigs, lighting, animation, sound effects and music. You may use, install or download any tools, programs, ..."
+   },
+   {
+    "no": 3,
+    "penulis": "techartist_",
+    "nama": "Techartist",
+    "url": "https://x.com/techartist_/status/2127449724924121111",
+    "tanggal": "2026-12-01T00:08:00+07:00",
+    "tanggal_label": "1 Des, 00.08",
+    "statistik": "5 · 26 · 151 · 4,5K",
+    "ringkasan": "Aplikasi web gratis untuk siswa SMA tentang gerak rotasi dalam 10 pelajaran interaktif dengan pola tebak dulu lalu uji. Di balasan, penulis menambahkan paket cetak untuk guru: lembar kerja, kunci jawaban, rencana kelas 15 menit, kesalahan umum, dan tes kertas.",
+    "teks": "Rotation is a major part of the AP Physics 1 exam. \n\nI made a free web app for high school students that teaches it in 10 interactive lessons, from torque and moment of inertia to rolling and angular momentum. Students predict first, then test it. \n\nAll lessons ↓\n\n[Balasan penulis] Try it here: iamtechartist.com/rotational-mot…\nTeachers also get a printable pack: a one-page worksheet per lesson with its answer key, a 15-minute class plan, the mistakes to watch for, and the Spin Test on paper with a mark scheme."
+   },
+   {
+    "no": 4,
+    "penulis": "k2_build",
+    "nama": "K2 | App",
+    "url": "https://x.com/k2_build/status/2127394118905049254",
+    "tanggal": "2026-11-30T20:50:00+07:00",
+    "tanggal_label": "30 Nov, sekitar 20.50",
+    "statistik": "3 · 13 · 157 · 12K",
+    "ringkasan": "Klaim bahwa satu aplikasi game edukasi anak menghasilkan $1,8 juta per bulan berdasarkan data alat Peekly, mengutip postingan lain tentang aplikasi bayi $1,4 juta per bulan. Inti pesannya: aplikasi yang menyasar orang tua laris. Balasan dari India membantah bahwa orang tua di sana jarang membayar aplikasi anak.",
+    "teks": "$1,800,000/mo for an educational game app for kids\n\napps that target parents are cash machines\n\ndata from @peekly_app\n\n[Mengutip @HmzBlackwell] $1,400,000/mo for this baby app\n\ntold u this niche prints money\n\nbefore you burn months on a niche nobody pays for, pick an audience that already spends: parents pay for sleep, peace of mind and anything that helps their baby"
+   },
+   {
+    "no": 5,
+    "penulis": "RitOnchain",
+    "nama": "venus",
+    "url": "https://x.com/RitOnchain/status/2127477408278466937",
+    "tanggal": "2026-12-01T01:58:00+07:00",
+    "tanggal_label": "1 Des, 01.58",
+    "statistik": "7 · 4 · 61 · 5,6K",
+    "ringkasan": "Postingan singkat yang membagikan repo free-claude-code dan menyebutnya \"Claude Code versi China\" yang gratis. Di balasan, penulis menjelaskan bahwa gabungan model China seperti DeepSeek memberi sekitar 1,3 miliar token per bulan. Disimpan 132 kali.",
+    "teks": "fu*cking Chinese Claude code😳\n\ngithub.com/alishahryar1/free-claude-code\n\n$0. free. save this sh*t rn"
+   },
+   {
+    "no": 6,
+    "penulis": "thegreatest_sv",
+    "nama": "kiosa",
+    "url": "https://x.com/thegreatest_sv/status/2127470943589085663",
+    "tanggal": "2026-12-01T01:32:00+07:00",
+    "tanggal_label": "1 Des, 01.32",
+    "statistik": "14 · 2 · 51 · 2,1K",
+    "ringkasan": "Animasi 30 detik buatan Claude tentang kaki bawah tanpa kulit, lengkap dengan potongan sagital, sinar-X, dan tampilan telapak. Penulis menyertakan 7 repo open-source untuk visual medis dan biomekanik, lalu memakai CTA \"komen ANK\" untuk membagikan prompt.",
+    "teks": "THESE TOOLS WILL MAKE YOU UNFIREABLE IN 2027\n\nI asked Claude Opus 5.5 to animate a real right lower leg, skin off, side view: calf raises, toes up, the ankle rolling until the front ligament glows red. Then a sagittal cut, an X-ray model and a plantar view, all in a 30 s loop.\n\nTools worth learning before 2027:\n\n1. OpenSim - musculoskeletal models that compute muscle and joint forces in a real movement\n2. SOFA - real-time soft-tissue physics built for medical simulation\n3. 3D Slicer - turn MRI and CT scans into 3D anatomy\n4. Z-Anatomy - open 3D atlas with thousands of labelled structures\n5. DeepLabCut - track any joint in your own phone video, no markers\n6. FEBio - finite-element biomechanics for tendons, ligaments and cartilage\n7. MediaPipe - real-time body landmarks from a webcam\n\nLearn this stack and one person can ship studio-level medical visuals for clients, courses and content.\n\nWhat should I animate next?\n\nDrop \"ANK\" in the comments and I'll share my prompt with you"
+   },
+   {
+    "no": 7,
+    "penulis": "Mdbilal75",
+    "nama": "BILAL Ai Universe",
+    "url": "https://x.com/Mdbilal75/status/2127469939246387401",
+    "tanggal": "2026-12-01T01:28:00+07:00",
+    "tanggal_label": "1 Des, 01.28",
+    "statistik": "7 suka · 429 tayangan",
+    "ringkasan": "Penjual kit skill Claude untuk membuat dokumenter bergaya animasi 2D atau karakter 2D di latar semi-realistis. Kit seharga $6 berisi 60 ide topik, templat prompt, skrip penyuntingan otomatis, dan panduan PDF, dengan alur riset sampai perencanaan adegan dipandu Claude.",
+    "teks": "I Made a Fully Automated Go Docs–Style Documentary with Claude | 2D Animation + Semi-Realistic Visuals 🎬\n\nI turned the whole workflow into a Claude Skill Kit so you can make the same type of video with your own topic and character.\n\nTo start, you just need Claude + a video generation tool like Google Flow or Kling. Even if you have zero editing experience, you can follow the step-by-step guide.\n\nUpload the kit to Claude, enter one prompt, and Claude guides you through research, scripting, voiceover, character design, and scene planning. Once your clips and audio are ready, the included editing scripts can put the video together for you.\n\nHere’s what you get 👇\n\n✅ 60 documentary topic ideas\n✅ Two visual styles: full 2D animation or 2D characters with semi-realistic scenes\n✅ Ready-to-use prompts, templates, and automatic editing scripts\n✅ A step-by-step PDF guide with free and paid tool options\nYou can start with a 1-minute test or work your way up to a 30-minute documentary.\nThe kit is available for just $6."
+   },
+   {
+    "no": 8,
+    "penulis": "unitygames",
+    "nama": "Unity for Games",
+    "url": "https://x.com/unitygames/status/2127464900964348407",
+    "tanggal": "2026-12-01T01:10:00+07:00",
+    "tanggal_label": "2 jam lalu",
+    "statistik": "8 · 9 · 127 · 10K",
+    "ringkasan": "Unity mengumumkan Unity Spark, cara membuat dan membagikan game langsung di peramban untuk semua tingkat kemampuan. Beta tertutup dimulai 2 Desember dengan daftar tunggu.",
+    "teks": "Billions of people play games. Very few ever make one. We want to change that. \n\nUnity Spark is a new way to make and share games right in your browser, whatever your skill level.\n\nClosed beta starts Dec 2nd. \n\n🔗 Join the waitlist: on.unity.com/3Xbjfgo"
+   },
+   {
+    "no": 9,
+    "penulis": "kevin_t_ngo",
+    "nama": "Kevin Ngo",
+    "url": "https://x.com/kevin_t_ngo/status/2127440116461535391",
+    "tanggal": "2026-11-30T23:40:00+07:00",
+    "tanggal_label": "4 jam lalu",
+    "statistik": "4 · 2 · 40 · 2,5K",
+    "ringkasan": "Film pendek tanpa kata tentang semut dan semangka yang setiap framenya digambar dengan JavaScript oleh Claude. Contoh cerita sederhana yang bisa dibuat tanpa model video berbayar.",
+    "teks": "A short story about ants and a watermelon.\n\nEvery frame drawn with JavaScript by Claude."
+   },
+   {
+    "no": 10,
+    "penulis": "rosidssoy",
+    "nama": "Rosidssoy",
+    "url": "https://x.com/rosidssoy/status/2127374798766432430",
+    "tanggal": "2026-11-30T19:40:00+07:00",
+    "tanggal_label": "8 jam lalu",
+    "statistik": "6 · 6 · 34 · 1,5K",
+    "ringkasan": "Percobaan meniru gaya cerita ilustrasi tinta dengan rangkaian Qwen Image 3, Seedance 2.5, Kling 3.0, ElevenLabs v4, dan Claude Code untuk menyatukan, mewarnai, dan memberi takarir. Penulis jujur hasilnya belum sempurna (tangan masih bermasalah) dan 32 detik video menghabiskan sekitar $16.",
+    "teks": "Tried to recreate Zelva's illustrated storytelling style with AI 🎬\n\n Stack:\n • Qwen Image 3 for the ink-style keyframes\n • Seedance 2.5 + Kling 3.0 on Higgsfield for the camera moves\n • ElevenLabs v4 for the narrator voice\n • Claude Code to stitch, grade and caption it all\n\n Not perfect yet (AI still hates hands 😅). This 32s cut cost about $16."
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-2205-x",
   "waktu": "2026-11-30T22:05:00+07:00",
   "sumber": "X",
