@@ -1,0 +1,77 @@
+{
+ "seri": {
+  "id": "Skill Liburan Guru",
+  "ms": "Skill Cuti Cikgu",
+  "deskripsi_id": "7 malam, 7 skill yang bisa dipelajari guru selama liburan sekolah. Satu artikel tiap malam, praktis, bisa langsung dicoba.",
+  "deskripsi_ms": "7 malam, 7 skill yang cikgu boleh belajar sepanjang cuti sekolah. Satu artikel setiap malam, praktikal, boleh terus cuba."
+ },
+ "dasar_hook": "Diambil dari Bank Konten (1.079 item ID) dan rapor Threads 30 Nov–1 Des: formula 'BANYAK YANG BAHAS X, PADAHAL Y' + lampiran = skor tertinggi; 'Aku makin ketagih bina game ala <game terkenal> untuk kelas <subjek>' = juara (12,8 rb & 10,6 rb tayangan); hook cerita pribadi menaikkan tayangan; angka di baris pertama dan 'Dulu X jam sekarang Y menit' lemah.",
+ "hari": [
+  {
+   "ke": 1, "tanggal": "2026-12-02", "skill": "Prompting AI", "formula": "banyak-yang-bahas",
+   "judul_id": "Banyak guru sibuk mencari 'prompt sakti' untuk liburan. Padahal skill yang paling kepakai cuma satu: memberi brief yang jelas ke AI",
+   "judul_ms": "Ramai cikgu sibuk cari 'prompt ajaib' masa cuti. Padahal skill paling berguna cuma satu: beri arahan yang jelas kepada AI",
+   "sudut": "Prompting = cara memberi brief seperti ke asisten baru. Rumus 5 bagian (peran, tujuan, data kelas, bentuk hasil, batasan). Latihan: ubah 1 RPP/modul ajar lama.",
+   "link_id": ["https://docs.edugamelabs.com/rumus-prompt", "https://docs.edugamelabs.com/kenalan-claude"],
+   "link_ms": ["https://docs.edugamelabs.com/formula-prompt", "https://docs.edugamelabs.com/kenali-claude"]
+  },
+  {
+   "ke": 2, "tanggal": "2026-12-03", "skill": "Membuat game edukasi", "formula": "ketagih-game-terkenal",
+   "judul_id": "Liburan ini saya makin ketagihan bikin game sendiri. Kali ini game ala Mobile Legends untuk kelas Matematika, tanpa coding",
+   "judul_ms": "Cuti ni aku makin ketagih bina game sendiri. Kali ni game ala Mobile Legends untuk kelas Matematik, tanpa coding",
+   "sudut": "Cerita pribadi → kenapa murid suka game yang mereka kenal → 9 langkah Claude Artifact → bagikan ke grup kelas.",
+   "link_id": ["https://docs.edugamelabs.com/membuat-game-edukasi", "https://docs.edugamelabs.com/bagikan-game"],
+   "link_ms": ["https://docs.edugamelabs.com/bina-game-pendidikan", "https://docs.edugamelabs.com/kongsi-game"]
+  },
+  {
+   "ke": 3, "tanggal": "2026-12-04", "skill": "Membuat website kelas", "formula": "banyak-yang-bahas",
+   "judul_id": "Banyak guru ingin punya website kelas tapi takut coding. Padahal satu sore liburan sudah cukup untuk halaman pertama",
+   "judul_ms": "Ramai cikgu nak ada laman web kelas tapi takut coding. Padahal satu petang cuti dah cukup untuk halaman pertama",
+   "sudut": "Website kelas/portofolio guru dari satu prompt (Claude Artifact) lalu publish gratis (Netlify Drop). Isi: jadwal, materi, game, galeri karya murid.",
+   "link_id": ["https://docs.edugamelabs.com/bagikan-game", "https://docs.edugamelabs.com/rumus-prompt"],
+   "link_ms": ["https://docs.edugamelabs.com/kongsi-game", "https://docs.edugamelabs.com/formula-prompt"]
+  },
+  {
+   "ke": 4, "tanggal": "2026-12-05", "skill": "Video pembelajaran pendek", "formula": "cerita-pribadi",
+   "judul_id": "Saya kira bikin video animasi untuk kelas butuh aplikasi mahal. Ternyata cukup satu prompt dan satu topik",
+   "judul_ms": "Aku ingat buat video animasi untuk kelas perlukan aplikasi mahal. Rupanya cukup satu prompt dan satu topik",
+   "sudut": "Video penjelas 30–60 detik dari kode (Claude), atau NotebookLM Video Overview. Fokus satu konsep sulit. Rekam layar, bagikan.",
+   "link_id": ["https://generator.edugamelabs.com/prompt-video", "https://lpvideo.edugamelabs.com"],
+   "link_ms": ["https://generator.edugamelabs.com/prompt-video", "https://lpvideo.edugamelabs.com"]
+  },
+  {
+   "ke": 5, "tanggal": "2026-12-06", "skill": "Riset & rangkum dengan NotebookLM", "formula": "banyak-yang-bahas",
+   "judul_id": "Banyak yang bahas ChatGPT untuk menyiapkan materi. Padahal untuk guru, NotebookLM jauh lebih aman karena hanya membaca buku yang kita berikan",
+   "judul_ms": "Ramai yang bincang ChatGPT untuk sediakan bahan. Padahal untuk cikgu, NotebookLM lebih selamat sebab ia hanya baca buku yang kita beri",
+   "sudut": "Upload buku paket/modul → ringkasan, kuis, mind map, podcast audio (Audio Overview). Sumber tidak mengarang. Latihan: satu bab semester depan.",
+   "link_id": ["https://docs.edugamelabs.com/kamus-ai", "https://demoprompt.edugamelabs.com/id"],
+   "link_ms": ["https://docs.edugamelabs.com/glosari-ai", "https://demoprompt.edugamelabs.com/"]
+  },
+  {
+   "ke": 6, "tanggal": "2026-12-07", "skill": "Desain media visual", "formula": "cerita-pribadi",
+   "judul_id": "Murid saya lebih ingat poster daripada penjelasan saya. Jadi liburan ini saya belajar bikin media visual dengan AI",
+   "judul_ms": "Murid aku lebih ingat poster daripada penerangan aku. Jadi cuti ni aku belajar buat bahan visual dengan AI",
+   "sudut": "Canva for Education (gratis untuk guru) + Magic Design, Gemini untuk gambar ilustrasi, infografis dari Claude. Aturan visual: satu poster satu pesan.",
+   "link_id": ["https://docs.edugamelabs.com/rumus-prompt", "https://demoprompt.edugamelabs.com/id"],
+   "link_ms": ["https://docs.edugamelabs.com/formula-prompt", "https://demoprompt.edugamelabs.com/"]
+  },
+  {
+   "ke": 7, "tanggal": "2026-12-08", "skill": "Merangkai skill jadi rencana semester (dan karya yang bisa dijual)", "formula": "banyak-yang-bahas",
+   "judul_id": "Banyak guru belajar AI selama liburan lalu lupa saat masuk sekolah. Padahal kuncinya satu: ubah skill jadi rencana semester",
+   "judul_ms": "Ramai cikgu belajar AI masa cuti lalu lupa bila sekolah buka. Padahal kuncinya satu: tukar skill jadi rancangan semester",
+   "sudut": "Rekap 6 skill → peta 1 semester (minggu mana pakai game, video, website) → karya bisa jadi produk digital. Soft selling Prompt Generator + Masterclass.",
+   "link_id": ["https://lptoolsid.edugamelabs.com/id/", "https://docs.edugamelabs.com/id/"],
+   "link_ms": ["https://lptoolsid.edugamelabs.com/ms/", "https://docs.edugamelabs.com/ms/"]
+  }
+ ],
+ "penutup_tetap": {
+  "id": {"docs": "https://docs.edugamelabs.com/id/", "galeri": "https://demoprompt.edugamelabs.com/id", "pro": "https://lptoolsid.edugamelabs.com/id/", "grup_wa": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"},
+  "ms": {"docs": "https://docs.edugamelabs.com/ms/", "galeri": "https://demoprompt.edugamelabs.com/", "pro": "https://lptoolsid.edugamelabs.com/ms/", "grup_wa": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ },
+ "whatsapp": {
+  "id": {"akun": "6b0b4556fc43f81b78e316ed", "grup": {"id": "120363411282580589@g.us", "name": "Edugame labs id 🇲🇨", "type": "group"}},
+  "ms": {"akun": "6b0b4556fc43f81b78e316ed", "grup": {"id": "120363429920546325@g.us", "name": "Edugame labs 🇲🇾", "type": "group"}},
+  "jam_utc": "13:00",
+  "catatan": "20.00 WIB / 21.00 MYT. Jadwal materi docs harian di grup yang sama sudah ada pukul 12:30 UTC, jangan diganggu."
+ }
+}

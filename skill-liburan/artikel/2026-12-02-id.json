@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-02-id",
+ "tanggal": "2026-12-02",
+ "bahasa": "id",
+ "hari_ke": 1,
+ "skill": "Prompting AI",
+ "waktu_baca": 7,
+ "judul": "Banyak guru sibuk mencari \"prompt sakti\" untuk liburan. Padahal skill yang paling kepakai cuma satu: memberi brief yang jelas ke AI",
+ "dek": "Liburan adalah waktu terbaik untuk belajar AI tanpa dikejar jam pelajaran. Tapi yang perlu dipelajari bukan kumpulan prompt, melainkan satu kebiasaan: menjelaskan tugas ke AI seperti menjelaskan ke asisten baru.",
+ "pembuka": [
+  "Coba ingat terakhir kali Anda menyimpan \"100 prompt ChatGPT untuk guru\". Berapa yang benar-benar terpakai? Kebanyakan guru menjawab: hampir tidak ada. Prompt orang lain dibuat untuk kelas orang lain. Begitu dipakai di kelas kita, hasilnya terasa umum, terlalu panjang, atau tidak pas dengan murid kita.",
+  "Masalahnya bukan di AI-nya. AI seperti asisten baru yang sangat pintar tapi belum pernah masuk ke kelas Anda. Ia tidak tahu murid Anda kelas berapa, materi sudah sampai mana, atau berapa menit waktu yang tersedia. Kalau kita hanya bilang \"buatkan soal pecahan\", ia terpaksa menebak.",
+  "Jadi malam pertama seri ini kita mulai dari skill yang menjadi dasar semua skill lain minggu ini (game, website, video, desain): **memberi brief yang jelas**. Kalau skill ini sudah kuat, prompt apa pun bisa Anda tulis sendiri."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa prompt pendek hasilnya selalu biasa saja",
+   "paragraf": [
+    "Bayangkan dua guru meminta hal yang sama. Guru pertama menulis: \"Buatkan kuis pecahan.\" Guru kedua menulis: \"Saya guru Matematika kelas 4 SD. Murid saya baru belajar pecahan senilai dan masih sering tertukar antara pembilang dan penyebut. Buatkan 10 soal pilihan ganda bertahap dari mudah ke sulit, pakai contoh makanan yang dekat dengan anak Indonesia, dan beri pembahasan singkat di setiap jawaban.\"",
+    "Keduanya memakai AI yang sama. Hasil guru kedua hampir pasti langsung bisa dipakai, sedangkan guru pertama harus mengulang beberapa kali. Bedanya bukan di kata-kata ajaib, tapi di **informasi** yang diberikan."
+   ],
+   "tip": "Aturan sederhana: kalau Anda harus menjelaskan tugas ini ke guru PPL yang baru datang, apa saja yang akan Anda ceritakan? Semua itu juga perlu diceritakan ke AI."
+  },
+  {
+   "judul": "Rumus 5 bagian yang bisa dipakai untuk tugas apa pun",
+   "paragraf": [
+    "Anda tidak perlu menghafal ratusan prompt. Cukup ingat lima bagian ini, lalu isi sesuai kebutuhan:"
+   ],
+   "langkah": [
+    "**Peran**: siapa Anda dan siapa AI. Contoh: \"Saya guru IPA kelas 8. Bantu saya sebagai perancang pembelajaran.\"",
+    "**Tujuan**: hasil apa yang Anda inginkan dan untuk apa. Contoh: \"Saya butuh bahan untuk pertemuan 2×40 menit tentang sistem pernapasan.\"",
+    "**Data kelas**: kondisi murid yang membuat hasilnya pas. Jumlah murid, kemampuan, kesalahan yang sering muncul, fasilitas (ada proyektor atau tidak, murid pegang HP atau tidak).",
+    "**Bentuk hasil**: format yang Anda mau. Tabel, daftar soal, langkah kegiatan, naskah, atau game yang bisa dimainkan.",
+    "**Batasan**: yang tidak boleh. Contoh: \"Bahasa sederhana untuk anak 13 tahun, maksimal satu halaman, jangan pakai istilah Inggris.\""
+   ],
+   "setelah": [
+    "Tidak semua bagian harus panjang. Kadang satu kalimat per bagian sudah cukup. Yang penting kelimanya ada."
+   ]
+  },
+  {
+   "judul": "Contoh nyata: dari modul ajar lama jadi kegiatan baru",
+   "paragraf": [
+    "Ini latihan yang paling berguna selama liburan: ambil satu modul ajar atau RPP lama yang menurut Anda kurang hidup, lalu minta AI membantu memperbaikinya. Salin prompt di bawah, ganti bagian dalam [kurung siku], lalu tempel di Claude, Gemini, atau ChatGPT."
+   ],
+   "prompt": "PERAN\nSaya guru [mata pelajaran] kelas [kelas] di [SD/SMP/SMA]. Bantu saya sebagai perancang pembelajaran yang berpengalaman.\n\nTUJUAN\nSaya ingin memperbarui kegiatan untuk materi [topik] supaya murid lebih aktif. Waktu tersedia [jumlah] menit.\n\nDATA KELAS\n- Jumlah murid: [angka]\n- Kemampuan: [contoh: separuh kelas masih lambat membaca soal cerita]\n- Kesalahan yang sering muncul: [contoh: tertukar pembilang dan penyebut]\n- Fasilitas: [contoh: ada proyektor, murid tidak pegang HP]\n\nINI MODUL LAMA SAYA\n[tempel isi modul ajar atau RPP lama]\n\nBENTUK HASIL\n1. Tiga masalah utama dari modul lama (singkat).\n2. Kegiatan baru dalam tabel: menit, kegiatan guru, kegiatan murid.\n3. Satu permainan singkat 10 menit untuk pembuka.\n4. Lima soal cek pemahaman di akhir.\n\nBATASAN\nBahasa sederhana, bisa dijalankan tanpa alat tambahan, maksimal satu halaman.",
+   "tip": "Setelah hasil pertama keluar, jangan langsung pakai. Balas dengan kalimat biasa, misalnya: \"Permainan pembukanya terlalu ramai untuk 36 murid, buat versi yang bisa dilakukan sambil duduk.\" Perbaikan kedua dan ketiga biasanya yang paling bagus."
+  },
+  {
+   "judul": "Tiga kebiasaan yang membedakan guru yang jago prompting",
+   "paragraf": [
+    "**Pertama, minta AI bertanya dulu.** Tambahkan kalimat \"Sebelum menjawab, tanyakan dulu hal yang belum jelas.\" AI akan menanyakan hal yang Anda lupa sebutkan, dan hasilnya jauh lebih pas.",
+    "**Kedua, simpan prompt yang berhasil.** Buat satu catatan (Google Keep, Notes, atau dokumen) berisi prompt yang hasilnya bagus. Lama-lama Anda punya \"perpustakaan prompt\" sendiri yang cocok dengan kelas Anda, bukan kelas orang lain.",
+    "**Ketiga, periksa sebelum dibagikan.** AI bisa salah, terutama soal angka, tanggal, dan fakta sejarah. Anda tetap gurunya. AI membantu menyiapkan, Anda yang memutuskan."
+   ],
+   "awas": "Jangan memasukkan data pribadi murid (nama lengkap, nilai per anak, alamat) ke AI. Cukup gambarkan kondisi kelas secara umum."
+  }
+ ],
+ "tantangan": {
+  "judul": "Ubah satu modul ajar lama malam ini",
+  "isi": "Pilih satu modul ajar yang paling membosankan menurut Anda. Pakai prompt di atas, perbaiki minimal dua kali dengan kalimat biasa, lalu simpan hasil terbaiknya. Besok malam kita pakai skill yang sama untuk membuat game edukasi pertama Anda."
+ },
+ "penutup": [
+  "Skill ini terlihat sederhana, tapi semua artikel di seri ini bergantung padanya. Game, website kelas, video, sampai poster, semuanya dimulai dari brief yang jelas."
+ ],
+ "tautan": [
+  {"label": "Rumus prompt lengkap dengan pemasang otomatis", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/rumus-prompt"},
+  {"label": "Kenalan dengan Claude untuk guru", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/kenalan-claude"},
+  {"label": "Galeri prompt gratis untuk guru", "ket": "Siap salin", "url": "https://demoprompt.edugamelabs.com/id"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/id/"},
+  {"label": "Gabung grup WhatsApp komunitas guru (gratis)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"}
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-1*\n\nBanyak guru sibuk mengumpulkan \"prompt sakti\" untuk liburan. Tapi coba jujur: berapa yang benar-benar terpakai?\n\nMasalahnya, prompt orang lain dibuat untuk kelas orang lain. AI itu seperti asisten baru yang pintar, tapi belum pernah masuk ke kelas kita. Kalau kita cuma bilang \"buatkan kuis pecahan\", dia terpaksa menebak.\n\nMalam ini saya tulis artikel tentang satu skill yang jadi dasar semua skill AI lain: *memberi brief yang jelas*. Isinya:\n\n1. Kenapa prompt pendek hasilnya selalu biasa\n2. Rumus 5 bagian (peran, tujuan, data kelas, bentuk hasil, batasan)\n3. Prompt siap salin untuk mengubah modul ajar lama jadi kegiatan baru\n4. Tantangan kecil untuk malam ini\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-02-id\n\nBesok malam: bikin game edukasi pertama ala game yang murid sudah kenal, tanpa coding. Siapa yang sudah coba tantangan malam ini, ceritakan hasilnya di grup ya 🙏"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-02-ms",
+ "tanggal": "2026-12-02",
+ "bahasa": "ms",
+ "hari_ke": 1,
+ "skill": "Prompting AI",
+ "waktu_baca": 7,
+ "judul": "Ramai cikgu sibuk cari \"prompt ajaib\" masa cuti. Padahal skill paling berguna cuma satu: beri arahan yang jelas kepada AI",
+ "dek": "Cuti sekolah ialah masa terbaik untuk belajar AI tanpa dikejar waktu kelas. Tapi yang perlu dipelajari bukan koleksi prompt, sebaliknya satu tabiat: terangkan tugas kepada AI macam terangkan kepada pembantu baharu.",
+ "pembuka": [
+  "Cuba ingat kali terakhir cikgu simpan \"100 prompt ChatGPT untuk cikgu\". Berapa yang betul-betul dipakai? Kebanyakan cikgu jawab: hampir tiada. Prompt orang lain dibuat untuk kelas orang lain. Bila dipakai dalam kelas kita, hasilnya terasa umum, terlalu panjang, atau tak kena dengan murid kita.",
+  "Masalahnya bukan pada AI. AI macam pembantu baharu yang sangat pandai tapi belum pernah masuk kelas cikgu. Dia tak tahu murid cikgu Tahun berapa, silibus dah sampai mana, atau berapa minit masa yang ada. Kalau kita cuma tulis \"buatkan soalan pecahan\", dia terpaksa meneka.",
+  "Jadi malam pertama siri ini kita mula dengan skill yang jadi asas semua skill lain minggu ini (game, laman web, video, reka bentuk): **beri arahan yang jelas**. Bila skill ini dah kuat, cikgu boleh tulis prompt sendiri untuk apa saja."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa prompt pendek hasilnya biasa-biasa saja",
+   "paragraf": [
+    "Bayangkan dua cikgu minta benda yang sama. Cikgu pertama tulis: \"Buatkan kuiz pecahan.\" Cikgu kedua tulis: \"Saya cikgu Matematik Tahun 4. Murid saya baru belajar pecahan setara dan selalu keliru antara pengangka dan penyebut. Buatkan 10 soalan objektif dari mudah ke susah, guna contoh makanan yang dekat dengan budak Malaysia, dan beri penerangan ringkas untuk setiap jawapan.\"",
+    "Kedua-duanya guna AI yang sama. Hasil cikgu kedua hampir pasti terus boleh dipakai, manakala cikgu pertama kena ulang beberapa kali. Bezanya bukan pada ayat ajaib, tapi pada **maklumat** yang diberi."
+   ],
+   "tip": "Peraturan mudah: kalau cikgu kena terangkan tugas ini kepada guru praktikal yang baru sampai, apa yang cikgu akan cerita? Semua itu juga perlu diceritakan kepada AI."
+  },
+  {
+   "judul": "Formula 5 bahagian yang boleh dipakai untuk tugas apa saja",
+   "paragraf": [
+    "Cikgu tak perlu hafal ratusan prompt. Cukup ingat lima bahagian ini, lepas tu isi ikut keperluan:"
+   ],
+   "langkah": [
+    "**Peranan**: siapa cikgu dan siapa AI. Contoh: \"Saya cikgu Sains Tingkatan 2. Bantu saya sebagai perancang pengajaran.\"",
+    "**Matlamat**: hasil apa yang cikgu mahu dan untuk apa. Contoh: \"Saya perlukan bahan untuk satu waktu 60 minit tentang sistem respirasi.\"",
+    "**Data kelas**: keadaan murid supaya hasilnya kena. Bilangan murid, tahap kebolehan, kesilapan yang selalu berlaku, kemudahan (ada projektor atau tidak, murid pegang telefon atau tidak).",
+    "**Bentuk hasil**: format yang cikgu mahu. Jadual, senarai soalan, langkah aktiviti, skrip, atau game yang boleh dimainkan.",
+    "**Had**: apa yang tak boleh. Contoh: \"Bahasa mudah untuk budak 14 tahun, maksimum satu muka surat, jangan guna istilah Inggeris.\""
+   ],
+   "setelah": [
+    "Tak semua bahagian kena panjang. Kadang-kadang satu ayat setiap bahagian dah cukup. Yang penting kelima-limanya ada."
+   ]
+  },
+  {
+   "judul": "Contoh sebenar: RPH lama jadi aktiviti baharu",
+   "paragraf": [
+    "Ini latihan paling berguna sepanjang cuti: ambil satu RPH lama yang cikgu rasa kurang hidup, kemudian minta AI bantu baiki. Salin prompt di bawah, tukar bahagian dalam [kurungan], kemudian tampal dalam Claude, Gemini atau ChatGPT."
+   ],
+   "prompt": "PERANAN\nSaya cikgu [subjek] [Tahun/Tingkatan] di [sekolah rendah/menengah]. Bantu saya sebagai perancang pengajaran yang berpengalaman.\n\nMATLAMAT\nSaya mahu kemas kini aktiviti untuk topik [topik] supaya murid lebih aktif. Masa yang ada [jumlah] minit.\n\nDATA KELAS\n- Bilangan murid: [nombor]\n- Tahap kebolehan: [contoh: separuh kelas masih lambat membaca soalan berayat]\n- Kesilapan biasa: [contoh: keliru pengangka dan penyebut]\n- Kemudahan: [contoh: ada projektor, murid tak pegang telefon]\n\nINI RPH LAMA SAYA\n[tampal isi RPH lama]\n\nBENTUK HASIL\n1. Tiga masalah utama RPH lama (ringkas).\n2. Aktiviti baharu dalam jadual: minit, aktiviti cikgu, aktiviti murid.\n3. Satu permainan ringkas 10 minit untuk set induksi.\n4. Lima soalan semak kefahaman di akhir.\n\nHAD\nBahasa mudah, boleh dijalankan tanpa alat tambahan, maksimum satu muka surat.",
+   "tip": "Bila hasil pertama keluar, jangan terus pakai. Balas dengan ayat biasa, contohnya: \"Permainan set induksi terlalu bising untuk 35 murid, buat versi yang boleh dibuat sambil duduk.\" Pembaikan kedua dan ketiga biasanya yang paling elok."
+  },
+  {
+   "judul": "Tiga tabiat cikgu yang pandai prompting",
+   "paragraf": [
+    "**Pertama, minta AI tanya dulu.** Tambah ayat \"Sebelum jawab, tanya dulu perkara yang belum jelas.\" AI akan tanya benda yang cikgu terlupa sebut, dan hasilnya jauh lebih kena.",
+    "**Kedua, simpan prompt yang menjadi.** Buat satu nota (Google Keep, Notes atau dokumen) untuk prompt yang hasilnya bagus. Lama-lama cikgu ada \"perpustakaan prompt\" sendiri yang sesuai dengan kelas cikgu, bukan kelas orang lain.",
+    "**Ketiga, semak sebelum kongsi.** AI boleh salah, terutama nombor, tarikh dan fakta sejarah. Cikgu tetap gurunya. AI bantu sediakan, cikgu yang buat keputusan."
+   ],
+   "awas": "Jangan masukkan data peribadi murid (nama penuh, markah setiap murid, alamat) ke dalam AI. Cukup gambarkan keadaan kelas secara umum."
+  }
+ ],
+ "tantangan": {
+  "judul": "Baiki satu RPH lama malam ini",
+  "isi": "Pilih satu RPH yang paling membosankan pada pendapat cikgu. Guna prompt di atas, baiki sekurang-kurangnya dua kali dengan ayat biasa, kemudian simpan hasil terbaik. Esok malam kita guna skill yang sama untuk bina game pendidikan pertama cikgu."
+ },
+ "penutup": [
+  "Skill ini nampak mudah, tapi semua artikel dalam siri ini bergantung padanya. Game, laman web kelas, video, sampai poster, semuanya bermula dengan arahan yang jelas."
+ ],
+ "tautan": [
+  {"label": "Formula prompt lengkap dengan pemasang automatik", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/formula-prompt"},
+  {"label": "Kenali Claude untuk cikgu", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/kenali-claude"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-1*\n\nRamai cikgu sibuk kumpul \"prompt ajaib\" masa cuti. Tapi cuba jujur: berapa yang betul-betul dipakai?\n\nMasalahnya, prompt orang lain dibuat untuk kelas orang lain. AI ni macam pembantu baharu yang pandai, tapi belum pernah masuk kelas kita. Kalau kita cuma tulis \"buatkan kuiz pecahan\", dia terpaksa meneka.\n\nMalam ni saya tulis artikel tentang satu skill yang jadi asas semua skill AI lain: *beri arahan yang jelas*. Isinya:\n\n1. Kenapa prompt pendek hasilnya biasa-biasa\n2. Formula 5 bahagian (peranan, matlamat, data kelas, bentuk hasil, had)\n3. Prompt sedia salin untuk tukar RPH lama jadi aktiviti baharu\n4. Cabaran kecil untuk malam ni\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-02-ms\n\nEsok malam: bina game pendidikan pertama ala game yang murid dah kenal, tanpa coding. Siapa dah cuba cabaran malam ni, kongsi hasil dalam grup ya 🙏"
+}
