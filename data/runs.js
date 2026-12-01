@@ -1,5 +1,293 @@
 window.RUNS = [
  {
+  "id": "2026-12-01-1657-x",
+  "waktu": "2026-12-01T16:57:00+07:00",
+  "sumber": "X",
+  "kueri": "Timeline For you (di-scroll lebih dalam)",
+  "catatan_sumber": "22 postingan baru dikumpulkan dari timeline @AuzanHasfi dalam 12 kali scroll, iklan bertanda 'Ad' sudah tersaring otomatis (satu postingan 'Paid partnership' Dreamina juga tidak dipakai), lalu dipilih 10 yang paling relevan. Postingan dengan repo dan teks terpotong dibuka satu per satu; tautan repo diambil dari pengalihan t.co supaya namanya pasti benar. Tidak ada postingan yang sama dengan run sebelumnya.",
+  "ringkas": "Video tanpa AI video generator makin jadi “jualan” utama: anime, kertas lipat, dan explainer tangan semuanya dibuat dari kode, sementara orang Indonesia justru sedang ramai menang kontes dan mencetak uang dari video AI.",
+  "pembuka": [
+   "Benang merah jam ini ada dua yang saling melengkapi. Pertama, kreator dari Jepang, Brasil, dan Amerika sama-sama memamerkan video yang dibuat dari kode, bukan dari model video: anime tiga karakter dengan lapisan sel terpisah (#2, 12,7 ribu tayangan), maket kertas Hogwarts dari three.js (#3), dan skill anidoodle yang membuat explainer gambar tangan dalam 32 gaya lengkap dengan musik (#1). Kedua, timeline Indonesia sedang demam “uang dari AI”: kreator Indonesia menang kontes PixVerse berhadiah 100 ribu dolar (#5), lalu ada yang pamer penghasilan video AI bulan November (#6, 20 ribu tayangan) dan jualan template Excel ke luar negeri (#7).",
+   "Tiga hal paling layak diambil Auzan jam ini. Pertama, kalimat “dibuat tanpa AI video, 100% kode” sedang menjadi pemikat; video Anda sudah dibuat dengan cara itu, jadi tinggal diucapkan terang-terangan di promosi Prompt Generator Video. Kedua, struktur lelucon video #2 (lapisan yang dicopot satu per satu saat “bajet dipotong”) bisa diterjemahkan jadi konten cikgu yang lucu dan sekaligus memamerkan teknik. Ketiga, daftar repo per profesi seperti #4 (1.000 simpanan) membuka peluang thread “studio kreator edukasi dalam 10 alat” yang belum banyak dibuat untuk pasar Indonesia dan Malaysia."
+  ],
+  "skor_peluang": 8,
+  "insight": [
+   {
+    "label": "Format",
+    "judul": "“Tanpa AI video” kini jadi kalimat pemikat, bukan kekurangan",
+    "isi": "Tiga postingan jam ini menjadikan ketiadaan model video sebagai daya tarik: #2 menulis “dibuat tanpa AI video generatif” dan mendapat 185 suka serta 12,7 ribu tayangan, #3 menulis “100% kode, tanpa Blender, tanpa aset 3D”, dan #1 menjual skill yang berjalan di komputer sendiri tanpa langganan. Penonton tampaknya sudah jenuh dengan klip AI yang mirip satu sama lain, sehingga “dibuat dari kode” terdengar seperti keahlian, bukan jalan pintas. Ini persis cara kerja video Anda (Remotion, Canvas, three.js), jadi kalimat itu bisa langsung dipakai sebagai pembuka promosi Prompt Generator Video.",
+    "rujukan": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "label": "Copywriting",
+    "judul": "Lelucon yang menjelaskan tekniknya sendiri",
+    "isi": "Video #2 cerdik: ceritanya tentang anime yang anggaran animasinya terus dipotong, dan setiap kali dipotong, lapisannya benar-benar dicopot di layar, mulai dari frame antara, latar, lalu warna. Penonton tertawa sambil sekaligus melihat bahwa video itu tersusun dari lapisan kode. Polanya bisa ditiru untuk konten cikgu: “Sekolah yang bajetnya dipotong” di mana papan, kerusi, lalu warna kelas hilang satu per satu. Lucu, relevan dengan keluhan guru, dan diam-diam memamerkan cara video itu dibuat.",
+    "rujukan": [
+     2
+    ]
+   },
+   {
+    "label": "Permintaan",
+    "judul": "Pasar Indonesia sedang lapar bukti “AI menghasilkan uang”",
+    "isi": "#5 tentang orang Indonesia yang menang kontes PixVerse 100 ribu dolar (sekitar Rp2 miliar, sehari setelah Brillian Alfiandi menang hampir Rp1 miliar) mendapat 6,9 ribu tayangan dan 36 balasan pada postingan serupa. #6 hanya berupa satu kalimat dan tangkapan layar penghasilan video AI November, tetapi meraih 392 suka dan 20 ribu tayangan, tertinggi di antara akun Indonesia jam ini. #7 tentang jualan template Excel ke luar negeri juga meraih 95 suka dalam satu jam. Klaim angka di #5 dan #6 belum bisa dicek dari luar, tetapi minat penontonnya nyata.",
+    "rujukan": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "label": "Alat",
+    "judul": "Kumpulan repo per profesi mulai menggeser daftar repo umum",
+    "isi": "#4 tidak lagi membuat daftar “repo AI terbaik”, melainkan satu studio arsitektur lengkap dalam 17 repo yang tersambung ke Claude Code, dari foto rumah sampai denah, BIM, dan video jalan-jalan 3D. Hasilnya 501 suka, 1.000 simpanan, dan 35 ribu tayangan dalam 13 jam, sementara daftar umum serupa di run sebelumnya rata-rata jauh di bawah itu. Penonton lebih mudah menyimpan daftar yang terasa “untuk profesi saya”. Versi untuk guru, bidan, atau kreator edukasi belum banyak dibuat.",
+    "rujukan": [
+     4
+    ]
+   },
+   {
+    "label": "Peluang",
+    "judul": "Game buatan perorangan dan musik otomatis memperkuat jalur Prompt Generator",
+    "isi": "Astrocade (#8) memamerkan kreator perorangan dengan lebih dari 650 ribu kali main dan menulis bahwa game besar berikutnya akan dibuat “di kamar tidur jam 2 pagi”, 163 suka dan 10 ribu tayangan. Di sisi audio, #10 menyebut Seed Audio 1.5 bisa membuat suara, efek, dan musik dalam lapisan terpisah (335 suka, 18 ribu tayangan), sementara anidoodle (#1) sudah menulis musiknya sendiri. Dua hal ini cocok dengan narasi Anda: satu prompt jadi game, satu skill jadi video bersuara, tanpa studio.",
+    "rujukan": [
+     1,
+     8,
+     10
+    ]
+   }
+  ],
+  "sorotan": [
+   {
+    "jenis": "Repo",
+    "nama": "anidoodle (alexgreensh), skill explainer gambar tangan 32 gaya",
+    "url": "https://x.com/theoardley/status/2127517048641343574",
+    "dari": [
+     1
+    ],
+    "apa": "Skill Claude Code berlisensi Apache-2.0 dengan sekitar 2.500 bintang di GitHub. Deskripsi repo: seni dan animasi yang ditulis sebagai kode, mulai dari ilustrasi, loop, seni web interaktif, video peluncuran, sampai film lengkap dengan musik dalam puluhan gaya, dan hasilnya identik setiap kali dirender. Postingan #1 menyebut 32 gaya gambar tangan dan musik yang ditulis sendiri, semuanya berjalan di komputer pengguna.",
+    "kenapa": "Di run 30 November anidoodle hanya muncul sebagai satu nama dalam daftar panjang; yang baru jam ini adalah sudutnya: “berhenti berlangganan alat explainer”. Postingan kecil (63 suka) tetapi disimpan 144 kali, rasio simpan yang tinggi. Gaya gambar tangan dan musik otomatis melengkapi skill canvas-film-studio Anda yang sudah memakai gaya riso dan tinta, dan lisensinya aman untuk dipelajari serta dipakai.",
+    "untuk_anda": "Pasang di folder uji, buat satu explainer 30 detik “Cara kerja Prompt Generator” dalam tiga gaya anidoodle, lalu bandingkan dengan hasil canvas-film-studio. Gaya yang paling enak dilihat bisa ditambahkan sebagai gaya baru di Prompt Generator Video, dengan atribusi Apache-2.0.",
+    "tautan": [
+     {
+      "label": "anidoodle di GitHub",
+      "url": "https://github.com/alexgreensh/anidoodle"
+     }
+    ]
+   },
+   {
+    "jenis": "Kumpulan repo",
+    "nama": "Studio arsitektur dalam 17 repo untuk Claude Code (@HoodieFade_)",
+    "url": "https://x.com/HoodieFade_/status/2127495114603843732",
+    "dari": [
+     4
+    ],
+    "apa": "Daftar 17 repo yang disusun mengikuti alur kerja arsitek: foto ke denah (Roomsmith, ArchLang, SpatialLM), denah ke 3D (Pascal Editor, 3D New Era AI, Blender MCP, Blender Skills), gambar teknik (SketchUp MCP, AutoCAD MCP, FreeCAD MCP), BIM (rvt-mcp untuk Revit, IFC-Lite, OpenConstructionDesign, mesh2cad), lokasi dan iklim (BlenderGIS, Ladybug), sampai video jalan-jalan dari foto listing (OpenHouse 3D).",
+    "kenapa": "Yang layak ditiru adalah strukturnya, bukan isinya: daftar disusun sebagai satu jalur kerja “foto → denah → 3D → gambar → BIM → lokasi → video” untuk satu profesi. Struktur ini menghasilkan 1.000 simpanan. Blender MCP dan BlenderGIS juga berguna untuk video Anda yang memakai peta dan set 3D.",
+    "untuk_anda": "Buat versi “Studio guru dalam 10 alat” atau “Studio kreator edukasi dalam 10 repo” dengan urutan tahap: ide → naskah → suara → video → kuis → game → jualan, isinya alat yang benar-benar Anda pakai (Remotion, three.js, ElevenLabs, Prompt Generator, game Clawd). Uji BlenderGIS untuk latar peta video Malaysia vs Indonesia berikutnya.",
+    "tautan": [
+     {
+      "label": "OpenHouse 3D",
+      "url": "https://github.com/yunfanye/openhouse-3d"
+     },
+     {
+      "label": "Blender MCP",
+      "url": "https://github.com/ahujasid/mcp-for-blender"
+     },
+     {
+      "label": "Blender Skills",
+      "url": "https://github.com/arjun988/blender-skills"
+     },
+     {
+      "label": "BlenderGIS",
+      "url": "https://github.com/domlysz/BlenderGIS"
+     },
+     {
+      "label": "SpatialLM",
+      "url": "https://github.com/manycore-research/SpatialLM"
+     },
+     {
+      "label": "Pascal Editor",
+      "url": "https://github.com/pascalorg/editor"
+     },
+     {
+      "label": "Ladybug",
+      "url": "https://github.com/ladybug-tools/ladybug"
+     }
+    ]
+   },
+   {
+    "jenis": "Alat",
+    "nama": "Alur anime berlapis tanpa model video (@nakazakifam)",
+    "url": "https://x.com/nakazakifam/status/2127657602318270867",
+    "dari": [
+     2
+    ],
+    "apa": "Video anime komedi tiga karakter yang dibuat tanpa AI video generatif. Karakter, latar, dan warna dibuat sebagai lapisan sel terpisah, mulut digerakkan dengan kepak bibir dan banyak gambar diam, mirip gaya anime beranggaran kecil. Perkakas yang ditulis: Claude Code (Opus 5.5 dan Fable 5.2), Codex dengan GPT-Image untuk gambar, ElevenLabs untuk suara, Soniox untuk transkrip, BiRefNet untuk memotong latar, Sound Effect Lab dan Epidemic Sound untuk efek, lalu FFmpeg.",
+    "kenapa": "Ini resep yang hampir sama dengan pipa video Anda, hanya ditambah BiRefNet untuk memisahkan karakter dari latar dan gaya “anime murah” yang hemat frame. Gaya ini cocok untuk explainer dialog dua atau tiga tokoh, misalnya cikgu, murid, dan Clawd, tanpa perlu animasi penuh.",
+    "untuk_anda": "Coba satu episod dialog 45 detik dengan tiga tokoh berlapis (latar sekolah, tokoh, warna) dan kepak bibir ikut suara Daud. Simpan sebagai gaya “Anime hemat bajet” di Prompt Generator Video kalau hasilnya layak.",
+    "tautan": [
+     {
+      "label": "BiRefNet",
+      "url": "https://github.com/ZhengPeng7/BiRefNet"
+     }
+    ]
+   },
+   {
+    "jenis": "Alat",
+    "nama": "Seed Audio 1.5 (disebut oleh @EHuanglu)",
+    "url": "https://x.com/EHuanglu/status/2127659945281851774",
+    "dari": [
+     10
+    ],
+    "apa": "Menurut postingan, Seed Audio 1.5 bisa membuat suara setara studio, efek suara, dan musik untuk video apa pun, lalu memisahkannya dalam lapisan berbeda. Postingan meraih 335 suka dan 18 ribu tayangan dalam 2 jam dan diberi label “Made with AI”.",
+    "kenapa": "Status lisensi dan cara aksesnya tidak disebut di postingan, jadi belum bisa dipastikan apakah ini model terbuka atau layanan berbayar. Klaim “audio AI sudah selesai” juga belum bisa dicek. Yang menarik bagi Anda adalah lapisan terpisah: suara, efek, dan musik bisa diatur volumenya sendiri, sesuai aturan Anda bahwa musik harus pelan di bawah narasi.",
+    "untuk_anda": "Jangan pindah dulu dari ElevenLabs dan pustaka SFX yang sudah ada. Catat saja sebagai kandidat, dan ketika aksesnya jelas, uji satu video pendek untuk membandingkan efek suaranya dengan pustaka 22 SFX kelas Anda.",
+    "tautan": []
+   }
+  ],
+  "aksi": [
+   {
+    "judul": "Video “Sekolah yang bajetnya dipotong” dengan lapisan yang dicopot satu per satu",
+    "langkah": "Tiru struktur lelucon #2 untuk pasar Malaysia: cikgu berkata “Mulai bulan ini bajet sekolah dipotong separuh”, lalu di layar kerusi hilang, papan putih hilang, warna kelas hilang, sampai tinggal garis. Buat dengan enjin plate kelas yang sudah ada (setiap lapisan satu objek three.js atau Canvas), 40 sampai 50 detik, takarir BM dan EN, tutup dengan “Komen TOOLS”. Kalimat promosinya: “Video ini dibuat tanpa AI video, 100% kod.”",
+    "produk": "Prompt Generator Video · konten cikgu",
+    "usaha": "2 sampai 3 jam"
+   },
+   {
+    "judul": "Thread “Studio kreator edukasi dalam 10 alat”",
+    "langkah": "Pakai struktur #4: satu baris per tahap kerja, nama alat, satu kalimat fungsinya, dan tautannya. Urutan usulan: ide (Prompt Generator) → naskah (Claude) → suara (ElevenLabs) → video kode (Remotion, three.js, anidoodle) → takarir → game (koleksi Clawd) → DM otomatis (Zernio). Terbitkan di X dan Threads dalam bahasa Indonesia dan versi BM, tutup dengan “guru dan kreator, mana yang sudah Anda pakai?”.",
+    "produk": "Prompt Generator · Masterclass AI",
+    "usaha": "45 menit"
+   },
+   {
+    "judul": "Uji anidoodle untuk satu explainer produk",
+    "langkah": "Pasang anidoodle di folder uji baru di Downloads, minta explainer 30 detik “Dari ide ke game kelas dalam 3 langkah” dalam tiga gaya berbeda, render, lalu pilih satu. Unggah hasilnya ke IG dan Threads dengan kalimat “explainer ini dibuat di laptop sendiri, tanpa langganan”, dan catat gaya mana yang bisa masuk Prompt Generator Video.",
+    "produk": "Prompt Generator Video",
+    "usaha": "1 jam"
+   },
+   {
+    "judul": "Konten jujur “uang dari AI” untuk pasar Indonesia",
+    "langkah": "Manfaatkan minat yang terlihat di #5, #6, dan #7, tetapi dengan sudut yang lebih membumi: bukan hadiah miliaran, melainkan “3 produk digital kecil yang bisa dibuat guru dengan AI dalam seminggu” (template lembar kerja, game kuis kelas, prompt siap pakai). Sertakan contoh nyata dari produk Anda sendiri dan hindari janji angka penghasilan. Tutup dengan CTA Masterclass AI di lpindo.",
+    "produk": "Masterclass AI · Mentoring 1-on-1",
+    "usaha": "1 jam"
+   }
+  ],
+  "postingan": [
+   {
+    "no": 1,
+    "penulis": "theoardley",
+    "nama": "Theo",
+    "url": "https://x.com/theoardley/status/2127517048641343574",
+    "tanggal": "2026-12-01T04:36:00+07:00",
+    "tanggal_label": "1 Des, 04.36",
+    "statistik": "1 · 5 · 63 · 3,8 rb",
+    "ringkasan": "Theo mengajak berhenti membayar langganan alat video explainer dan membagikan anidoodle, skill Claude Code gratis yang membuat explainer dan film bergaya gambar tangan dalam 32 gaya sekaligus menulis musiknya, semuanya berjalan di komputer sendiri. Postingannya disimpan 144 kali.",
+    "teks": "F*CK EXPLAINER VIDEO SUBSCRIPTIONS\n\ngithub.com/alexgreensh/an…\n\nfree Claude Code skill that makes hand-drawn explainers and films in 32 styles and writes the music too (on ur own PC). save it"
+   },
+   {
+    "no": 2,
+    "penulis": "nakazakifam",
+    "nama": "中崎工房 | AIで1時間の仕事を5分で終わらせる人",
+    "url": "https://x.com/nakazakifam/status/2127657602318270867",
+    "tanggal": "2026-12-01T13:54:00+07:00",
+    "tanggal_label": "1 Des, 13.54",
+    "statistik": "4 · 29 · 183 · 12 rb",
+    "ringkasan": "Kreator Jepang membuat anime komedi tiga karakter tanpa AI video generatif, dengan cerita tentang anime yang anggaran animasinya terus dipotong. Setiap kali anggaran dipotong, lapisan frame antara, latar, dan warna benar-benar dilepas di layar. Ia juga membagikan daftar perkakasnya, dari Claude Code sampai FFmpeg.",
+    "teks": "(diterjemahkan dari bahasa Jepang) Video bergaya anime yang dibuat tanpa AI video generatif. Kali ini saya mencoba membuat anime komedi dengan tiga karakter yang saling berbalas.\nTemanya “anime yang anggaran animasinya terus dipotong”, dan saya memanfaatkan fakta bahwa video ini dibuat dengan lapisan sel.\n\nSetelah karakter berkata “Mulai bulan ini anggaran animasi dipotong separuh”, anggaran terus dipotong lagi: frame antara, latar, lalu pewarnaan. Setiap kali, frame di antara gerakan dibuang sehingga animasinya patah-patah, sel latar menghilang, dan warnanya dikupas. Karena latar, karakter, dan warna dibuat di lapisan terpisah, rasanya seperti melepas lapisan itu satu per satu.\n\nNuansanya agak mirip anime hemat animasi seperti Takanotsume yang mengandalkan kepak mulut dan gambar diam, jadi mungkin berguna untuk konten semacam itu atau video penjelasan di mana karakter saling berdiskusi.\n\nPerkakas: Claude Code (Opus 5.5 / Fable 5.2) / Codex (GPT-Image) / ElevenLabs / Soniox / BiRefNet / Sound Effect Lab / Epidemic Sound / FFmpeg"
+   },
+   {
+    "no": 3,
+    "penulis": "kaulabs",
+    "nama": "kauana",
+    "url": "https://x.com/kaulabs/status/2127501168431841594",
+    "tanggal": "2026-12-01T03:33:00+07:00",
+    "tanggal_label": "1 Des, 03.33",
+    "statistik": "6 · 2 · 62 · 1,9 rb",
+    "ringkasan": "Kreator Brasil membuat adegan dunia sihir yang terlihat seperti maket kertas difilmkan stop-motion, padahal sepenuhnya kode JavaScript dan three.js dengan skill papercraft dari @xikhar. Skill papercraft sudah disorot di run 30 November; yang baru di sini adalah contoh adegan malam dengan pencahayaan kastel.",
+    "teks": "(diterjemahkan dari bahasa Portugis) kelihatannya seperti maket kertas yang difilmkan stop-motion, tapi bukan. ini 100% kode, tanpa Blender, tanpa aset 3D, dan tanpa AI video generatif. cuma JavaScript + @threejs + skill open-source \"papercraft\" dari @xikhar.\n\nGolden Snitch dalam Quidditch, pondok Hagrid, dan kastel Hogwarts yang menyala di malam hari 🪄"
+   },
+   {
+    "no": 4,
+    "penulis": "HoodieFade_",
+    "nama": "Hoodie",
+    "url": "https://x.com/HoodieFade_/status/2127495114603843732",
+    "tanggal": "2026-12-01T03:08:00+07:00",
+    "tanggal_label": "1 Des, 03.08",
+    "statistik": "10 · 63 · 501 · 35 rb",
+    "ringkasan": "Daftar 17 repo GitHub gratis yang tersambung ke Claude Code dan disusun sebagai satu studio arsitektur, dari foto rumah ke denah, model 3D, gambar teknik, BIM, data lokasi, sampai video jalan-jalan. Postingan ditutup dengan pertanyaan provokatif kepada arsitek dan disimpan sekitar 1.000 kali.",
+    "teks": "HOLY F*CK, a full architecture studio in 17 repos, 100% free.\n\nArchitects are not going to like this.\n\n17 GitHub repos that plug straight into Claude Code:\n\n01 OpenHouse 3D → Listing photos to walkthrough video.\n02 Roomsmith → Room photos to measured plans.\n03 ArchLang → Floor plans as code, with dimensions.\n04 SpatialLM → Room scans to walls, doors, windows.\n05 Pascal Editor → Edit the whole building in 3D.\n06 3D New Era AI → Let Claude furnish every room.\n07 Blender MCP → Model the house in Blender.\n08 Blender Skills → 94 pro Blender workflows.\n09 SketchUp MCP → Drive SketchUp from chat.\n10 AutoCAD MCP → Draw DWG plans hands-free.\n11 FreeCAD MCP → Parametric parts and details.\n12 BIMwright → Query and edit Revit models.\n13 IFC-Lite → Open and check BIM files.\n14 OpenConstructionDesign → CAD-BIM your AI can drive.\n15 mesh2cad → Turn scans into editable CAD.\n16 BlenderGIS → Real site terrain from maps.\n17 Ladybug → Sun and climate studies.\n\nPhoto → plan → 3D → drawings → BIM → site → walkthrough.\n\nThe harness that runs stacks like this is in the article below ↓\n\nArchitects, be honest: how much of what you charge for is Claude already doing?"
+   },
+   {
+    "no": 5,
+    "penulis": "orpheuskaze",
+    "nama": "orpheuzkaze",
+    "url": "https://x.com/orpheuskaze/status/2127628960221766048",
+    "tanggal": "2026-12-01T12:00:00+07:00",
+    "tanggal_label": "1 Des, 12.00",
+    "statistik": "27 · 12 · 152 · 7 rb",
+    "ringkasan": "Kabar bahwa seorang kreator Indonesia memenangkan kontes PixVerse berhadiah 100 ribu dolar, sehari setelah Brillian Alfiandi menang hampir Rp1 miliar di kontes lain. Videonya berdurasi 15 menit bernuansa kota neon ala Cyberpunk, dan penulis menegaskan bahwa membuat video AI sebagus itu tidak mudah. Nama pemenang dan nilai hadiah belum dicek dari sumber resmi PixVerse.",
+    "teks": "GILA! ORANG INDO INI MENANG KONTES @PixVerse dengan hadiah $100K USD alias hampir Rp2 miliar! 🔥\n\nKemarin ada Bang Brillian Alfiandi yang menang hampir Rp1 miliar, sekarang ada lagi orang Indonesia yang menang kontes AI internasional.\n\nVideo abang ini juga keren banget, durasinya… (diterjemahkan ulang dari tampilan X) 15 menit dan kontinuitasnya rapi sekali. Nuansanya mengingatkan pada Cyberpunk, apalagi dengan istilah Chrome dan Neon City. Ternyata kreator AI Indonesia tidak main-main, siapa bilang pakai AI itu gampang? Ini videonya, versi lengkap di bawah 👇"
+   },
+   {
+    "no": 6,
+    "penulis": "apilpirman",
+    "nama": "Apil",
+    "url": "https://x.com/apilpirman/status/2127646601527382443",
+    "tanggal": "2026-12-01T13:55:00+07:00",
+    "tanggal_label": "3 jam lalu",
+    "statistik": "30 · 28 · 392 · 20 rb",
+    "ringkasan": "Kreator Indonesia membagikan penghasilan dari video AI selama November yang menurutnya belum termasuk yang masuk lewat PayPal. Isinya hanya satu kalimat dengan tangkapan layar, tetapi jadi postingan akun Indonesia dengan tayangan tertinggi jam ini. Angka penghasilannya tidak terbaca dari teks dan belum bisa dicek.",
+    "teks": "(diterjemahkan dari bahasa Indonesia) Penghasilan video AI bulan November sejauh ini, itu pun belum termasuk yang di PayPal 😭😭"
+   },
+   {
+    "no": 7,
+    "penulis": "dhanyindraswara",
+    "nama": "Dhany",
+    "url": "https://x.com/dhanyindraswara/status/2127688484802711765",
+    "tanggal": "2026-12-01T15:57:00+07:00",
+    "tanggal_label": "1 jam lalu",
+    "statistik": "9 · 3 · 95 · 3,6 rb",
+    "ringkasan": "Kreator Indonesia bercerita bahwa mencari uang dari pembeli luar negeri itu menyenangkan, dengan berjualan template Excel, dan menyatakan tidak menyembunyikan caranya. Dalam satu jam postingan ini sudah meraih 95 suka.",
+    "teks": "(diterjemahkan dari bahasa Indonesia) 🤣🤣🤣🤣\n\nCari duit di luar negeri seru banget.\n\nJualan template Excel. Tanpa gatekeeping."
+   },
+   {
+    "no": 8,
+    "penulis": "PlayAstrocade",
+    "nama": "Astrocade",
+    "url": "https://x.com/PlayAstrocade/status/2127485751462117605",
+    "tanggal": "2026-12-01T02:55:00+07:00",
+    "tanggal_label": "14 jam lalu",
+    "statistik": "18 · 17 · 163 · 10 rb",
+    "ringkasan": "Platform game Astrocade memamerkan satu kreator perorangan yang game-nya sudah dimainkan lebih dari 650 ribu kali. Pesannya: game besar berikutnya tidak akan dibuat studio, tetapi oleh seseorang di kamarnya jam 2 pagi dengan sebuah ide.",
+    "teks": "This creator already has 650K+ plays on Astrocade. \n \nThe next big game won't be made by a game studio. It'll be made by someone in their bedroom at 2am with an idea."
+   },
+   {
+    "no": 9,
+    "penulis": "claudeai",
+    "nama": "Claude",
+    "url": "https://x.com/claudeai/status/2127510153205608636",
+    "tanggal": "2026-12-01T04:55:00+07:00",
+    "tanggal_label": "12 jam lalu",
+    "statistik": "384 · 578 · 7,3 rb · 818 rb",
+    "ringkasan": "Anthropic mengumumkan fitur Projects kini dalam versi beta untuk paket Team dan Enterprise. Claude bisa menerima pekerjaan besar seperti menjawab dokumen tender atau migrasi kode, lalu membaginya menjadi beberapa utas yang berjalan paralel. Sebelumnya fitur ini dirilis untuk sebagian pengguna Pro dan Max di sesi cloud Claude Code.",
+    "teks": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel."
+   },
+   {
+    "no": 10,
+    "penulis": "EHuanglu",
+    "nama": "el.cine",
+    "url": "https://x.com/EHuanglu/status/2127659945281851774",
+    "tanggal": "2026-12-01T14:55:00+07:00",
+    "tanggal_label": "2 jam lalu",
+    "statistik": "28 · 39 · 335 · 18 rb",
+    "ringkasan": "el.cine menyebut Seed Audio 1.5 bisa membuat suara bermutu studio, efek suara, dan musik untuk video apa pun, lalu memisahkannya dalam lapisan berbeda. Klaim “audio AI sudah terpecahkan” adalah opini penulis dan belum bisa diuji dari postingan saja.",
+    "teks": "AI voice is finally solved\n\nSeed Audio 1.5 now can generate studio level voices, sfx and music for any video and.. even split them in separate layers"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-0406-x",
   "waktu": "2026-12-01T04:06:00+07:00",
   "sumber": "X",
