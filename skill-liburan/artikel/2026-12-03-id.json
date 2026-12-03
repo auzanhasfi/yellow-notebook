@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-03-id",
+ "tanggal": "2026-12-03",
+ "bahasa": "id",
+ "hari_ke": 2,
+ "skill": "Membuat game edukasi",
+ "waktu_baca": 8,
+ "judul": "Liburan ini saya makin ketagihan bikin game sendiri. Kali ini game ala Mobile Legends untuk kelas Matematika, tanpa coding",
+ "dek": "Murid yang malas mengerjakan latihan soal sering rela bermain game berjam-jam. Malam ini kita pakai kebiasaan itu: membuat game edukasi yang meminjam rasa game yang sudah mereka kenal, lengkap dengan soal Matematika, tanpa menulis satu baris kode pun.",
+ "pembuka": [
+  "Awalnya saya hanya iseng. Di kelas, murid-murid sulit dibuat tenang saat latihan soal, tapi begitu istirahat mereka langsung berkerumun membicarakan game di HP. Saya jadi bertanya: kalau mereka sudah hafal aturan game itu, kenapa soal-soal kita tidak dimasukkan saja ke dalam permainan yang terasa sama?",
+  "Jawabannya ternyata lebih mudah dari yang saya kira. Dengan prompt yang jelas (skill malam pertama), AI bisa menuliskan satu game lengkap yang langsung bisa dimainkan di browser. Pahlawan, musuh, tombol serang, nyawa, dan soal Matematika sebagai \"senjata\"-nya. Saya hanya menjelaskan aturan mainnya, AI yang menulis kodenya.",
+  "Malam ini saya tuliskan langkah demi langkah yang saya pakai, supaya Anda bisa membuat game pertama sebelum liburan selesai. Anda tidak perlu bisa coding, dan Anda bisa mulai dengan alat gratis."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa murid mau bermain game yang \"terasa\" seperti game favorit mereka",
+   "paragraf": [
+    "Murid tidak perlu diajari cara bermain game yang sudah mereka kenal. Pola dasarnya sudah ada di kepala mereka: ada pahlawan, ada musuh yang datang bergelombang, ada nyawa, ada tombol yang harus ditekan pada saat yang tepat. Kalau game edukasi Anda memakai pola yang sama, murid langsung paham tanpa penjelasan panjang, dan energi mereka tertuju ke soalnya.",
+    "Satu catatan penting: yang kita pinjam hanya **pola permainan**, bukan nama, gambar, atau karakter milik game aslinya. Jadi jangan minta AI menyalin tokoh atau logo game komersial. Minta saja \"game pertarungan pahlawan melawan monster dalam arena, gaya permainan tim\" lalu beri nama dan tokoh Anda sendiri. Hasilnya aman dibagikan dan terasa lebih milik kelas Anda."
+   ],
+   "tip": "Tanyakan ke murid: \"Game apa yang paling sering kamu mainkan?\" Jawabannya jadi bahan gratis untuk game kelas berikutnya."
+  },
+  {
+   "judul": "Alat yang dipakai dan apa yang perlu disiapkan",
+   "paragraf": [
+    "Ada dua hal yang perlu disiapkan: akun AI dan satu topik yang jelas."
+   ],
+   "langkah": [
+    "**Akun AI.** Claude (claude.ai) memiliki fitur Artifacts yang menampilkan game langsung di samping percakapan, sehingga Anda bisa mencoba hasilnya saat itu juga. Ada paket gratis dengan batas pemakaian harian. Gemini dan ChatGPT juga bisa menulis game, tetapi cara menampilkannya bisa berbeda dan kadang perlu langkah tambahan.",
+    "**Satu topik sempit.** Jangan \"seluruh Matematika kelas 5\". Pilih satu subtopik, misalnya \"penjumlahan pecahan berpenyebut berbeda\". Semakin sempit, semakin pas soalnya.",
+    "**Daftar kesalahan umum murid.** Misalnya \"menjumlahkan penyebutnya juga\". Kesalahan ini bisa dijadikan pilihan jawaban pengecoh yang bagus.",
+    "**Perangkat uji.** Siapkan HP atau laptop yang akan dipakai murid, supaya Anda bisa mengecek tampilannya."
+   ]
+  },
+  {
+   "judul": "9 langkah dari ide sampai game bisa dimainkan",
+   "paragraf": [
+    "Urutan ini yang saya pakai berulang kali. Langkah 5 sampai 8 adalah yang paling menentukan: jangan puas dengan hasil pertama."
+   ],
+   "langkah": [
+    "Tentukan topik sempit dan kelasnya (contoh: Matematika kelas 5, pecahan berpenyebut berbeda).",
+    "Pilih pola game yang murid kenal (arena pertarungan, lari mengejar, tembak sasaran, tebak cepat).",
+    "Tulis tiga aturan inti: apa yang dilakukan pemain, kapan soal muncul, apa yang terjadi kalau jawaban benar atau salah.",
+    "Salin prompt di bagian berikutnya, isi bagian dalam [kurung siku], lalu kirim ke Claude.",
+    "Tunggu game muncul, lalu **mainkan sendiri** sampai selesai satu putaran.",
+    "Catat hal yang janggal: soal terlalu mudah, tombol terlalu kecil di HP, tulisan terpotong.",
+    "Minta perbaikan satu per satu dengan kalimat biasa (contoh: \"Perbesar tombol jawaban untuk layar HP\").",
+    "Periksa **semua soal dan kunci jawabannya** satu per satu. AI bisa keliru berhitung.",
+    "Bagikan ke murid (lihat bagian terakhir) dan amati mereka bermain."
+   ]
+  },
+  {
+   "judul": "Prompt siap salin: game pertarungan pahlawan dengan soal Matematika",
+   "paragraf": [
+    "Salin prompt ini ke Claude. Ganti semua isian dalam [kurung siku]. Kalau ingin gaya yang berbeda, ganti bagian PERMAINAN-nya."
+   ],
+   "prompt": "PERAN\nKamu adalah pembuat game edukasi web untuk anak sekolah. Saya guru [mata pelajaran] kelas [kelas].\n\nTUJUAN\nBuatkan satu game yang bisa dimainkan langsung di browser HP dan laptop untuk melatih [topik sempit, contoh: penjumlahan pecahan berpenyebut berbeda].\n\nPERMAINAN\n- Pemain memilih satu dari 3 pahlawan buatan sendiri (beri nama dan sifat berbeda, jangan meniru karakter game yang sudah ada).\n- Monster datang bergelombang di arena. Untuk menyerang, pemain harus menjawab satu soal pilihan ganda.\n- Jawaban benar: pahlawan menyerang dan skor bertambah. Jawaban salah: pahlawan kehilangan satu nyawa dan muncul penjelasan singkat jawaban yang benar.\n- Ada 3 nyawa, 5 gelombang, dan monster terakhir di gelombang kelima.\n\nDATA KELAS\n- Kesalahan yang sering muncul: [contoh: menjumlahkan penyebut juga]. Jadikan ini pilihan jawaban pengecoh.\n- Tingkat kesulitan naik bertahap dari gelombang 1 ke 5.\n\nBENTUK HASIL\nSatu file HTML lengkap (HTML, CSS, JavaScript jadi satu) dengan 20 soal. Tampilkan juga daftar soal beserta kunci jawabannya di akhir percakapan supaya saya bisa memeriksa.\n\nBATASAN\nBahasa Indonesia sederhana. Tombol besar dan mudah ditekan di layar HP. Tanpa suara otomatis. Tanpa meminta data pribadi pemain. Gambar cukup dibuat dari bentuk dan warna, tanpa file gambar luar.",
+   "tip": "Setelah game muncul, perbaiki dengan kalimat pendek. Contoh: \"Tambahkan tombol mulai ulang\", \"Buat pahlawan kedua lebih lincah\", \"Tambah 10 soal lagi di tingkat sulit\".",
+   "awas": "Selalu cek kunci jawaban sendiri. AI kadang menulis soal Matematika dengan jawaban yang salah, dan murid akan menemukannya lebih cepat dari Anda."
+  },
+  {
+   "judul": "Membagikan game ke murid dan mengamati hasilnya",
+   "paragraf": [
+    "Setelah game berjalan baik, ada beberapa cara membagikannya. Cara termudah: unduh file HTML-nya lalu unggah ke layanan hosting gratis, kemudian kirim tautannya ke grup kelas. Panduan lengkapnya ada di tautan di akhir artikel.",
+    "Saat murid bermain, perhatikan dua hal: soal mana yang paling sering dijawab salah, dan di mana mereka mulai bosan. Dari situ Anda tahu materi apa yang perlu dijelaskan ulang dan bagian game mana yang perlu diperbaiki. Game ini sekaligus menjadi alat penilaian diagnostik yang menyenangkan."
+   ],
+   "awas": "Jangan meminta murid mengisi nama lengkap atau data pribadi di dalam game. Skor cukup tampil di layar tanpa disimpan ke mana-mana."
+  }
+ ],
+ "tantangan": {
+  "judul": "Buat satu game 5 menit untuk topik minggu depan",
+  "isi": "Pilih satu subtopik yang akan Anda ajarkan setelah liburan. Pakai prompt di atas, mainkan sendiri satu putaran, perbaiki minimal dua hal, dan periksa semua kunci jawabannya. Besok malam kita pakai cara yang sama untuk membuat website kelas pertama Anda."
+ },
+ "penutup": [
+  "Game pertama biasanya belum sempurna, dan itu tidak apa-apa. Yang penting Anda sudah melihat sendiri bahwa membuat game tanpa coding itu mungkin. Setelah satu game jadi, game kedua dan ketiga akan jauh lebih cepat karena Anda sudah tahu cara memberi brief yang jelas."
+ ],
+ "tautan": [
+  {"label": "Panduan membuat game edukasi langkah demi langkah", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/membuat-game-edukasi"},
+  {"label": "Cara membagikan game ke murid", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/bagikan-game"},
+  {"label": "Galeri prompt gratis untuk guru", "ket": "Siap salin", "url": "https://demoprompt.edugamelabs.com/id"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/id/"},
+  {"label": "Gabung grup WhatsApp komunitas guru (gratis)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"}
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-2*\n\nAwalnya saya hanya iseng. Murid sulit tenang saat latihan soal, tapi begitu istirahat mereka berkerumun membicarakan game di HP.\n\nLiburan ini saya makin ketagihan bikin game sendiri: pahlawan, monster, nyawa, dan soal Matematika sebagai senjatanya. Tanpa coding. Saya hanya menjelaskan aturan mainnya, AI yang menulis kodenya.\n\nMalam ini saya tulis artikelnya. Isinya:\n\n1. Kenapa murid mau main game yang terasa seperti game favorit mereka\n2. 9 langkah dari ide sampai game bisa dimainkan\n3. Prompt siap salin untuk game pertarungan pahlawan\n4. Cara membagikannya ke murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-03-id\n\nBesok malam: website kelas dalam satu sore, tanpa takut coding. Yang sudah coba bikin game malam ini, ceritakan hasilnya di grup ya."
+}

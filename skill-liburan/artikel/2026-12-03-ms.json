@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-03-ms",
+ "tanggal": "2026-12-03",
+ "bahasa": "ms",
+ "hari_ke": 2,
+ "skill": "Membina game pendidikan",
+ "waktu_baca": 8,
+ "judul": "Cuti ni aku makin ketagih bina game sendiri. Kali ni game ala Mobile Legends untuk kelas Matematik, tanpa coding",
+ "dek": "Murid yang liat nak buat latihan soalan selalunya rela main game berjam-jam. Malam ni kita guna tabiat tu: bina game pendidikan yang meminjam rasa game yang mereka dah kenal, lengkap dengan soalan Matematik, tanpa tulis satu baris kod pun.",
+ "pembuka": [
+  "Mula-mula aku cuma try-try saja. Dalam kelas, murid susah nak diam masa latihan, tapi bila rehat terus berkumpul sembang pasal game dalam telefon. Aku pun terfikir: kalau mereka dah hafal peraturan game tu, kenapa tak masukkan saja soalan kita dalam permainan yang rasanya sama?",
+  "Rupanya lebih mudah daripada yang aku sangka. Dengan prompt yang jelas (skill malam pertama), AI boleh tulis satu game lengkap yang terus boleh dimain dalam pelayar web. Wira, raksasa, nyawa, butang serang, dan soalan Matematik sebagai \"senjata\". Aku cuma terangkan peraturan permainan, AI yang tulis kodnya.",
+  "Malam ni aku kongsikan langkah demi langkah yang aku guna, supaya cikgu boleh bina game pertama sebelum cuti habis. Cikgu tak perlu pandai coding, dan boleh mula dengan alat percuma."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa murid sanggup main game yang \"rasa\" macam game kegemaran mereka",
+   "paragraf": [
+    "Murid tak perlu diajar cara main game yang mereka dah kenal. Corak asasnya dah ada dalam kepala: ada wira, ada musuh datang bergelombang, ada nyawa, ada butang yang kena tekan pada masa yang tepat. Kalau game pendidikan cikgu guna corak yang sama, murid terus faham tanpa penerangan panjang, dan tenaga mereka tertumpu pada soalan.",
+    "Satu perkara penting: yang kita pinjam cuma **corak permainan**, bukan nama, gambar atau watak milik game asal. Jadi jangan minta AI salin tokoh atau logo game komersial. Minta saja \"game pertarungan wira lawan raksasa dalam arena, gaya permainan pasukan\", kemudian beri nama dan watak cikgu sendiri. Hasilnya selamat dikongsi dan terasa lebih milik kelas cikgu."
+   ],
+   "tip": "Tanya murid: \"Game apa yang paling kamu selalu main?\" Jawapannya jadi bahan percuma untuk game kelas seterusnya."
+  },
+  {
+   "judul": "Alat yang digunakan dan apa yang perlu disediakan",
+   "paragraf": [
+    "Ada dua perkara yang perlu disediakan: akaun AI dan satu topik yang jelas."
+   ],
+   "langkah": [
+    "**Akaun AI.** Claude (claude.ai) ada ciri Artifacts yang memaparkan game terus di sebelah perbualan, jadi cikgu boleh cuba hasilnya ketika itu juga. Ada pelan percuma dengan had penggunaan harian. Gemini dan ChatGPT pun boleh tulis game, tapi cara memaparkannya mungkin berbeza dan kadang-kadang perlukan langkah tambahan.",
+    "**Satu topik sempit.** Jangan \"seluruh Matematik Tahun 5\". Pilih satu sub-topik, contohnya \"tambah pecahan berpenyebut berbeza\". Makin sempit, makin kena soalannya.",
+    "**Senarai kesilapan biasa murid.** Contohnya \"tambah penyebut sekali\". Kesilapan ini boleh dijadikan pilihan jawapan pengelirunya.",
+    "**Peranti ujian.** Sediakan telefon atau komputer riba yang murid akan guna, supaya cikgu boleh semak paparannya."
+   ]
+  },
+  {
+   "judul": "9 langkah dari idea sampai game boleh dimain",
+   "paragraf": [
+    "Urutan ni yang aku guna berulang kali. Langkah 5 hingga 8 paling menentukan: jangan puas hati dengan hasil pertama."
+   ],
+   "langkah": [
+    "Tentukan topik sempit dan tahunnya (contoh: Matematik Tahun 5, pecahan berpenyebut berbeza).",
+    "Pilih corak game yang murid kenal (arena pertarungan, lari mengejar, tembak sasaran, teka pantas).",
+    "Tulis tiga peraturan teras: apa yang pemain buat, bila soalan muncul, apa jadi bila jawapan betul atau salah.",
+    "Salin prompt di bahagian seterusnya, isi bahagian dalam [kurungan], kemudian hantar kepada Claude.",
+    "Tunggu game muncul, kemudian **main sendiri** sampai habis satu pusingan.",
+    "Catat perkara yang janggal: soalan terlalu mudah, butang terlalu kecil di telefon, tulisan terpotong.",
+    "Minta pembaikan satu demi satu dengan ayat biasa (contoh: \"Besarkan butang jawapan untuk skrin telefon\").",
+    "Semak **semua soalan dan kunci jawapan** satu per satu. AI boleh tersalah kira.",
+    "Kongsi kepada murid (lihat bahagian terakhir) dan perhatikan mereka bermain."
+   ]
+  },
+  {
+   "judul": "Prompt sedia salin: game pertarungan wira dengan soalan Matematik",
+   "paragraf": [
+    "Salin prompt ni ke Claude. Tukar semua ruang isian dalam [kurungan]. Kalau nak gaya lain, tukar bahagian PERMAINAN."
+   ],
+   "prompt": "PERANAN\nAwak ialah pembina game pendidikan web untuk murid sekolah. Saya cikgu [subjek] [Tahun/Tingkatan].\n\nMATLAMAT\nBina satu game yang boleh dimain terus dalam pelayar telefon dan komputer riba untuk melatih [topik sempit, contoh: tambah pecahan berpenyebut berbeza].\n\nPERMAINAN\n- Pemain pilih satu daripada 3 wira ciptaan sendiri (beri nama dan sifat berbeza, jangan tiru watak game sedia ada).\n- Raksasa datang bergelombang dalam arena. Untuk menyerang, pemain mesti jawab satu soalan objektif.\n- Jawapan betul: wira menyerang dan skor bertambah. Jawapan salah: wira hilang satu nyawa dan muncul penerangan ringkas jawapan yang betul.\n- Ada 3 nyawa, 5 gelombang, dan raksasa terakhir pada gelombang kelima.\n\nDATA KELAS\n- Kesilapan biasa murid: [contoh: tambah penyebut sekali]. Jadikan ini pilihan jawapan pengeliru.\n- Tahap kesukaran naik berperingkat dari gelombang 1 ke 5.\n\nBENTUK HASIL\nSatu fail HTML lengkap (HTML, CSS, JavaScript dalam satu) dengan 20 soalan. Tunjuk juga senarai soalan beserta kunci jawapan di akhir perbualan supaya saya boleh semak.\n\nHAD\nBahasa Melayu mudah. Butang besar dan senang ditekan di skrin telefon. Tiada bunyi automatik. Tidak meminta data peribadi pemain. Grafik cukup dibuat daripada bentuk dan warna, tanpa fail gambar luar.",
+   "tip": "Lepas game muncul, baiki dengan ayat pendek. Contoh: \"Tambah butang main semula\", \"Buat wira kedua lebih lincah\", \"Tambah 10 soalan lagi di tahap susah\".",
+   "awas": "Sentiasa semak kunci jawapan sendiri. AI kadang-kadang tulis soalan Matematik dengan jawapan yang salah, dan murid akan jumpa lebih cepat daripada cikgu."
+  },
+  {
+   "judul": "Kongsi game kepada murid dan perhatikan hasilnya",
+   "paragraf": [
+    "Bila game dah berjalan elok, ada beberapa cara untuk berkongsi. Cara paling mudah: muat turun fail HTML, muat naik ke perkhidmatan hosting percuma, kemudian hantar pautannya ke grup kelas. Panduan lengkap ada pada pautan di hujung artikel.",
+    "Masa murid bermain, perhatikan dua perkara: soalan mana paling kerap dijawab salah, dan di mana mereka mula bosan. Daripada situ cikgu tahu topik mana perlu diterangkan semula dan bahagian game mana perlu dibaiki. Game ni sekali gus jadi alat pentaksiran diagnostik yang menyeronokkan."
+   ],
+   "awas": "Jangan minta murid isi nama penuh atau data peribadi dalam game. Skor cukup dipaparkan di skrin tanpa disimpan ke mana-mana."
+  }
+ ],
+ "tantangan": {
+  "judul": "Bina satu game 5 minit untuk topik minggu depan",
+  "isi": "Pilih satu sub-topik yang cikgu akan ajar selepas cuti. Guna prompt di atas, main sendiri satu pusingan, baiki sekurang-kurangnya dua perkara, dan semak semua kunci jawapan. Esok malam kita guna cara yang sama untuk bina laman web kelas pertama cikgu."
+ },
+ "penutup": [
+  "Game pertama biasanya belum sempurna, dan itu tak mengapa. Yang penting cikgu dah nampak sendiri bahawa bina game tanpa coding itu mungkin. Bila satu game dah siap, game kedua dan ketiga akan jauh lebih cepat sebab cikgu dah tahu cara beri arahan yang jelas."
+ ],
+ "tautan": [
+  {"label": "Panduan bina game pendidikan langkah demi langkah", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/bina-game-pendidikan"},
+  {"label": "Cara kongsi game kepada murid", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/kongsi-game"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-2*\n\nMula-mula aku cuma try-try saja. Murid susah nak diam masa latihan, tapi bila rehat terus berkumpul sembang pasal game dalam telefon.\n\nCuti ni aku makin ketagih bina game sendiri: wira, raksasa, nyawa, dan soalan Matematik sebagai senjatanya. Tanpa coding. Aku cuma terangkan peraturan permainan, AI yang tulis kodnya.\n\nMalam ni aku tulis artikelnya. Isinya:\n\n1. Kenapa murid sanggup main game yang rasa macam game kegemaran mereka\n2. 9 langkah dari idea sampai game boleh dimain\n3. Prompt sedia salin untuk game pertarungan wira\n4. Cara kongsi kepada murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-03-ms\n\nEsok malam: laman web kelas dalam satu petang, tanpa takut coding. Siapa dah cuba bina game malam ni, kongsi hasil dalam grup ya."
+}
