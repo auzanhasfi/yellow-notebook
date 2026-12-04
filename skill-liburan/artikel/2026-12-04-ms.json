@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-04-ms",
+ "tanggal": "2026-12-04",
+ "bahasa": "ms",
+ "hari_ke": 3,
+ "skill": "Membina laman web kelas",
+ "waktu_baca": 8,
+ "judul": "Ramai cikgu nak ada laman web kelas tapi takut coding. Padahal satu petang cuti dah cukup untuk halaman pertama",
+ "dek": "Jadual, bahan, game dan hasil kerja murid selalu bersepah dalam grup WhatsApp yang tenggelam dengan mesej baharu. Malam ni kita bina satu halaman web kelas daripada satu prompt, kemudian letak di internet secara percuma, tanpa tulis kod sendiri.",
+ "pembuka": [
+  "Setiap kali sekolah buka, soalan yang sama datang lagi dalam grup kelas: \"Cikgu, jadual waktu mana?\", \"Cikgu, link game hari tu apa ya?\", \"Kerja rumah minggu ni hantar di mana?\" Semuanya sebenarnya dah pernah dihantar, tapi tenggelam di bawah ratusan mesej lain. Ibu bapa mencari, murid mencari, dan kita hantar benda yang sama berkali-kali.",
+  "Ramai cikgu sebenarnya nak ada satu tempat yang kemas: satu pautan yang sentiasa sama, berisi semua yang kelas perlukan. Tapi bila dengar perkataan \"laman web\", yang terbayang ialah kod, hosting berbayar dan istilah yang memeningkan. Akhirnya niat tu ditangguh terus.",
+  "Malam ni kita buktikan halaman pertama boleh siap dalam satu petang. Kita guna dua skill yang cikgu dah latih: arahan yang jelas (malam pertama) dan cara kongsi game (malam kedua). Hasil akhirnya: satu laman web kelas dengan alamat sendiri yang terus boleh dihantar ke grup."
+ ],
+ "bagian": [
+  {
+   "judul": "Laman web kelas sebenarnya cuma satu halaman yang kemas",
+   "paragraf": [
+    "Lupakan dulu bayangan laman web sekolah yang besar dengan banyak menu. Laman web kelas yang berguna cukup **satu halaman** dengan empat bahagian: jadual waktu, bahan dan kerja rumah minggu ini, game atau latihan interaktif, dan galeri hasil kerja murid. Itu dah menjawab hampir semua soalan yang biasa masuk ke grup.",
+    "Kelebihan paling besar bukan rupa yang cantik, tapi **satu pautan yang tak pernah berubah**. Pautan tu cikgu boleh pin dalam grup kelas, letak dalam keterangan grup, atau cetak sebagai kod QR di papan kenyataan kelas. Setiap kali isinya dikemas kini, pautannya tetap sama."
+   ],
+   "tip": "Kalau cikgu tiada kelas sendiri, bina versi portfolio cikgu: profil ringkas, subjek yang diajar, game dan bahan yang pernah dibina. Halaman ni berguna untuk rekod pencapaian dan untuk berkongsi dengan rakan sejawat."
+  },
+  {
+   "judul": "Alat percuma yang digunakan dan apa yang perlu disediakan",
+   "paragraf": [
+    "Ada dua alat utama, kedua-duanya boleh diguna percuma. Sediakan juga bahan isi sebelum mula, supaya cikgu tak berulang-alik."
+   ],
+   "langkah": [
+    "**Claude (claude.ai)** untuk menulis halaman web daripada prompt. Ciri Artifacts memaparkan halaman terus di sebelah perbualan, jadi cikgu boleh tengok hasilnya ketika itu juga. Pelan percuma cukup untuk satu halaman, walaupun ada had penggunaan harian.",
+    "**Netlify Drop (app.netlify.com/drop)** untuk letak halaman di internet. Cikgu cuma seret folder ke halaman mereka. Daftar akaun percuma supaya laman tersimpan dan tak hilang.",
+    "**Bahan isi**: jadual waktu, tajuk bahan dan kerja rumah minggu pertama selepas cuti, pautan game yang dibina semalam (kalau ada), dan nama kelas atau guru kelas.",
+    "**Pilihan lain tanpa prompt**: kalau cikgu lebih selesa susun halaman dengan klik dan seret, Google Sites pun percuma. Tapi cara dalam artikel ni lebih bebas untuk rupa dan boleh muatkan game terus."
+   ]
+  },
+  {
+   "judul": "Prompt sedia salin: laman web kelas satu halaman",
+   "paragraf": [
+    "Salin prompt di bawah ke Claude. Tukar semua bahagian dalam [kurungan]. Bahagian yang cikgu belum ada isinya boleh dibiarkan, AI akan buat kotak kosong yang kemas untuk diisi kemudian."
+   ],
+   "prompt": "PERANAN\nAwak ialah pembina laman web ringkas untuk cikgu. Saya guru kelas [kelas, contoh: 4 Bestari] di [nama sekolah atau peringkat, contoh: sekolah rendah]. Saya tak tahu coding.\n\nMATLAMAT\nBina satu halaman laman web kelas yang menjadi tempat utama maklumat untuk murid dan ibu bapa. Halaman ini kebanyakannya akan dibuka melalui telefon.\n\nISI HALAMAN\n1. Nama kelas dan ucapan ringkas untuk murid dan ibu bapa.\n2. Jadual waktu dalam bentuk jadual:\n[tampal jadual, contoh: Isnin: Matematik, Bahasa Melayu, ...]\n3. Bahan dan kerja rumah minggu ini, setiap satu ada tajuk, tarikh hantar dan keterangan ringkas:\n[tulis 2 hingga 3 kerja rumah]\n4. Ruang game dan latihan berisi butang ke pautan berikut:\n[tampal pautan game, atau tulis: belum ada, buat 2 kotak kosong]\n5. Galeri hasil kerja murid dengan 6 kotak berisi tajuk karya dan nama panggilan, tanpa gambar wajah.\n6. Hubungi guru kelas: [tulis cara yang memang boleh dikongsi, contoh: melalui grup WhatsApp kelas].\n\nRUPA\nCeria tapi kemas, sesuai untuk murid [umur] tahun. Guna 2 hingga 3 warna saja, huruf besar dan senang dibaca, butang besar untuk skrin telefon.\n\nBENTUK HASIL\nSatu fail HTML lengkap (HTML, CSS, JavaScript dalam satu) tanpa fail gambar dari luar. Letak bahagian yang perlu saya tukar setiap minggu di bahagian paling atas kod dan beri penanda yang jelas.\n\nHAD\nBahasa Melayu mudah. Tiada borang yang meminta data peribadi. Tiada nama penuh murid.",
+   "tip": "Ayat terakhir dalam BENTUK HASIL tu penting. Minggu depan cikgu cuma minta Claude: \"Tukar kerja rumah minggu ni kepada [kerja baharu]\", kemudian muat naik semula. Tak perlu bina dari kosong."
+  },
+  {
+   "judul": "Dari halaman dalam Claude sampai ada alamat sendiri",
+   "paragraf": [
+    "Bila halaman dah muncul di panel sebelah, ikut urutan ni. Langkah 2 dan 3 paling kerap dilangkau, padahal paling menentukan."
+   ],
+   "langkah": [
+    "Buka halaman di panel Claude, skrol dari atas ke bawah, dan baca semua isinya.",
+    "Minta pembaikan satu demi satu dengan ayat biasa, contohnya \"Jadual hari Jumaat terpotong di skrin telefon, tolong baiki\" atau \"Warna tajuk terlalu pudar\".",
+    "Semak semua isi: jadual waktu, tarikh hantar, ejaan nama kelas, dan setiap butang pautan. Klik satu per satu untuk pastikan tiada pautan yang salah.",
+    "Muat turun halaman sebagai fail HTML. Kalau butang muat turun tak nampak, salin kodnya dan simpan sebagai fail teks dengan nama **index.html**.",
+    "Buat folder baharu, contohnya **kelas-4-bestari**, dan masukkan fail index.html ke dalamnya.",
+    "Buka app.netlify.com/drop, kemudian seret **folder** tu (bukan failnya) ke kotak yang disediakan.",
+    "Log masuk atau daftar percuma supaya laman tersimpan dalam akaun cikgu, kemudian tukar nama rawaknya kepada nama yang senang diingat, contohnya 4-bestari-skkampung.netlify.app, selagi nama tu belum digunakan.",
+    "Buka pautan di telefon sendiri. Kalau dah lancar, pin dalam grup kelas."
+   ],
+   "setelah": [
+    "Kalau nak lebih cepat, Claude juga ada butang untuk kongsi halaman sebagai pautan awam. Cara tu sesuai untuk cubaan, manakala Netlify lebih sesuai kalau cikgu nak alamat sendiri dan fail tersimpan dalam komputer riba."
+   ]
+  },
+  {
+   "judul": "Jaga laman web kelas: 10 minit setiap Isnin",
+   "paragraf": [
+    "Laman web kelas yang tak dikemas kini cepat ditinggalkan. Kuncinya bukan rajin, tapi ada rutin pendek. Setiap pagi Isnin: buka perbualan yang sama dalam Claude, minta tukar bahagian kerja rumah dan bahan minggu ni, muat turun, kemudian seret folder baharu ke halaman Deploys laman cikgu di Netlify. Pautannya kekal sama, murid tak perlu simpan pautan baharu.",
+    "Galeri hasil kerja murid boleh jadi bahagian yang paling ditunggu. Murid seronok tengok karya mereka \"masuk internet\", dan ibu bapa tahu apa yang anak mereka buat di kelas. Paparkan gambar hasil kerja (lukisan, karangan, poster), bukan gambar wajah murid."
+   ],
+   "awas": "Halaman di Netlify boleh dibuka sesiapa yang tahu pautannya. Jangan letak nama penuh murid, markah setiap murid, gambar wajah, alamat atau nombor telefon peribadi. Kalau nak paparkan karya, minta izin ibu bapa dulu dan cukup guna nama panggilan."
+  }
+ ],
+ "tantangan": {
+  "judul": "Terbitkan halaman pertama laman web kelas cikgu malam ni",
+  "isi": "Guna prompt di atas, isi sekurang-kurangnya jadual waktu dan satu kerja rumah untuk minggu pertama selepas cuti, baiki dua perkara, kemudian terbitkan melalui Netlify Drop. Hantar pautannya kepada diri sendiri dan buka di telefon. Esok malam kita buat video animasi pendek untuk kelas, yang nanti boleh juga diletak di laman web ni."
+ },
+ "penutup": [
+  "Laman web kelas pertama tak perlu lengkap. Satu halaman berisi jadual waktu dan kerja rumah minggu ni dah kurangkan banyak soalan berulang dalam grup. Setiap minggu cikgu cuma tambah sikit: game baharu, video baharu, hasil kerja murid baharu. Hujung tahun nanti, halaman tu dah jadi rekod perjalanan kelas cikgu."
+ ],
+ "tautan": [
+  {"label": "Cara kongsi karya: Publish di Claude dan Netlify Drop", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/kongsi-game"},
+  {"label": "Formula prompt lengkap untuk arahan yang jelas", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/formula-prompt"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-3*\n\n\"Cikgu, jadual waktu mana?\" \"Cikgu, link game hari tu apa ya?\" Semua dah pernah dihantar, tapi tenggelam di bawah ratusan mesej grup.\n\nRamai cikgu nak ada laman web kelas, satu pautan kemas yang sentiasa sama. Tapi bila dengar perkataan laman web, yang terbayang kod dan hosting berbayar. Padahal satu petang cuti dah cukup untuk halaman pertama.\n\nMalam ni aku tulis artikel tentang cara bina *laman web kelas daripada satu prompt*, kemudian letak di internet secara percuma. Isinya:\n\n1. Isi laman web kelas yang betul-betul berguna (cukup satu halaman)\n2. Prompt sedia salin untuk jadual waktu, kerja rumah, game dan galeri karya murid\n3. Langkah dari Claude sampai ada alamat sendiri melalui Netlify Drop\n4. Rutin 10 minit setiap Isnin dan peraturan selamat data murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-04-ms\n\nEsok malam: video animasi untuk kelas rupanya cukup satu prompt dan satu topik. Siapa dah terbitkan laman web kelas, kongsi pautannya dalam grup ya, boleh kita belajar sama-sama."
+}

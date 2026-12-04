@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-04-id",
+ "tanggal": "2026-12-04",
+ "bahasa": "id",
+ "hari_ke": 3,
+ "skill": "Membuat website kelas",
+ "waktu_baca": 8,
+ "judul": "Banyak guru ingin punya website kelas tapi takut coding. Padahal satu sore liburan sudah cukup untuk halaman pertama",
+ "dek": "Jadwal, materi, game, dan karya murid sering tercecer di grup WhatsApp yang tenggelam oleh pesan baru. Malam ini kita buat satu halaman web kelas dari satu prompt, lalu menaruhnya di internet secara gratis, tanpa menulis kode sendiri.",
+ "pembuka": [
+  "Setiap awal semester pertanyaan yang sama datang lagi di grup kelas: \"Bu, jadwal pelajarannya mana?\", \"Pak, link game kemarin apa ya?\", \"Tugas minggu ini dikumpulkan di mana?\" Semua sebenarnya sudah pernah dikirim, tapi tenggelam di bawah ratusan pesan lain. Orang tua mencari, murid mencari, dan kita mengirim ulang hal yang sama berkali-kali.",
+  "Banyak guru sebenarnya ingin punya satu tempat yang rapi: satu link yang selalu sama, berisi semua yang dibutuhkan kelas. Tapi begitu mendengar kata \"website\", yang terbayang adalah kode, hosting berbayar, dan istilah yang membingungkan. Akhirnya niat itu ditunda terus.",
+  "Malam ini kita buktikan bahwa halaman pertama bisa jadi dalam satu sore. Kita pakai dua skill yang sudah Anda latih: brief yang jelas (malam pertama) dan cara membagikan game (malam kedua). Hasil akhirnya: satu website kelas dengan alamat sendiri yang bisa langsung dikirim ke grup."
+ ],
+ "bagian": [
+  {
+   "judul": "Website kelas itu sebenarnya cuma satu halaman yang rapi",
+   "paragraf": [
+    "Lupakan dulu bayangan website sekolah yang besar dengan banyak menu. Website kelas yang berguna cukup **satu halaman** dengan empat bagian: jadwal pelajaran, materi dan tugas minggu ini, game atau latihan interaktif, dan galeri karya murid. Itu sudah menjawab hampir semua pertanyaan yang biasanya masuk ke grup.",
+    "Keuntungan terbesarnya bukan tampilan yang keren, melainkan **satu link yang tidak pernah berubah**. Link itu bisa Anda sematkan (pin) di grup kelas, ditempel di deskripsi grup, atau dicetak sebagai kode QR di papan kelas. Setiap kali isinya diperbarui, linknya tetap sama."
+   ],
+   "tip": "Kalau belum mengajar kelas tertentu, buat versi portofolio guru: profil singkat, mata pelajaran yang Anda ampu, game dan media yang pernah Anda buat. Halaman ini berguna saat mengisi laporan kinerja atau berbagi dengan rekan."
+  },
+  {
+   "judul": "Alat gratis yang dipakai dan apa yang perlu disiapkan",
+   "paragraf": [
+    "Ada dua alat utama, keduanya bisa dipakai gratis. Siapkan juga bahan isi sebelum mulai, supaya Anda tidak bolak-balik."
+   ],
+   "langkah": [
+    "**Claude (claude.ai)** untuk menulis halaman web dari prompt. Fitur Artifacts menampilkan halaman langsung di samping percakapan, jadi Anda bisa melihat hasilnya saat itu juga. Paket gratis cukup untuk satu halaman, walaupun ada batas pemakaian harian.",
+    "**Netlify Drop (app.netlify.com/drop)** untuk menaruh halaman di internet. Anda cukup menyeret folder ke halaman mereka. Daftar akun gratis supaya situs tersimpan dan tidak hilang.",
+    "**Bahan isi**: jadwal pelajaran, judul materi dan tugas minggu pertama setelah liburan, link game yang dibuat semalam (kalau ada), dan nama kelas atau wali kelas.",
+    "**Pilihan lain tanpa prompt**: kalau Anda lebih nyaman menyusun halaman dengan klik dan seret, Google Sites juga gratis. Tapi cara di artikel ini lebih bebas untuk tampilan dan bisa memuat game langsung."
+   ]
+  },
+  {
+   "judul": "Prompt siap salin: website kelas satu halaman",
+   "paragraf": [
+    "Salin prompt di bawah ke Claude. Ganti semua bagian dalam [kurung siku]. Bagian yang belum Anda punya isinya boleh dibiarkan, AI akan membuat kotak kosong yang rapi untuk diisi nanti."
+   ],
+   "prompt": "PERAN\nKamu adalah pembuat website sederhana untuk guru. Saya wali kelas [kelas, contoh: 4B] di [nama sekolah atau jenjang, contoh: SD]. Saya tidak bisa coding.\n\nTUJUAN\nBuatkan satu halaman website kelas yang menjadi tempat utama informasi untuk murid dan orang tua. Halaman ini akan dibuka sebagian besar lewat HP.\n\nISI HALAMAN\n1. Judul kelas dan sapaan singkat untuk murid dan orang tua.\n2. Jadwal pelajaran dalam tabel:\n[tempel jadwal, contoh: Senin: Matematika, Bahasa Indonesia, ...]\n3. Materi dan tugas minggu ini, tiap tugas berisi judul, batas waktu, dan keterangan singkat:\n[tulis 2 sampai 3 tugas]\n4. Ruang game dan latihan berisi tombol menuju link berikut:\n[tempel link game, atau tulis: belum ada, buat 2 kotak kosong]\n5. Galeri karya murid berisi 6 kotak dengan judul karya dan nama panggilan, tanpa foto wajah.\n6. Kontak wali kelas: [tulis cara menghubungi yang memang boleh dibagikan, contoh: lewat grup WhatsApp kelas].\n\nTAMPILAN\nCeria tapi rapi, cocok untuk anak [usia] tahun. Pakai 2 sampai 3 warna saja, huruf besar dan mudah dibaca, tombol besar untuk layar HP.\n\nBENTUK HASIL\nSatu file HTML lengkap (HTML, CSS, JavaScript jadi satu) tanpa file gambar dari luar. Tulis bagian yang perlu saya ganti setiap minggu di bagian paling atas kode dan beri penanda yang jelas.\n\nBATASAN\nBahasa Indonesia sederhana. Tanpa formulir yang meminta data pribadi. Tanpa nama lengkap murid.",
+   "tip": "Kalimat terakhir di BENTUK HASIL itu penting. Minggu depan Anda cukup meminta Claude: \"Ganti tugas minggu ini dengan [tugas baru]\", lalu unggah ulang. Tidak perlu membuat dari nol."
+  },
+  {
+   "judul": "Dari halaman di Claude sampai punya alamat sendiri",
+   "paragraf": [
+    "Setelah halaman muncul di panel samping, ikuti urutan ini. Langkah 2 dan 3 yang paling sering dilewati, padahal paling menentukan."
+   ],
+   "langkah": [
+    "Buka halaman di panel Claude, gulir dari atas sampai bawah, dan baca semua isinya.",
+    "Minta perbaikan satu per satu dengan kalimat biasa, misalnya \"Jadwal hari Jumat terpotong di layar HP, perbaiki\" atau \"Warna judul terlalu pucat\".",
+    "Periksa semua isi: jadwal, tanggal tugas, ejaan nama kelas, dan setiap tombol link. Klik satu per satu untuk memastikan tidak ada link yang salah.",
+    "Unduh halaman sebagai file HTML. Kalau tombol unduh tidak terlihat, salin kodenya lalu simpan sebagai file teks dengan nama **index.html**.",
+    "Buat folder baru, misalnya **kelas-4b**, dan masukkan file index.html ke dalamnya.",
+    "Buka app.netlify.com/drop, lalu seret **foldernya** (bukan filenya) ke kotak yang tersedia.",
+    "Masuk atau daftar gratis supaya situs tersimpan di akun Anda, lalu ganti nama acaknya menjadi nama yang mudah diingat, misalnya kelas-4b-sdn3.netlify.app, selama nama itu belum dipakai.",
+    "Buka link di HP sendiri. Kalau sudah lancar, sematkan di grup kelas."
+   ],
+   "setelah": [
+    "Kalau ingin lebih cepat, Claude juga punya tombol untuk membagikan halaman sebagai link publik. Cara itu cocok untuk uji coba, sedangkan Netlify lebih cocok kalau Anda ingin alamat sendiri dan file tersimpan di laptop."
+   ]
+  },
+  {
+   "judul": "Merawat website kelas: 10 menit setiap Senin",
+   "paragraf": [
+    "Website kelas yang tidak diperbarui akan cepat ditinggalkan. Kuncinya bukan rajin, tapi punya rutinitas pendek. Setiap Senin pagi: buka percakapan yang sama di Claude, minta ganti bagian tugas dan materi minggu ini, unduh, lalu seret folder baru ke halaman Deploys situs Anda di Netlify. Linknya tetap sama, murid tidak perlu menyimpan link baru.",
+    "Galeri karya murid bisa jadi bagian yang paling ditunggu. Murid senang melihat karyanya \"masuk internet\", dan orang tua jadi tahu apa yang dikerjakan anaknya di kelas. Tampilkan foto hasil karya (gambar, tulisan, poster), bukan foto wajah anak."
+   ],
+   "awas": "Halaman di Netlify bisa dibuka siapa saja yang tahu link-nya. Jangan menaruh nama lengkap murid, nilai per anak, foto wajah, alamat, atau nomor HP pribadi. Kalau ingin menampilkan karya, minta izin orang tua dulu dan cukup pakai nama panggilan."
+  }
+ ],
+ "tantangan": {
+  "judul": "Terbitkan halaman pertama website kelas Anda malam ini",
+  "isi": "Pakai prompt di atas, isi minimal jadwal dan satu tugas untuk minggu pertama setelah liburan, perbaiki dua hal, lalu terbitkan lewat Netlify Drop. Kirim linknya ke diri sendiri dan buka di HP. Besok malam kita buat video animasi pendek untuk kelas, yang nanti juga bisa ditaruh di website ini."
+ },
+ "penutup": [
+  "Website kelas pertama tidak harus lengkap. Satu halaman berisi jadwal dan tugas minggu ini sudah mengurangi banyak pertanyaan berulang di grup. Setiap minggu Anda tinggal menambah sedikit: game baru, video baru, karya murid baru. Di akhir semester, halaman itu sudah menjadi rekam jejak kelas Anda."
+ ],
+ "tautan": [
+  {"label": "Cara membagikan karya: Publish di Claude dan Netlify Drop", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/bagikan-game"},
+  {"label": "Rumus prompt lengkap untuk brief yang jelas", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/rumus-prompt"},
+  {"label": "Galeri prompt gratis untuk guru", "ket": "Siap salin", "url": "https://demoprompt.edugamelabs.com/id"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/id/"},
+  {"label": "Gabung grup WhatsApp komunitas guru (gratis)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"}
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-3*\n\n\"Bu, jadwalnya mana?\" \"Pak, link game kemarin apa ya?\" Semua sudah pernah dikirim, tapi tenggelam di bawah ratusan pesan grup.\n\nBanyak guru ingin punya website kelas, satu link rapi yang selalu sama. Tapi begitu dengar kata website, yang terbayang kode dan hosting berbayar. Padahal satu sore liburan sudah cukup untuk halaman pertama.\n\nMalam ini saya tulis artikel tentang cara membuat *website kelas dari satu prompt*, lalu menaruhnya di internet secara gratis. Isinya:\n\n1. Isi website kelas yang benar-benar berguna (cukup satu halaman)\n2. Prompt siap salin untuk jadwal, tugas, game, dan galeri karya murid\n3. Langkah dari Claude sampai punya alamat sendiri lewat Netlify Drop\n4. Rutinitas 10 menit setiap Senin dan aturan aman data murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-04-id\n\nBesok malam: video animasi untuk kelas ternyata cukup satu prompt dan satu topik. Yang sudah menerbitkan website kelasnya, bagikan linknya di grup ya, biar kita saling belajar."
+}
