@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-05-ms",
+ "tanggal": "2026-12-05",
+ "bahasa": "ms",
+ "hari_ke": 4,
+ "skill": "Video pembelajaran pendek",
+ "waktu_baca": 8,
+ "judul": "Aku ingat buat video animasi untuk kelas perlukan aplikasi mahal. Rupanya cukup satu prompt dan satu topik",
+ "dek": "Video penerangan 30 hingga 60 saat boleh dibuat dari satu prompt dalam Claude, atau dari buku teks melalui NotebookLM. Kuncinya bukan aplikasi, tapi pilih satu konsep susah dan terangkan dengan satu jalan cerita.",
+ "pembuka": [
+  "Dulu setiap kali nak buat video untuk kelas, aku terus berhenti di langkah pertama. Aplikasi animasi nampak rumit, langganannya mahal, tutorialnya panjang berjela. Akhirnya aku balik ke cara lama: cari video YouTube yang \"lebih kurang sama\" dengan topik aku, walaupun bahasanya selalu terlalu laju untuk murid aku.",
+  "Cuti ni aku cuba cara lain. Aku pilih satu konsep yang setiap tahun buat murid keliru, tulis satu prompt yang jelas, dan biar AI buat animasinya dalam bentuk halaman web. Halaman tu aku main di skrin, aku rakam, kemudian aku tambah suara aku sendiri. Hasilnya video 45 saat yang rasa macam dibuat khas untuk kelas aku, sebab memang pun.",
+  "Malam ni kita belajar skill keempat: **buat video pembelajaran pendek**. Tak perlu aplikasi suntingan yang berat. Yang cikgu perlukan ialah arahan yang jelas (skill malam pertama), satu topik, dan alat rakam skrin yang memang dah ada dalam telefon atau laptop cikgu."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa video pendek lebih berguna daripada video panjang",
+   "paragraf": [
+    "Video yang paling kerap murid tonton semula biasanya bukan yang paling cantik grafiknya, tapi yang paling **pendek dan fokus**. Video 10 minit yang cover satu bab penuh jarang ditonton sampai habis. Video 45 saat yang terangkan satu perkara, contohnya kenapa 1/2 sama dengan 2/4, boleh diulang tiga kali tanpa murid rasa bosan.",
+    "Jadi peraturannya mudah: **satu video, satu konsep susah**. Bukan \"pecahan\", tapi \"pecahan setara\". Bukan \"fotosintesis\", tapi \"dari mana tumbuhan dapat makanan\". Makin sempit topiknya, makin mudah AI buat animasi yang jelas, dan makin mudah murid faham."
+   ],
+   "tip": "Cara pilih topik: ingat soalan peperiksaan yang paling ramai murid salah tahun lepas. Konsep di sebalik soalan itulah calon video pertama cikgu."
+  },
+  {
+   "judul": "Dua laluan percuma: animasi dari Claude atau ringkasan video dari NotebookLM",
+   "paragraf": [
+    "Ada dua cara yang boleh dicuba tanpa kos. Pilih ikut keperluan cikgu."
+   ],
+   "langkah": [
+    "**Laluan A, animasi dari Claude (claude.ai, akaun percuma pun boleh).** Cikgu tulis arahan, Claude buat halaman web berisi animasi yang bergerak sendiri: nombor, bentuk, anak panah dan teks muncul bergilir-gilir. Sesuai untuk konsep Matematik dan Sains yang perlu ditunjuk langkah demi langkah. Cikgu yang tentukan jalan cerita dan gaya bahasanya.",
+    "**Laluan B, ringkasan video dari NotebookLM (notebooklm.google.com, percuma dengan akaun Google).** Cikgu muat naik sumber, contohnya satu bab buku teks dalam PDF, kemudian minta ringkasan dalam bentuk video bernarasi. Sesuai untuk subjek yang banyak teks seperti Sejarah atau Bahasa Melayu. Pilihan bahasa dan ciri boleh berbeza ikut akaun, jadi semak dulu apa yang ada dalam akaun cikgu.",
+    "**Alat rakam skrin** yang dah sedia ada: telefon Android dan iPhone ada perakam skrin terbina dalam di panel pintasan, Windows 11 ada Snipping Tool (pilih mod rakam), dan di Mac tekan Command + Shift + 5."
+   ],
+   "setelah": [
+    "Laluan A beri cikgu kawalan penuh atas isi dan susunan. Laluan B lebih cepat kalau sumber dah ada, tapi isinya ikut sumber yang dimuat naik, jadi pastikan sumbernya betul."
+   ]
+  },
+  {
+   "judul": "Prompt sedia salin: video penerangan 45 saat",
+   "paragraf": [
+    "Salin prompt ni ke dalam Claude, tukar bahagian dalam [kurungan], kemudian hantar. Claude akan buat halaman animasi yang boleh terus dimainkan di tetingkap sebelah."
+   ],
+   "prompt": "PERANAN\nSaya cikgu [subjek] [Tahun/Tingkatan]. Bantu saya sebagai pembuat video animasi pembelajaran.\n\nMATLAMAT\nBuat satu halaman web berisi animasi penerangan lebih kurang 45 saat tentang [satu konsep, contoh: kenapa 1/2 sama dengan 2/4]. Animasi ini saya akan rakam skrin dan tayang dalam kelas.\n\nDATA KELAS\n- Umur murid: [contoh: 10 tahun, Tahun 4]\n- Kesilapan biasa: [contoh: ingat penyebut lebih besar maksudnya bahagian lebih besar]\n- Contoh yang dekat dengan murid: [contoh: roti canai dipotong-potong]\n\nJALAN CERITA VIDEO\n1. Pembuka 5 saat: satu soalan besar di skrin.\n2. Isi 30 saat: tiga langkah penerangan, satu langkah satu gambar.\n3. Penutup 10 saat: satu ayat kesimpulan dan satu soalan untuk murid fikirkan.\n\nBENTUK HASIL\n- Satu fail HTML yang terus jalan, saiz skrin 16:9, latar kosong yang cerah.\n- Animasi bermula bila butang Mula ditekan, ada butang Ulang.\n- Teks besar, maksimum 8 perkataan setiap skrin, senang dibaca dari belakang kelas.\n- Di bawah kod, tuliskan skrip narasi ikut babak supaya saya boleh bacakan.\n\nHAD\nBahasa Melayu mudah, tanpa muzik, tanpa gambar dari internet, maksimum tiga warna.",
+   "tip": "Hasil pertama biasanya terlalu laju. Balas dengan ayat biasa: \"Setiap babak tambah 2 saat, dan beri jeda sebelum kesimpulan.\" Satu dua pusingan pembaikan biasanya dah cukup."
+  },
+  {
+   "judul": "Dari animasi sampai video yang boleh dikongsi",
+   "paragraf": [
+    "Bila animasinya dah kena, tukar jadi fail video dengan langkah ini:"
+   ],
+   "langkah": [
+    "Buka hasil Claude dalam skrin penuh (atau terbitkan dulu melalui butang Publish macam dalam artikel laman web kelas, kemudian buka pautannya).",
+    "Hidupkan perakam skrin, tekan butang Mula pada animasi, tunggu sampai habis, kemudian hentikan rakaman.",
+    "Rakam suara cikgu membaca skrip narasi dari Claude. Paling mudah: rakam semula skrin sambil membaca dengan mikrofon dihidupkan, atau guna aplikasi suntingan percuma di telefon untuk tampal suara.",
+    "Potong bahagian kosong di awal dan akhir. Ciri potong (trim) ada dalam galeri telefon dan aplikasi foto terbina dalam laptop.",
+    "Kongsi dalam grup kelas, atau letak di laman web kelas yang cikgu buat semalam."
+   ],
+   "setelah": [
+    "Suara cikgu sendiri penting. Murid lebih beri perhatian pada suara yang mereka kenal berbanding suara robot, dan cikgu boleh selitkan ayat khas kelas cikgu."
+   ],
+   "awas": "Jangan rakam muka atau nama murid tanpa kebenaran ibu bapa. Untuk video yang dikongsi di luar kelas, cukup tunjuk animasi dan suara cikgu."
+  },
+  {
+   "judul": "Had yang cikgu perlu tahu",
+   "paragraf": [
+    "**AI boleh tersilap lukis konsep.** Animasi pecahan mungkin tunjuk potongan yang tak sama besar, atau ringkasan NotebookLM terlepas bahagian penting. Tonton sampai habis dan semak setiap nombor sebelum guna dalam kelas.",
+    "**Animasi dari kod sesuai untuk rajah, bukan filem.** Bentuk, nombor, graf dan anak panah hasilnya kemas. Watak kartun yang bergerak macam filem animasi biasanya belum cantik, jadi jangan paksa.",
+    "**Jangan muat naik dokumen berisi data murid ke NotebookLM atau Claude.** Untuk Laluan B, muat naik buku teks atau modul, bukan senarai markah atau rekod murid."
+   ]
+  }
+ ],
+ "tantangan": {
+  "judul": "Buat satu video 45 saat untuk konsep paling susah penggal depan",
+  "isi": "Pilih satu konsep yang paling kerap buat murid salah. Guna prompt di atas, baiki sekurang-kurangnya sekali, rakam skrin, dan tambah suara cikgu. Tonton dalam telefon sendiri: kalau cikgu faham tanpa tengok buku, murid pun akan faham. Esok malam kita belajar guna NotebookLM dengan lebih mendalam untuk ringkaskan dan sediakan bahan dari buku cikgu sendiri."
+ },
+ "penutup": [
+  "Video pertama tak perlu sempurna. Yang penting cikgu dah nampak sendiri video pembelajaran boleh dibuat dari satu arahan, tanpa aplikasi mahal. Kalau konsep paling susah dalam setiap bab ada video 45 saat, hujung tahun nanti cikgu ada perpustakaan video yang betul-betul sesuai dengan kelas cikgu."
+ ],
+ "tautan": [
+  {"label": "Prompt Generator Video: pilih gaya, isi topik, prompt video terus siap", "ket": "Untuk ahli", "url": "https://generator.edugamelabs.com/prompt-video"},
+  {"label": "Kenali pakej Prompt Video dan contoh hasilnya", "ket": "Berbayar", "url": "https://lpvideo.edugamelabs.com"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-4*\n\nDulu setiap kali nak buat video untuk kelas, aku berhenti di langkah pertama. Aplikasinya rumit, langganannya mahal. Last-last cari video YouTube yang \"lebih kurang sama\", walaupun bahasanya terlalu laju untuk murid aku.\n\nCuti ni aku cuba cara lain: satu konsep susah, satu prompt, kemudian rakam skrin dan tambah suara sendiri. Jadilah video 45 saat yang memang dibuat untuk kelas aku.\n\nMalam ni saya tulis artikel tentang *buat video pembelajaran pendek tanpa aplikasi mahal*. Isinya:\n\n1. Kenapa video 45 saat lebih berkesan daripada video 10 minit\n2. Dua laluan percuma: animasi dari Claude atau ringkasan video NotebookLM\n3. Prompt sedia salin untuk video penerangan 45 saat\n4. Cara rakam skrin, tambah suara, dan kongsi dengan selamat\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-05-ms\n\nEsok malam: kenapa NotebookLM lebih selamat untuk sediakan bahan, sebab ia hanya baca buku yang kita beri. Siapa dah siap videonya, kongsi dalam grup ya, boleh kita belajar sama-sama."
+}
