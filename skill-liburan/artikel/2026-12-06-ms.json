@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-06-ms",
+ "tanggal": "2026-12-06",
+ "bahasa": "ms",
+ "hari_ke": 5,
+ "skill": "Riset & rangkum dengan NotebookLM",
+ "waktu_baca": 7,
+ "judul": "Ramai yang bincang ChatGPT untuk sediakan bahan. Padahal untuk cikgu, NotebookLM lebih selamat sebab ia hanya baca buku yang kita beri",
+ "dek": "Bila sediakan bahan, risiko terbesar AI bukan lambat, tapi mereka-reka dengan penuh yakin. NotebookLM bekerja daripada sumber yang cikgu muat naik sendiri, jadi jawapannya boleh dijejak sampai ke muka surat buku.",
+ "pembuka": [
+  "Pernah minta AI terangkan satu bab, lepas tu rasa ragu sendiri: ini betul ke, atau bunyi macam betul saja? Itu kebimbangan yang sihat. AI umum menjawab daripada ingatannya yang luas, dan ingatan itu tak semestinya sama dengan buku teks yang murid kita pegang. Istilahnya boleh lain, susunan bab boleh lain, malah angkanya pun boleh tersasar.",
+  "NotebookLM daripada Google bekerja dengan cara berbeza. Cikgu muat naik sumber (buku teks dalam bentuk PDF, modul, nota, pautan), kemudian semua soalan dijawab berdasarkan sumber itu, siap dengan penanda bahagian yang dipetik. Cikgu boleh buka petikan itu dan semak sendiri.",
+  "Semalam kita buat video, malam ni kita beralih ke bahagian persediaan: **buat rujukan dan ringkasan satu bab** dengan alat yang lebih tenang untuk cikgu. Satu bab untuk penggal depan pun dah cukup untuk mencuba."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa NotebookLM terasa lebih selamat untuk cikgu",
+   "paragraf": [
+    "Bezanya pada **dari mana jawapan diambil**. Dalam chatbot umum, cikgu tanya lalu AI jawab daripada pengetahuannya yang luas. Dalam NotebookLM, cikgu letak dulu bahan yang mahu dipakai, kemudian AI menjawab terutamanya daripada bahan itu dan tunjuk petikan yang boleh diklik.",
+    "Untuk cikgu, ini memang sesuai. Bahan kita ada rujukan: buku teks, DSKP, RPH. Kita tak perlukan AI yang berimprovisasi, kita perlukan AI yang bantu membaca dan menyusun rujukan itu."
+   ],
+   "awas": "Lebih selamat tak bermakna pasti betul. NotebookLM masih boleh tersalah tangkap atau tersalah simpul. Sebab itu tabiat buka petikan dan padankan dengan buku asal tetap wajib."
+  },
+  {
+   "judul": "Apa yang perlu disediakan (semua boleh mula percuma)",
+   "paragraf": [
+    "Cikgu cuma perlu akaun Google dan satu sumber bahan. Alat ini ada versi percuma dengan had penggunaan, jadi cukup untuk mencuba satu bab. Ciri dan hadnya boleh berubah, jadi kalau paparan lain daripada yang diterangkan di sini, ikut saja menu yang ada."
+   ],
+   "langkah": [
+    "Sediakan **satu bab** daripada buku teks atau modul dalam bentuk PDF, dokumen atau teks. Satu bab dulu, bukan satu buku, supaya hasilnya fokus.",
+    "Buka NotebookLM dengan akaun Google, kemudian cipta notebook baharu dan beri nama yang jelas, contohnya \"Sains T2 - Sistem Respirasi\".",
+    "Tambah sumber: muat naik PDF, atau tampal teks, atau tambah pautan laman web yang berkaitan. Tunggu sampai sumber siap diproses.",
+    "Mula dengan ringkasan yang ditawarkan, kemudian ajukan soalan cikgu sendiri di ruang sembang."
+   ],
+   "tip": "Namakan notebook mengikut bab atau penggal. Setahun lagi cikgu akan berterima kasih pada diri sendiri."
+  },
+  {
+   "judul": "Prompt sedia salin: bedah satu bab jadi bahan mengajar",
+   "paragraf": [
+    "Selepas sumber masuk, tampal prompt di bawah di ruang sembang NotebookLM. Tukar bahagian dalam [kurungan]. Oleh sebab jawapannya bersumber daripada bab yang cikgu muat naik, hasilnya akan selari dengan buku murid cikgu."
+   ],
+   "prompt": "PERANAN\nBertindaklah sebagai perancang pengajaran untuk cikgu [subjek] [Tahun/Tingkatan] di [sekolah rendah/menengah].\n\nMATLAMAT\nSaya mahu sediakan pengajaran bab [tajuk bab] untuk [bilangan] waktu pengajaran.\n\nDATA KELAS\n- Murid [Tahun/Tingkatan] dengan tahap kebolehan [campuran/sederhana/di bawah sederhana]\n- Kesukaran yang selalu berlaku: [contoh: sukar bezakan istilah yang hampir sama]\n\nBENTUK HASIL\n1. Ringkasan bab dalam 7 poin, bahasa mudah.\n2. Lima istilah penting beserta maksud ringkas, mengikut apa yang tertulis dalam sumber.\n3. Tiga salah faham yang mungkin timbul pada murid, dan cara membetulkannya.\n4. Sepuluh soalan latihan berperingkat dari mudah ke susah, dengan kunci jawapan dan muka surat rujukan.\n5. Satu aktiviti set induksi 10 minit.\n\nHAD\nGuna hanya isi sumber yang saya muat naik. Kalau sesuatu tiada dalam sumber, katakan \"tidak ditemui dalam sumber\", jangan meneka.",
+   "setelah": [
+    "Baris terakhir di bahagian HAD penting. Ia mengingatkan AI supaya mengaku bila tak jumpa jawapan, bukan mengisi kekosongan dengan tekaan."
+   ],
+   "tip": "Bila hasil keluar, klik beberapa nombor petikan dan baca bahagian asalnya. Cukup semak tiga atau empat, terutama bahagian angka dan definisi."
+  },
+  {
+   "judul": "Daripada satu sumber jadi pelbagai bentuk bahan",
+   "paragraf": [
+    "Kekuatan NotebookLM ada pada satu sumber yang boleh ditukar ke beberapa bentuk. Di bahagian Studio biasanya ada beberapa pilihan, antaranya:"
+   ],
+   "langkah": [
+    "**Panduan belajar atau ringkasan**: gambaran bab yang boleh dibaca cepat sebelum mengajar.",
+    "**Kuiz dan kad imbas**: bahan latihan murid yang diambil daripada isi bab. Semak soalan dulu sebelum dikongsi.",
+    "**Peta minda**: gambaran hubungan antara konsep, sesuai untuk set induksi atau penutup.",
+    "**Audio Overview**: perbualan audio dua pengacara yang membincangkan sumber cikgu. Sesuai didengar sambil memasak atau memandu sebagai persediaan, atau dimainkan di kelas selepas cikgu semak."
+   ],
+   "setelah": [
+    "Senarai ciri Studio dan namanya boleh berubah antara kemas kini. Kalau satu daripadanya tak muncul dalam akaun cikgu, itu biasa. Guna yang ada."
+   ]
+  },
+  {
+   "judul": "Peraturan selamat dan had yang cikgu perlu tahu",
+   "paragraf": [
+    "**Muat naik bahan mengajar, bukan data murid.** Jangan masukkan senarai markah, laporan atau identiti murid ke dalam mana-mana alat. Buku teks, modul dan nota sendiri dah cukup.",
+    "**Ambil kira hak cipta.** Muat naik bahan yang memang boleh cikgu guna, contohnya buku teks rasmi yang disediakan untuk guru atau modul buatan sendiri. Hasilnya untuk persediaan peribadi dan kelas cikgu, bukan untuk dijual semula.",
+    "**Kualiti hasil bergantung pada sumber.** PDF imbasan yang kabur atau senget boleh terbaca silap. Kalau ringkasan terasa pelik, semak dulu sama ada sumbernya terbaca dengan betul.",
+    "**Cikgu tetap yang menentukan.** Ringkasan dan soalan daripada AI ialah draf. Cikgu yang kenal kelasnya yang memutuskan apa yang dipakai."
+   ]
+  }
+ ],
+ "tantangan": {
+  "judul": "Bedah satu bab penggal depan malam ini",
+  "isi": "Pilih satu bab yang cikgu akan ajar awal penggal depan. Muat naik ke NotebookLM, guna prompt di atas, kemudian semak sekurang-kurangnya tiga petikan dengan buku asal. Simpan notebook itu. Esok malam kita guna hasilnya untuk buat bahan visual yang murid ingat."
+ },
+ "penutup": [
+  "Seminggu ni kita tambah satu demi satu: arahan yang jelas, game, laman web, video, dan sekarang rujukan yang boleh dijejak. Semuanya bersambung. Bahan yang dah kemas dalam NotebookLM boleh jadi bahan prompt game, isi laman web kelas, atau skrip video 45 saat seterusnya."
+ ],
+ "tautan": [
+  {
+   "label": "Glosari istilah AI untuk cikgu",
+   "ket": "Panduan percuma",
+   "url": "https://docs.edugamelabs.com/glosari-ai"
+  },
+  {
+   "label": "Galeri prompt percuma untuk cikgu",
+   "ket": "Sedia salin",
+   "url": "https://demoprompt.edugamelabs.com/"
+  },
+  {
+   "label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap",
+   "ket": "Berbayar",
+   "url": "https://lptoolsid.edugamelabs.com/ms/"
+  },
+  {
+   "label": "Sertai grup WhatsApp komuniti cikgu (percuma)",
+   "ket": "WhatsApp",
+   "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"
+  }
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-5*\n\nSaya pernah minta AI terangkan satu bab, lepas tu ragu sendiri: ini betul, atau bunyi macam betul saja? Istilahnya rupanya tak sama dengan buku teks murid saya.\n\nRamai yang bincang ChatGPT untuk sediakan bahan. Padahal untuk cikgu ada pilihan yang lebih tenang: NotebookLM, yang menjawab daripada buku yang kita muat naik sendiri dan tunjuk petikannya.\n\nMalam ni saya tulis artikel tentang *buat rujukan dan ringkasan satu bab dengan NotebookLM*. Isinya:\n\n1. Kenapa jawapan daripada sumber sendiri lebih mudah dipercayai\n2. Cara sediakan satu bab, dari PDF sampai notebook\n3. Prompt sedia salin: ringkasan, istilah penting, soalan dan set induksi\n4. Peraturan selamat: tanpa data murid, dan tetap semak petikan\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-06-ms\n\nEsok malam: murid lebih ingat poster daripada penerangan, jadi kita belajar buat bahan visual dengan AI. Siapa dah cuba NotebookLM, kongsi hasil dalam grup ya."
+}

@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-06-id",
+ "tanggal": "2026-12-06",
+ "bahasa": "id",
+ "hari_ke": 5,
+ "skill": "Riset & rangkum dengan NotebookLM",
+ "waktu_baca": 7,
+ "judul": "Banyak yang bahas ChatGPT untuk menyiapkan materi. Padahal untuk guru, NotebookLM jauh lebih aman karena hanya membaca buku yang kita berikan",
+ "dek": "Saat menyiapkan materi, risiko terbesar AI bukan lambat, tapi mengarang dengan percaya diri. NotebookLM bekerja dari sumber yang Anda unggah sendiri, jadi jawabannya bisa ditelusuri ke halaman bukunya.",
+ "pembuka": [
+  "Pernah meminta AI menjelaskan satu bab, lalu curiga sendiri: ini benar atau cuma terdengar benar? Itu kekhawatiran yang sehat. AI umum menjawab dari ingatan luasnya, dan ingatan itu tidak selalu cocok dengan buku paket yang dipegang murid kita. Istilahnya bisa beda, urutan bab bisa beda, bahkan angkanya bisa meleset.",
+  "NotebookLM dari Google bekerja dengan cara lain. Anda mengunggah sumber (buku paket dalam bentuk PDF, modul, catatan, tautan), lalu semua pertanyaan dijawab berdasarkan sumber itu, lengkap dengan penanda bagian yang dikutip. Anda bisa membuka kutipannya dan mengecek sendiri.",
+  "Setelah tadi malam kita membuat video, malam ini kita pindah ke sisi persiapan: **meriset dan merangkum satu bab** dengan alat yang lebih tenang untuk guru. Satu bab untuk semester depan sudah cukup untuk dicoba."
+ ],
+ "bagian": [
+  {
+   "judul": "Kenapa NotebookLM terasa lebih aman untuk guru",
+   "paragraf": [
+    "Perbedaannya ada pada **dari mana jawaban diambil**. Di chatbot umum, Anda bertanya lalu AI menjawab dari pengetahuan luasnya. Di NotebookLM, Anda menaruh dulu bahan yang ingin dipakai, lalu AI menjawab terutama dari bahan itu dan menampilkan kutipan yang bisa diklik.",
+    "Untuk guru, ini cocok sekali. Materi kita memang punya acuan: buku paket, modul ajar, capaian pembelajaran. Kita tidak butuh AI yang berimprovisasi, kita butuh AI yang membantu membaca dan merapikan acuan itu."
+   ],
+   "awas": "Lebih aman bukan berarti pasti benar. NotebookLM tetap bisa salah menangkap atau menyimpulkan. Itu sebabnya kebiasaan membuka kutipan dan mencocokkan dengan bukunya tetap wajib."
+  },
+  {
+   "judul": "Yang perlu disiapkan (semua gratis dimulai)",
+   "paragraf": [
+    "Anda cukup butuh akun Google dan satu sumber bahan. Alat ini punya versi gratis dengan batas pemakaian, jadi cukup untuk mencoba satu bab. Fitur dan batasnya bisa berubah, jadi kalau tampilannya berbeda dari yang dijelaskan di sini, ikuti saja menu yang ada."
+   ],
+   "langkah": [
+    "Siapkan **satu bab** dari buku paket atau modul dalam bentuk PDF, dokumen, atau teks. Satu bab dulu, jangan satu buku, supaya hasilnya fokus.",
+    "Buka NotebookLM dengan akun Google, lalu buat notebook baru dan beri nama jelas, misalnya \"IPA 8 - Sistem Pernapasan\".",
+    "Tambahkan sumber: unggah PDF-nya, atau tempel teks, atau tambahkan tautan halaman web yang relevan. Tunggu sampai sumber selesai diproses.",
+    "Mulai dari ringkasan yang ditawarkan, lalu ajukan pertanyaan Anda sendiri di kolom obrolan."
+   ],
+   "tip": "Beri nama notebook per bab atau per semester. Setahun lagi Anda akan berterima kasih pada diri sendiri."
+  },
+  {
+   "judul": "Prompt siap salin: bedah satu bab jadi bahan mengajar",
+   "paragraf": [
+    "Setelah sumber masuk, tempel prompt di bawah di kolom obrolan NotebookLM. Ganti bagian dalam [kurung siku]. Karena jawabannya bersumber dari bab yang Anda unggah, hasilnya akan selaras dengan buku murid Anda."
+   ],
+   "prompt": "PERAN\nBertindaklah sebagai perancang pembelajaran untuk guru [mata pelajaran] kelas [kelas] di [SD/SMP/SMA].\n\nTUJUAN\nSaya ingin menyiapkan pembelajaran bab [judul bab] untuk [jumlah] pertemuan.\n\nDATA KELAS\n- Murid kelas [kelas] dengan kemampuan [campuran/rata-rata/di bawah rata-rata]\n- Kesulitan yang sering muncul: [contoh: sulit membedakan istilah yang mirip]\n\nBENTUK HASIL\n1. Ringkasan bab dalam 7 poin, bahasa sederhana.\n2. Lima istilah kunci beserta arti singkatnya, sesuai yang tertulis di sumber.\n3. Tiga kesalahpahaman yang mungkin muncul pada murid, dan cara meluruskannya.\n4. Sepuluh soal latihan bertahap dari mudah ke sulit, dengan kunci jawaban dan halaman rujukan.\n5. Satu kegiatan pembuka 10 menit.\n\nBATASAN\nGunakan hanya isi sumber yang saya unggah. Kalau suatu hal tidak ada di sumber, katakan \"tidak ditemukan di sumber\", jangan menebak.",
+   "setelah": [
+    "Baris terakhir pada bagian BATASAN penting. Ia mengingatkan AI untuk mengaku ketika tidak menemukan jawaban, bukan mengisi kekosongan dengan tebakan."
+   ],
+   "tip": "Setelah hasil keluar, klik beberapa nomor kutipan dan baca bagian aslinya. Cukup cek tiga atau empat, terutama soal angka dan definisi."
+  },
+  {
+   "judul": "Dari satu sumber jadi banyak bentuk bahan",
+   "paragraf": [
+    "Kekuatan NotebookLM ada pada satu sumber yang bisa diubah ke beberapa bentuk. Di bagian Studio biasanya tersedia beberapa pilihan, antara lain:"
+   ],
+   "langkah": [
+    "**Panduan belajar atau ringkasan**: ikhtisar bab yang bisa Anda baca cepat sebelum mengajar.",
+    "**Kuis dan kartu belajar**: bahan latihan murid yang diambil dari isi bab. Periksa dulu soalnya sebelum dibagikan.",
+    "**Peta pikiran**: gambaran hubungan antar konsep, enak untuk pembuka atau penutup pelajaran.",
+    "**Audio Overview**: percakapan audio dua pembawa yang membahas sumber Anda. Cocok didengar sambil memasak atau berkendara sebagai persiapan, atau diputar di kelas setelah Anda memeriksanya."
+   ],
+   "setelah": [
+    "Daftar fitur Studio dan namanya bisa berubah antar pembaruan. Kalau salah satu tidak tampil di akun Anda, itu normal. Pakai yang tersedia."
+   ]
+  },
+  {
+   "judul": "Aturan aman dan batasan yang perlu Anda tahu",
+   "paragraf": [
+    "**Unggah bahan ajar, bukan data murid.** Jangan memasukkan daftar nilai, rapor, atau identitas murid ke alat apa pun. Buku paket, modul, dan catatan Anda sendiri sudah cukup.",
+    "**Perhatikan hak cipta.** Unggah bahan yang memang boleh Anda pakai, misalnya buku paket resmi yang tersedia untuk guru atau modul buatan sendiri. Hasilnya untuk persiapan pribadi dan kelas Anda, bukan untuk dijual ulang.",
+    "**Kualitas hasil bergantung pada sumber.** PDF hasil pindai yang buram atau miring bisa terbaca keliru. Kalau ringkasan terasa aneh, cek dulu apakah sumbernya terbaca dengan benar.",
+    "**Tetap Anda yang memutuskan.** Ringkasan dan soal dari AI adalah draf. Guru yang mengenal kelasnya yang menentukan apa yang dipakai."
+   ]
+  }
+ ],
+ "tantangan": {
+  "judul": "Bedah satu bab semester depan malam ini",
+  "isi": "Pilih satu bab yang akan Anda ajarkan di awal semester depan. Unggah ke NotebookLM, pakai prompt di atas, lalu cek minimal tiga kutipan ke buku aslinya. Simpan notebook-nya. Besok malam kita pakai hasilnya untuk membuat media visual yang diingat murid."
+ },
+ "penutup": [
+  "Seminggu ini kita menambah satu per satu: brief yang jelas, game, website, video, dan sekarang riset yang bisa ditelusuri. Semuanya saling menyambung. Bahan yang sudah dirapikan di NotebookLM bisa jadi bahan prompt game, isi website kelas, atau naskah video 45 detik berikutnya."
+ ],
+ "tautan": [
+  {
+   "label": "Kamus istilah AI untuk guru",
+   "ket": "Panduan gratis",
+   "url": "https://docs.edugamelabs.com/kamus-ai"
+  },
+  {
+   "label": "Galeri prompt gratis untuk guru",
+   "ket": "Siap salin",
+   "url": "https://demoprompt.edugamelabs.com/id"
+  },
+  {
+   "label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi",
+   "ket": "Berbayar",
+   "url": "https://lptoolsid.edugamelabs.com/id/"
+  },
+  {
+   "label": "Gabung grup WhatsApp komunitas guru (gratis)",
+   "ket": "WhatsApp",
+   "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"
+  }
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-5*\n\nSaya pernah meminta AI menjelaskan satu bab, lalu ragu sendiri: ini benar, atau cuma terdengar benar? Istilahnya ternyata tidak sama dengan buku paket murid saya.\n\nBanyak yang bahas ChatGPT untuk menyiapkan materi. Padahal untuk guru ada pilihan yang lebih tenang: NotebookLM, yang menjawab dari buku yang kita unggah sendiri dan menunjukkan kutipannya.\n\nMalam ini saya tulis artikel tentang *meriset dan merangkum satu bab dengan NotebookLM*. Isinya:\n\n1. Kenapa jawaban dari sumber sendiri lebih mudah dipercaya\n2. Cara menyiapkan satu bab, dari PDF sampai notebook\n3. Prompt siap salin: ringkasan, istilah kunci, soal, dan kegiatan pembuka\n4. Aturan aman: tanpa data murid, dan tetap cek kutipan\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-06-id\n\nBesok malam: murid lebih ingat poster daripada penjelasan, jadi kita belajar bikin media visual dengan AI. Yang sudah coba NotebookLM, ceritakan hasilnya di grup ya."
+}
