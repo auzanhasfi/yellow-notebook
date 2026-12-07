@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-07-id",
+ "tanggal": "2026-12-07",
+ "bahasa": "id",
+ "hari_ke": 6,
+ "skill": "Desain media visual",
+ "waktu_baca": 7,
+ "judul": "Murid saya lebih ingat poster daripada penjelasan saya. Jadi liburan ini saya belajar bikin media visual dengan AI",
+ "dek": "Anda tidak perlu jago desain. Cukup pegang satu aturan, satu poster satu pesan, lalu biarkan AI membantu menyusun isi, gambar, dan tata letaknya.",
+ "pembuka": [
+  "Saya pernah menjelaskan siklus air panjang lebar, lengkap dengan gambar di papan tulis. Seminggu kemudian, yang diingat murid justru poster kecil di dekat pintu: tetes air, awan, hujan, dan tiga tanda panah. Penjelasan saya lewat, posternya tinggal. Mungkin karena poster itu mereka lihat setiap masuk dan keluar kelas.",
+  "Masalahnya, begitu mencoba membuat sendiri, hasilnya sering seperti papan pengumuman: judul besar, delapan paragraf, lima warna, dan gambar tempelan di sudut. Semua ingin disampaikan, akhirnya tidak ada yang tertangkap.",
+  "Tadi malam kita merapikan satu bab dengan NotebookLM. Malam ini bahan itu kita ubah menjadi **satu media visual yang bisa dibaca dalam lima detik**: poster, infografik, atau kartu bergambar untuk ditempel di kelas."
+ ],
+ "bagian": [
+  {
+   "judul": "Aturan dasarnya: satu poster satu pesan",
+   "paragraf": [
+    "Sebelum membuka aplikasi apa pun, tulis dulu satu kalimat: **setelah melihat ini, murid harus ingat apa?** Kalau jawabannya dua hal, buat dua poster. Kalau jawabannya satu bab, pilih bagian yang paling sering membuat murid salah."
+   ],
+   "langkah": [
+    "**Judul pendek**, paling banyak enam atau tujuh kata, terbaca dari bangku paling belakang.",
+    "**Satu gambar utama** yang menjelaskan konsepnya, bukan sekadar hiasan.",
+    "**Maksimal tiga poin**, masing-masing beberapa kata saja.",
+    "**Dua atau tiga warna** dengan kontras jelas, misalnya teks gelap di latar terang.",
+    "**Ruang kosong dibiarkan kosong.** Tidak perlu semua sudut diisi."
+   ],
+   "tip": "Tes lima detik: tunjukkan poster ke anggota keluarga selama lima detik, tutup, lalu tanya apa yang ia ingat. Kalau jawabannya bukan pesan utama Anda, kurangi isinya."
+  },
+  {
+   "judul": "Tiga alat, pilih sesuai kebutuhan",
+   "paragraf": [
+    "Ketiganya bisa dicoba tanpa membayar. Batas pemakaian dan nama menunya bisa berubah, jadi ikuti tampilan yang ada di akun Anda."
+   ],
+   "langkah": [
+    "**Canva**: paling mudah untuk poster siap cetak. Ada program **Canva untuk Pendidikan** yang gratis bagi guru yang lolos verifikasi. Fitur **Magic Design** bisa memberi beberapa rancangan awal dari kalimat atau gambar yang Anda masukkan.",
+    "**Gemini**: untuk membuat gambar ilustrasi yang sulit dicari, misalnya \"penampang daun dengan gaya buku anak\". Pakai gambarnya saja, tulisannya Anda ketik sendiri di Canva.",
+    "**Claude**: untuk infografik yang rapi berisi alur, perbandingan, atau urutan langkah. Claude menggambarnya dengan kode, jadi tulisannya bisa diganti tepat sesuai permintaan."
+   ],
+   "tip": "Verifikasi Canva untuk Pendidikan biasanya meminta bukti bahwa Anda mengajar dan tidak selalu langsung disetujui. Malam ini pakai akun gratis biasa dulu, sambil mengajukan verifikasi."
+  },
+  {
+   "judul": "Prompt siap salin: infografik satu pesan",
+   "paragraf": [
+    "Tempel prompt ini di Claude. Ganti bagian dalam [kurung siku]. Isi PESAN UTAMA dengan satu kalimat saja, karena di situlah mutu hasilnya ditentukan."
+   ],
+   "prompt": "PERAN\nBertindaklah sebagai desainer media pembelajaran untuk guru [mata pelajaran] kelas [kelas] di [SD/SMP/SMA].\n\nTUJUAN\nBuat satu infografik untuk ditempel di dinding kelas, dicetak ukuran [A4/A3] posisi tegak.\n\nPESAN UTAMA\n[satu kalimat, contoh: air di bumi berputar terus, dari laut ke awan lalu kembali sebagai hujan]\n\nDATA KELAS\n- Usia murid: [angka] tahun\n- Kesalahan yang sering muncul: [contoh: mengira awan itu asap]\n\nBENTUK HASIL\n1. Satu judul, maksimal 7 kata.\n2. Satu gambar utama berupa alur sederhana dengan tanda panah, digambar dengan kode (SVG).\n3. Maksimal 3 poin pendek, masing-masing paling banyak 8 kata.\n4. Satu pertanyaan pancingan di bagian bawah.\n\nBATASAN\nHanya 3 warna dengan kontras kuat, huruf besar dan mudah dibaca dari jarak 3 meter, banyak ruang kosong, tanpa hiasan yang tidak menjelaskan apa-apa. Bahasa Indonesia sederhana. Kalau isi saya terlalu banyak untuk satu poster, beri tahu dan sarankan mana yang dibuang.",
+   "setelah": [
+    "Lalu perbaiki dengan kalimat biasa, misalnya: \"Perbesar judulnya\", \"Tulisan di panah bertabrakan, rapikan\", atau \"Ganti warna supaya tetap jelas kalau dicetak hitam putih.\""
+   ],
+   "tip": "Untuk menyimpan, buka hasilnya selebar mungkin lalu ambil tangkapan layar, atau minta Claude menambahkan tombol unduh gambar. Cetak satu lembar percobaan dulu sebelum mencetak banyak."
+  },
+  {
+   "judul": "Dari layar sampai menempel di dinding",
+   "paragraf": [
+    "Kalau Anda memilih jalur Canva, urutannya kira-kira begini:"
+   ],
+   "langkah": [
+    "Buat desain baru berukuran poster atau A4.",
+    "Pilih satu templat yang paling **sepi**, bukan yang paling ramai.",
+    "Hapus elemen yang tidak mendukung pesan utama.",
+    "Masukkan gambar dari pustaka Canva atau ilustrasi buatan Gemini, lalu ketik sendiri judul dan tiga poinnya.",
+    "Lihat dari jauh: kecilkan tampilan sampai sebesar perangko. Judul dan gambar utama masih harus terbaca.",
+    "Unduh sebagai PDF untuk dicetak, atau PNG untuk dikirim ke grup kelas."
+   ],
+   "setelah": [
+    "Tempel setinggi mata murid, bukan setinggi mata guru. Ganti saat topiknya sudah lewat, supaya dinding tidak berubah menjadi latar yang diabaikan."
+   ]
+  },
+  {
+   "judul": "Yang perlu diperiksa sebelum dibagikan",
+   "paragraf": [
+    "**Cek faktanya.** Gambar buatan AI bisa terlihat meyakinkan tetapi keliru: jumlah kaki serangga salah, organ tertukar tempat, peta tidak sesuai. Cocokkan dengan buku paket.",
+    "**Cek ejaannya.** Tulisan di dalam gambar hasil AI masih sering salah huruf. Karena itu lebih aman mengetik teks sendiri.",
+    "**Jangan unggah foto atau data murid** ke alat AI. Kalau ingin memajang karya atau foto kegiatan, ikuti aturan sekolah dan minta izin orang tua.",
+    "**Perhatikan hak pakai.** Jangan mengambil gambar sembarangan dari internet atau meniru tokoh kartun terkenal untuk bahan yang akan disebarluaskan."
+   ],
+   "awas": "Poster yang cantik tetapi salah lebih berbahaya daripada tulisan tangan yang benar, karena murid akan melihatnya berulang kali."
+  }
+ ],
+ "tantangan": {
+  "judul": "Buat satu poster satu pesan malam ini",
+  "isi": "Ambil satu kesalahpahaman murid dari bab yang Anda bedah tadi malam. Jadikan satu poster dengan judul pendek, satu gambar, dan maksimal tiga poin. Lakukan tes lima detik, perbaiki sekali, lalu simpan. Besok malam, malam terakhir, kita merangkai game, website, video, dan poster ini menjadi rencana satu semester."
+ },
+ "penutup": [
+  "Desain yang baik untuk kelas bukan yang paling ramai, melainkan yang pesannya paling cepat sampai. Satu poster per bab sudah cukup. Di akhir semester Anda punya satu set media buatan sendiri yang bisa dipakai lagi tahun depan."
+ ],
+ "tautan": [
+  {"label": "Rumus prompt lengkap dengan pemasang otomatis", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/rumus-prompt"},
+  {"label": "Galeri prompt gratis untuk guru", "ket": "Siap salin", "url": "https://demoprompt.edugamelabs.com/id"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/id/"},
+  {"label": "Gabung grup WhatsApp komunitas guru (gratis)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"}
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-6*\n\nSaya menjelaskan siklus air panjang lebar. Seminggu kemudian yang diingat murid justru poster kecil di dekat pintu: tetes air, awan, hujan, tiga panah.\n\nTapi begitu membuat poster sendiri, sering jadinya seperti papan pengumuman. Semua mau disampaikan, tidak ada yang tertangkap.\n\nMalam ini saya tulis artikel tentang *membuat media visual dengan AI*. Isinya:\n\n1. Aturan satu poster satu pesan, plus tes lima detik\n2. Kapan pakai Canva, Gemini, atau Claude\n3. Prompt siap salin untuk infografik dinding kelas\n4. Yang wajib dicek: fakta, ejaan, dan privasi murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-07-id\n\nBesok malam, penutup seri: banyak guru belajar AI saat liburan lalu lupa ketika masuk sekolah, jadi kita ubah skill ini jadi rencana semester. Kalau posternya sudah jadi, kirim ke grup ya, saya ingin lihat."
+}

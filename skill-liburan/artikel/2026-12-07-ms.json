@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-07-ms",
+ "tanggal": "2026-12-07",
+ "bahasa": "ms",
+ "hari_ke": 6,
+ "skill": "Desain media visual",
+ "waktu_baca": 7,
+ "judul": "Murid aku lebih ingat poster daripada penerangan aku. Jadi cuti ni aku belajar buat bahan visual dengan AI",
+ "dek": "Cikgu tak perlu pandai reka bentuk. Cukup pegang satu peraturan, satu poster satu mesej, kemudian biar AI bantu susun isi, gambar dan susun aturnya.",
+ "pembuka": [
+  "Aku pernah terangkan kitaran air panjang lebar, siap lukis di papan putih. Seminggu lepas tu, yang murid ingat ialah poster kecil dekat pintu: titisan air, awan, hujan dan tiga anak panah. Penerangan aku dah lalu, poster tu yang tinggal. Mungkin sebab mereka tengok setiap kali keluar masuk kelas.",
+  "Masalahnya, bila cuba buat sendiri, hasilnya selalu jadi macam papan kenyataan: tajuk besar, lapan perenggan, lima warna dan gambar tampal di penjuru. Semua nak disampaikan, akhirnya tak ada satu pun yang lekat.",
+  "Semalam kita kemaskan satu bab dengan NotebookLM. Malam ni bahan tu kita tukar jadi **satu bahan visual yang boleh difahami dalam lima saat**: poster, infografik atau kad bergambar untuk ditampal di kelas."
+ ],
+ "bagian": [
+  {
+   "judul": "Peraturan asasnya: satu poster satu mesej",
+   "paragraf": [
+    "Sebelum buka apa-apa aplikasi, tulis dulu satu ayat: **lepas tengok ni, murid kena ingat apa?** Kalau jawapannya dua perkara, buat dua poster. Kalau jawapannya satu bab, pilih bahagian yang paling kerap murid tersilap."
+   ],
+   "langkah": [
+    "**Tajuk pendek**, paling banyak enam atau tujuh patah perkataan, boleh dibaca dari meja paling belakang.",
+    "**Satu gambar utama** yang menerangkan konsep, bukan sekadar hiasan.",
+    "**Maksimum tiga isi**, setiap satu beberapa perkataan saja.",
+    "**Dua atau tiga warna** yang kontras, contohnya tulisan gelap atas latar cerah.",
+    "**Ruang kosong biarkan kosong.** Tak perlu penuhkan semua penjuru."
+   ],
+   "tip": "Ujian lima saat: tunjuk poster kepada orang di rumah selama lima saat, tutup, kemudian tanya apa yang dia ingat. Kalau jawapannya bukan mesej utama cikgu, kurangkan isinya."
+  },
+  {
+   "judul": "Tiga alat, pilih ikut keperluan",
+   "paragraf": [
+    "Ketiga-tiganya boleh dicuba tanpa bayar. Had penggunaan dan nama menu boleh berubah, jadi ikut saja paparan dalam akaun cikgu."
+   ],
+   "langkah": [
+    "**Canva**: paling mudah untuk poster sedia cetak. Ada program **Canva untuk Pendidikan** yang percuma bagi guru yang layak, dan ramai cikgu boleh capai Canva melalui DELIMa. Ciri **Magic Design** boleh beri beberapa reka bentuk awal daripada ayat atau gambar yang cikgu masukkan.",
+    "**Gemini**: untuk hasilkan ilustrasi yang susah nak cari, contohnya \"keratan rentas daun gaya buku kanak-kanak\". Ambil gambarnya saja, tulisan cikgu taip sendiri dalam Canva.",
+    "**Claude**: untuk infografik kemas yang ada aliran, perbandingan atau turutan langkah. Claude lukis guna kod, jadi tulisannya boleh ditukar tepat seperti yang cikgu minta."
+   ],
+   "tip": "Kalau akaun DELIMa atau pengesahan guru belum jalan, jangan tunggu. Malam ni guna akaun percuma biasa dulu."
+  },
+  {
+   "judul": "Prompt sedia salin: infografik satu mesej",
+   "paragraf": [
+    "Tampal prompt ni dalam Claude. Tukar bahagian dalam [kurungan]. Isi MESEJ UTAMA dengan satu ayat saja, sebab di situlah mutu hasilnya ditentukan."
+   ],
+   "prompt": "PERANAN\nBertindaklah sebagai pereka bahan bantu mengajar untuk cikgu [subjek] [Tahun/Tingkatan] di [sekolah rendah/menengah].\n\nMATLAMAT\nBuat satu infografik untuk ditampal di dinding kelas, dicetak saiz [A4/A3] secara menegak.\n\nMESEJ UTAMA\n[satu ayat, contoh: air di bumi sentiasa berkitar, dari laut ke awan lalu turun semula sebagai hujan]\n\nDATA KELAS\n- Umur murid: [nombor] tahun\n- Kesilapan yang selalu berlaku: [contoh: sangka awan itu asap]\n\nBENTUK HASIL\n1. Satu tajuk, maksimum 7 patah perkataan.\n2. Satu gambar utama berbentuk aliran mudah dengan anak panah, dilukis dengan kod (SVG).\n3. Maksimum 3 isi pendek, setiap satu tidak lebih 8 patah perkataan.\n4. Satu soalan mencungkil fikiran di bahagian bawah.\n\nHAD\nHanya 3 warna yang kontras, huruf besar dan boleh dibaca dari jarak 3 meter, banyak ruang kosong, tiada hiasan yang tak menerangkan apa-apa. Bahasa Melayu yang mudah. Kalau isi saya terlalu banyak untuk satu poster, beritahu dan cadangkan yang mana perlu dibuang.",
+   "setelah": [
+    "Lepas tu baiki dengan ayat biasa, contohnya: \"Besarkan tajuk\", \"Tulisan pada anak panah bertindih, kemaskan\", atau \"Tukar warna supaya tetap jelas kalau dicetak hitam putih.\""
+   ],
+   "tip": "Untuk simpan, buka hasilnya selebar mungkin dan ambil tangkapan skrin, atau minta Claude tambah butang muat turun gambar. Cetak sehelai untuk uji dulu sebelum cetak banyak."
+  },
+  {
+   "judul": "Dari skrin sampai tampal di dinding",
+   "paragraf": [
+    "Kalau cikgu pilih laluan Canva, urutannya lebih kurang begini:"
+   ],
+   "langkah": [
+    "Cipta reka bentuk baharu bersaiz poster atau A4.",
+    "Pilih templat yang paling **ringkas**, bukan yang paling meriah.",
+    "Buang elemen yang tak menyokong mesej utama.",
+    "Masukkan gambar daripada pustaka Canva atau ilustrasi dari Gemini, kemudian taip sendiri tajuk dan tiga isinya.",
+    "Tengok dari jauh: kecilkan paparan sampai sebesar setem. Tajuk dan gambar utama masih mesti nampak.",
+    "Muat turun sebagai PDF untuk dicetak, atau PNG untuk dihantar ke grup kelas."
+   ],
+   "setelah": [
+    "Tampal setinggi paras mata murid, bukan mata cikgu. Tukar bila topiknya dah lepas, supaya dinding tak jadi latar yang orang tak pandang lagi."
+   ]
+  },
+  {
+   "judul": "Semak dulu sebelum kongsi",
+   "paragraf": [
+    "**Semak fakta.** Gambar buatan AI boleh nampak meyakinkan tapi salah: bilangan kaki serangga tak betul, kedudukan organ bertukar, peta tak tepat. Padankan dengan buku teks.",
+    "**Semak ejaan.** Tulisan dalam gambar hasil AI masih selalu tersilap huruf. Sebab tu lebih selamat taip teks sendiri.",
+    "**Jangan muat naik gambar atau data murid** ke dalam alat AI. Kalau nak pamerkan hasil kerja atau gambar aktiviti, ikut peraturan sekolah dan dapatkan izin ibu bapa.",
+    "**Jaga hak guna.** Jangan ambil gambar sesuka hati dari internet atau tiru watak kartun terkenal untuk bahan yang akan disebarkan."
+   ],
+   "awas": "Poster yang cantik tapi salah lebih bahaya daripada tulisan tangan yang betul, sebab murid akan tengok berulang kali."
+  }
+ ],
+ "tantangan": {
+  "judul": "Siapkan satu poster satu mesej malam ni",
+  "isi": "Ambil satu salah faham murid daripada bab yang cikgu bedah semalam. Jadikan satu poster dengan tajuk pendek, satu gambar dan maksimum tiga isi. Buat ujian lima saat, baiki sekali, kemudian simpan. Esok malam, malam terakhir, kita rangkai game, laman web, video dan poster ni jadi rancangan satu semester."
+ },
+ "penutup": [
+  "Reka bentuk yang bagus untuk kelas bukan yang paling meriah, tapi yang mesejnya paling cepat sampai. Satu poster satu bab dah cukup. Hujung tahun nanti cikgu ada satu set bahan buatan sendiri yang boleh dipakai semula tahun depan."
+ ],
+ "tautan": [
+  {"label": "Formula prompt lengkap dengan pemasang automatik", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/formula-prompt"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-6*\n\nSaya terangkan kitaran air panjang lebar. Seminggu lepas tu yang murid ingat ialah poster kecil dekat pintu: titisan air, awan, hujan, tiga anak panah.\n\nTapi bila buat poster sendiri, selalu jadi macam papan kenyataan. Semua nak disampaikan, tak ada yang lekat.\n\nMalam ni saya tulis artikel tentang *buat bahan visual dengan AI*. Isinya:\n\n1. Peraturan satu poster satu mesej, serta ujian lima saat\n2. Bila nak guna Canva, Gemini atau Claude\n3. Prompt sedia salin untuk infografik dinding kelas\n4. Yang wajib disemak: fakta, ejaan dan privasi murid\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-07-ms\n\nEsok malam, penutup siri: ramai cikgu belajar AI masa cuti lalu lupa bila sekolah buka, jadi kita tukar skill ni jadi rancangan semester. Kalau poster dah siap, kongsi dalam grup ya, saya nak tengok."
+}
