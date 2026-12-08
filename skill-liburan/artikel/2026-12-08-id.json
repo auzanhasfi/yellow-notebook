@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-08-id",
+ "tanggal": "2026-12-08",
+ "bahasa": "id",
+ "hari_ke": 7,
+ "skill": "Merangkai skill jadi rencana semester (dan karya yang bisa dijual)",
+ "waktu_baca": 8,
+ "judul": "Banyak guru belajar AI selama liburan lalu lupa saat masuk sekolah. Padahal kuncinya satu: ubah skill jadi rencana semester",
+ "dek": "Enam malam kita belajar enam skill. Malam terakhir ini kita pastikan semuanya tidak hilang di minggu pertama sekolah: dipetakan ke kalender semester, dijadwalkan sedikit demi sedikit, dan disimpan sebagai karya yang bisa dipakai ulang.",
+ "pembuka": [
+  "Polanya hampir selalu sama. Liburan, semangat ikut pelatihan, mencoba ini dan itu, menyimpan banyak tautan. Lalu hari pertama sekolah datang: rapat, jadwal piket, administrasi, kelas baru. Dua minggu kemudian semua yang dipelajari tinggal di folder unduhan.",
+  "Itu bukan karena Anda malas. Skill baru memang cepat hilang kalau tidak punya tempat di jadwal. Yang menang bukan guru yang paling banyak belajar, tapi guru yang tahu **minggu ke berapa** ia akan memakai apa.",
+  "Malam ini kita tidak belajar alat baru. Kita merangkai enam skill minggu ini (brief yang jelas, game, website kelas, video, NotebookLM, dan poster) menjadi **satu peta semester** yang realistis, lalu melihat bagaimana karya-karya itu bisa terus berguna, bahkan untuk guru lain."
+ ],
+ "bagian": [
+  {
+   "judul": "Rekap singkat: enam skill, satu alur",
+   "paragraf": [
+    "Kalau dilihat bersama, enam skill ini sebenarnya satu alur kerja, bukan enam hal terpisah:"
+   ],
+   "langkah": [
+    "**Brief yang jelas** (malam 1) adalah dasar semuanya. Tanpa ini, alat apa pun hasilnya umum.",
+    "**NotebookLM** (malam 5) merapikan bahan dari buku paket Anda sendiri, sehingga isinya bisa ditelusuri.",
+    "**Poster** (malam 6) mengubah satu salah paham murid menjadi satu pesan yang menempel di dinding.",
+    "**Video pendek** (malam 4) menjelaskan satu konsep paling sulit dalam 30 sampai 60 detik.",
+    "**Game** (malam 2) membuat latihan terasa seperti bermain.",
+    "**Website kelas** (malam 3) menjadi rumah untuk semuanya: jadwal, tugas, game, video, dan galeri karya."
+   ],
+   "setelah": [
+    "Urutannya kira-kira begini: rapikan bahan, pilih bagian yang paling sulit, lalu buat satu media untuk bagian itu, dan taruh di website kelas."
+   ]
+  },
+  {
+   "judul": "Aturan main: satu karya per bab, bukan semuanya sekaligus",
+   "paragraf": [
+    "Kesalahan paling umum setelah pelatihan adalah ingin memakai semuanya di minggu pertama. Hasilnya lelah, lalu berhenti. Lebih baik pakai aturan sederhana: **setiap bab cukup satu karya baru.** Bab ini game, bab berikutnya video, bab sesudahnya poster.",
+    "Hitung saja: satu semester biasanya 5 sampai 7 bab. Kalau setiap bab menghasilkan satu karya, di akhir semester Anda punya 5 sampai 7 media buatan sendiri yang bisa dipakai lagi tahun depan, tanpa pernah merasa kewalahan."
+   ],
+   "tip": "Sisakan dua minggu tanpa karya baru: minggu pertama sekolah (perkenalan) dan minggu ujian. Rencana yang menyisakan ruang lebih mungkin dijalankan."
+  },
+  {
+   "judul": "Prompt siap salin: peta semester dalam satu tabel",
+   "paragraf": [
+    "Siapkan daftar bab semester depan (lihat buku paket atau program semester sekolah Anda). Salin prompt di bawah ke Claude, Gemini, atau ChatGPT, lalu ganti bagian dalam [kurung siku]."
+   ],
+   "prompt": "PERAN\nSaya guru [mata pelajaran] kelas [kelas] di [SD/SMP/SMA]. Bantu saya sebagai perencana pembelajaran yang realistis.\n\nTUJUAN\nSaya ingin memetakan satu semester supaya setiap bab punya satu media buatan sendiri dengan bantuan AI.\n\nDATA SEMESTER\n- Jumlah minggu efektif: [angka]\n- Daftar bab dan perkiraan minggunya: [contoh: Bab 1 Pecahan, minggu 2–4]\n- Minggu tanpa karya baru: [contoh: minggu 1 dan minggu ujian]\n- Waktu yang bisa saya sisihkan: [contoh: 1 jam setiap Sabtu]\n\nSKILL YANG SAYA PUNYA\nGame edukasi, website kelas, video penjelas pendek, poster atau infografis, merangkum buku dengan NotebookLM.\n\nBENTUK HASIL\n1. Tabel: minggu, bab, konsep paling sulit, jenis media (pilih satu), alasan singkat.\n2. Variasikan jenis media, jangan satu jenis berturut-turut lebih dari dua kali.\n3. Daftar tugas persiapan per minggu yang muat dalam waktu yang saya sebutkan.\n4. Satu kalimat brief awal untuk setiap media.\n\nBATASAN\nRealistis untuk guru yang juga punya tugas administrasi. Jangan menambah lebih dari satu media per bab. Sebelum menjawab, tanyakan dulu hal yang belum jelas.",
+   "setelah": [
+    "Setelah tabelnya jadi, perbaiki dengan kalimat biasa, misalnya: \"Bab 3 terlalu padat, pindahkan videonya ke bab 4\" atau \"Murid saya tidak pegang HP, ganti game online dengan versi yang dimainkan bersama lewat proyektor.\""
+   ],
+   "tip": "Salin tabel akhir ke Google Sheets atau cetak, lalu tempel di meja kerja. Rencana yang terlihat setiap hari jauh lebih mungkin dijalankan daripada yang tersimpan di riwayat chat."
+  },
+  {
+   "judul": "Pasang pengingat, bukan sekadar niat",
+   "paragraf": [
+    "Rencana tanpa jadwal biasanya kalah oleh urusan mendadak. Lakukan tiga hal kecil ini malam ini juga:"
+   ],
+   "langkah": [
+    "Buka Google Calendar (atau kalender di HP) dan buat satu acara berulang setiap minggu, misalnya Sabtu pukul 08.00 selama satu jam, dengan judul \"Bikin 1 media kelas\".",
+    "Di keterangan acara, tempel tautan tabel peta semester supaya Anda tahu persis apa yang dikerjakan minggu itu.",
+    "Buat satu folder di Google Drive bernama \"Media buatan saya\", dengan satu subfolder per bab. Semua prompt yang berhasil, file, dan tautan disimpan di sana."
+   ],
+   "awas": "Tetap jangan memasukkan data pribadi murid ke AI saat merencanakan. Cukup gambarkan kelas secara umum, dan periksa kembali setiap fakta sebelum media dipakai."
+  },
+  {
+   "judul": "Dari karya kelas menjadi karya yang bisa dibagikan, bahkan dijual",
+   "paragraf": [
+    "Satu hal yang sering tidak disadari: game, poster, dan video yang Anda buat untuk kelas sendiri sangat mungkin dibutuhkan guru lain dengan materi yang sama. Di akhir semester, satu set media per bab sudah merupakan **paket bahan ajar**.",
+    "Mulailah dengan membagikan gratis di grup guru atau MGMP/KKG. Dari masukan mereka Anda tahu mana yang paling berguna. Setelah itu, kumpulan prompt yang sudah teruji, template game, atau paket poster per bab bisa ditawarkan sebagai produk digital sederhana.",
+    "Kalau Anda ingin jalan pintas untuk bagian membuat prompt game dan aplikasi, **Prompt Generator Pro** dari Edugame Labs memungkinkan Anda memilih jenis game, mengisi topik, dan langsung mendapat prompt yang siap ditempel. Ini opsional: semua yang ada di seri ini tetap bisa dikerjakan dengan alat gratis dan rumus brief di malam pertama."
+   ],
+   "awas": "Sebelum menjual, pastikan isinya buatan Anda sendiri: jangan memakai foto atau karya murid tanpa izin orang tua, jangan menyalin isi buku paket mentah-mentah, dan jangan meniru karakter atau logo game terkenal. Cukup gaya permainannya saja."
+  }
+ ],
+ "tantangan": {
+  "judul": "Buat peta semester dan satu pengingat malam ini",
+  "isi": "Pakai prompt di atas untuk membuat tabel peta semester depan, perbaiki minimal sekali, lalu buat satu acara berulang di kalender untuk mengerjakannya. Setelah itu ceritakan di grup WhatsApp: dari enam skill minggu ini, mana yang paling ingin Anda pakai pertama kali dan untuk bab apa."
+ },
+ "penutup": [
+  "Seminggu ini Anda belajar memberi brief, membuat game, website kelas, video, merapikan bahan dengan NotebookLM, dan membuat poster. Itu bukan hal kecil untuk satu minggu liburan.",
+  "Yang membuat semuanya bertahan bukan seberapa banyak yang Anda pelajari, tapi apakah ada tempatnya di kalender. Satu karya per bab, satu jam per minggu. Di akhir semester, Anda akan kaget sendiri melihat berapa banyak yang sudah Anda buat. Terima kasih sudah mengikuti seri ini sampai malam terakhir."
+ ],
+ "tautan": [
+  {"label": "Semua panduan gratis Edugame Labs (prompt, game, berbagi)", "ket": "Panduan gratis", "url": "https://docs.edugamelabs.com/id/"},
+  {"label": "Galeri prompt gratis untuk guru", "ket": "Siap salin", "url": "https://demoprompt.edugamelabs.com/id"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt langsung jadi", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/id/"},
+  {"label": "Gabung grup WhatsApp komunitas guru (gratis)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/I9TMY7nm3CU1afwM34jcDm"}
+ ],
+ "broadcast": "*Skill Liburan Guru · Malam ke-7*\n\nPolanya hampir selalu sama: liburan semangat belajar AI, simpan banyak tautan. Lalu sekolah masuk, rapat dan administrasi datang, dan dua minggu kemudian semuanya tinggal di folder unduhan.\n\nBukan karena malas. Skill baru memang cepat hilang kalau tidak punya tempat di jadwal.\n\nMalam ini, malam terakhir seri, saya tulis artikel tentang *mengubah skill liburan jadi rencana semester*. Isinya:\n\n1. Rekap enam skill minggu ini sebagai satu alur kerja\n2. Aturan satu karya per bab supaya tidak kewalahan\n3. Prompt siap salin untuk membuat peta semester dalam satu tabel\n4. Cara karya kelas bisa dibagikan, bahkan jadi produk digital\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-08-id\n\nTerima kasih sudah ikut seminggu ini. Sekarang giliran Anda: dari enam skill, mana yang paling ingin dipakai pertama kali dan untuk bab apa? Ceritakan hasil seminggu Anda di grup ya 🙏"
+}

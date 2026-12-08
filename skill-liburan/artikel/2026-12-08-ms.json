@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-08-ms",
+ "tanggal": "2026-12-08",
+ "bahasa": "ms",
+ "hari_ke": 7,
+ "skill": "Merangkai skill jadi rencana semester (dan karya yang bisa dijual)",
+ "waktu_baca": 8,
+ "judul": "Ramai cikgu belajar AI masa cuti lalu lupa bila sekolah buka. Padahal kuncinya satu: tukar skill jadi rancangan semester",
+ "dek": "Enam malam kita belajar enam skill. Malam terakhir ni kita pastikan semuanya tak hilang dalam minggu pertama sekolah: dipetakan ke takwim, dijadualkan sikit demi sikit, dan disimpan sebagai hasil kerja yang boleh dipakai semula.",
+ "pembuka": [
+  "Coraknya hampir selalu sama. Cuti, semangat ikut kursus, cuba itu dan ini, simpan banyak pautan. Kemudian sekolah buka: mesyuarat, jadual bertugas, kerja perkeranian, kelas baharu. Dua minggu lepas tu, semua yang dipelajari tinggal dalam folder muat turun.",
+  "Itu bukan sebab cikgu malas. Skill baharu memang cepat hilang kalau tak ada tempat dalam jadual. Yang berjaya bukan cikgu yang paling banyak belajar, tapi cikgu yang tahu **minggu ke berapa** dia akan guna apa.",
+  "Malam ni kita tak belajar alat baharu. Kita rangkai enam skill minggu ni (arahan yang jelas, game, laman web kelas, video, NotebookLM dan poster) jadi **satu peta semester** yang realistik, lalu tengok macam mana hasil kerja tu boleh terus berguna, malah untuk cikgu lain."
+ ],
+ "bagian": [
+  {
+   "judul": "Imbas kembali: enam skill, satu aliran kerja",
+   "paragraf": [
+    "Bila dilihat bersama, enam skill ni sebenarnya satu aliran kerja, bukan enam perkara berasingan:"
+   ],
+   "langkah": [
+    "**Arahan yang jelas** (malam 1) asas kepada semuanya. Tanpa ini, alat apa pun hasilnya umum.",
+    "**NotebookLM** (malam 5) kemaskan bahan daripada buku teks cikgu sendiri, jadi isinya boleh dijejak.",
+    "**Poster** (malam 6) tukar satu salah faham murid jadi satu mesej yang melekat di dinding.",
+    "**Video pendek** (malam 4) terangkan satu konsep paling susah dalam 30 hingga 60 saat.",
+    "**Game** (malam 2) jadikan latihan terasa macam bermain.",
+    "**Laman web kelas** (malam 3) jadi rumah untuk semuanya: jadual, kerja rumah, game, video dan galeri hasil murid."
+   ],
+   "setelah": [
+    "Urutannya lebih kurang begini: kemaskan bahan, pilih bahagian paling susah, buat satu bahan untuk bahagian tu, kemudian letak di laman web kelas."
+   ]
+  },
+  {
+   "judul": "Peraturannya: satu hasil kerja satu bab, bukan semua sekali gus",
+   "paragraf": [
+    "Kesilapan paling biasa selepas kursus ialah nak guna semuanya dalam minggu pertama. Hasilnya penat, lepas tu berhenti. Lebih baik pegang satu peraturan mudah: **setiap bab cukup satu hasil kerja baharu.** Bab ni game, bab seterusnya video, bab lepas tu poster.",
+    "Kira sendiri: satu penggal biasanya ada beberapa bab atau unit dalam RPT. Kalau setiap bab hasilkan satu bahan, hujung tahun nanti cikgu ada satu set bahan buatan sendiri yang boleh dipakai semula tahun depan, tanpa rasa terbeban."
+   ],
+   "tip": "Tinggalkan ruang tanpa hasil kerja baharu: minggu pertama sekolah (minggu orientasi dan suai kenal) dan minggu peperiksaan atau pentaksiran. Rancangan yang ada ruang lebih mudah dijalankan."
+  },
+  {
+   "judul": "Prompt sedia salin: peta semester dalam satu jadual",
+   "paragraf": [
+    "Sediakan senarai bab atau unit untuk penggal depan (rujuk RPT atau buku teks). Salin prompt di bawah ke Claude, Gemini atau ChatGPT, kemudian tukar bahagian dalam [kurungan]."
+   ],
+   "prompt": "PERANAN\nSaya cikgu [subjek] [Tahun/Tingkatan] di [sekolah rendah/menengah]. Bantu saya sebagai perancang pengajaran yang realistik.\n\nMATLAMAT\nSaya nak petakan satu penggal supaya setiap bab ada satu bahan buatan sendiri dengan bantuan AI.\n\nDATA PENGGAL\n- Bilangan minggu persekolahan: [nombor]\n- Senarai bab atau unit dan anggaran minggunya (ikut RPT): [contoh: Unit 1 Pecahan, minggu 2–4]\n- Minggu tanpa bahan baharu: [contoh: minggu orientasi dan minggu peperiksaan]\n- Masa yang saya boleh luangkan: [contoh: 1 jam setiap Sabtu]\n\nSKILL YANG SAYA ADA\nGame pendidikan, laman web kelas, video penerangan pendek, poster atau infografik, merumus buku dengan NotebookLM.\n\nBENTUK HASIL\n1. Jadual: minggu, bab, konsep paling susah, jenis bahan (pilih satu), sebab ringkas.\n2. Pelbagaikan jenis bahan, jangan satu jenis berturut-turut lebih dari dua kali.\n3. Senarai tugasan persediaan setiap minggu yang muat dalam masa yang saya sebut.\n4. Satu ayat arahan awal untuk setiap bahan.\n\nHAD\nRealistik untuk cikgu yang juga ada kerja perkeranian. Jangan tambah lebih dari satu bahan setiap bab. Sebelum menjawab, tanya dulu apa yang belum jelas.",
+   "setelah": [
+    "Lepas jadual siap, baiki dengan ayat biasa, contohnya: \"Unit 3 terlalu padat, pindahkan video ke Unit 4\" atau \"Murid saya tak bawa telefon, tukar game dalam talian kepada versi yang dimainkan bersama guna projektor.\" Selepas itu, catatan ringkas setiap minggu boleh terus dimasukkan ke RPH."
+   ],
+   "tip": "Salin jadual akhir ke Google Sheets atau cetak, lepas tu tampal di meja. Rancangan yang nampak setiap hari jauh lebih mudah dijalankan daripada yang tersimpan dalam sejarah chat."
+  },
+  {
+   "judul": "Pasang peringatan, bukan sekadar niat",
+   "paragraf": [
+    "Rancangan tanpa jadual biasanya kalah dengan urusan mengejut. Buat tiga perkara kecil ni malam ni juga:"
+   ],
+   "langkah": [
+    "Buka Google Calendar (atau kalendar di telefon) dan cipta satu acara berulang setiap minggu, contohnya Sabtu jam 8 pagi selama sejam, bertajuk \"Buat 1 bahan kelas\".",
+    "Dalam keterangan acara, tampal pautan jadual peta semester supaya cikgu tahu tepat apa yang nak dibuat minggu tu.",
+    "Cipta satu folder di Google Drive bernama \"Bahan buatan saya\", dengan satu subfolder untuk setiap bab. Semua prompt yang menjadi, fail dan pautan disimpan di situ."
+   ],
+   "awas": "Tetap jangan masukkan data peribadi murid ke dalam AI semasa merancang. Gambarkan kelas secara umum saja, dan semak semula setiap fakta sebelum bahan digunakan."
+  },
+  {
+   "judul": "Dari bahan kelas jadi bahan yang boleh dikongsi, malah dijual",
+   "paragraf": [
+    "Satu perkara yang ramai tak perasan: game, poster dan video yang cikgu buat untuk kelas sendiri sangat mungkin diperlukan cikgu lain yang ajar topik sama. Hujung tahun nanti, satu set bahan setiap bab sebenarnya dah jadi **pakej bahan mengajar**.",
+    "Mulakan dengan kongsi percuma dalam grup cikgu atau panitia. Daripada maklum balas mereka, cikgu tahu mana yang paling berguna. Lepas tu, koleksi prompt yang dah diuji, templat game atau pakej poster setiap bab boleh ditawarkan sebagai produk digital ringkas.",
+    "Kalau cikgu nak jalan pintas untuk bahagian menulis prompt game dan aplikasi, **Prompt Generator Pro** dari Edugame Labs membolehkan cikgu pilih jenis game, isi topik, dan terus dapat prompt sedia tampal. Ini pilihan saja: semua dalam siri ni tetap boleh dibuat dengan alat percuma dan formula arahan malam pertama."
+   ],
+   "awas": "Sebelum menjual, pastikan isinya hasil cikgu sendiri: jangan guna gambar atau hasil kerja murid tanpa izin ibu bapa, jangan salin isi buku teks bulat-bulat, dan jangan tiru watak atau logo game terkenal. Ambil gaya permainannya saja."
+  }
+ ],
+ "tantangan": {
+  "judul": "Siapkan peta semester dan satu peringatan malam ni",
+  "isi": "Guna prompt di atas untuk buat jadual peta penggal depan, baiki sekurang-kurangnya sekali, kemudian cipta satu acara berulang dalam kalendar untuk melaksanakannya. Lepas tu kongsi dalam grup WhatsApp: daripada enam skill minggu ni, mana yang cikgu paling nak guna dulu dan untuk bab apa."
+ },
+ "penutup": [
+  "Seminggu ni cikgu dah belajar beri arahan, bina game, laman web kelas, video, kemaskan bahan dengan NotebookLM dan buat poster. Itu bukan perkara kecil untuk seminggu cuti.",
+  "Yang buat semuanya kekal bukan berapa banyak cikgu belajar, tapi sama ada ia ada tempat dalam kalendar. Satu bahan satu bab, sejam seminggu. Hujung tahun nanti cikgu sendiri akan terkejut tengok berapa banyak yang dah dibuat. Terima kasih kerana ikut siri ni sampai malam terakhir."
+ ],
+ "tautan": [
+  {"label": "Semua panduan percuma Edugame Labs (prompt, game, kongsi)", "ket": "Panduan percuma", "url": "https://docs.edugamelabs.com/ms/"},
+  {"label": "Galeri prompt percuma untuk cikgu", "ket": "Sedia salin", "url": "https://demoprompt.edugamelabs.com/"},
+  {"label": "Prompt Generator Pro: pilih jenis game, isi topik, prompt terus siap", "ket": "Berbayar", "url": "https://lptoolsid.edugamelabs.com/ms/"},
+  {"label": "Sertai grup WhatsApp komuniti cikgu (percuma)", "ket": "WhatsApp", "url": "https://chat.whatsapp.com/KzZo7lCMKNuIZ79rBMScxX"}
+ ],
+ "broadcast": "*Skill Cuti Cikgu · Malam ke-7*\n\nCoraknya hampir selalu sama: masa cuti semangat belajar AI, simpan banyak pautan. Bila sekolah buka, mesyuarat dan kerja perkeranian datang, dua minggu lepas tu semuanya tinggal dalam folder muat turun.\n\nBukan sebab malas. Skill baharu memang cepat hilang kalau tak ada tempat dalam jadual.\n\nMalam ni, malam terakhir siri, saya tulis artikel tentang *tukar skill cuti jadi rancangan semester*. Isinya:\n\n1. Imbas kembali enam skill minggu ni sebagai satu aliran kerja\n2. Peraturan satu bahan satu bab supaya tak terbeban\n3. Prompt sedia salin untuk peta semester dalam satu jadual\n4. Macam mana bahan kelas boleh dikongsi, malah jadi produk digital\n\nBaca di sini:\nhttps://yellow-notebook-nu.vercel.app/skill-liburan/#2026-12-08-ms\n\nTerima kasih kerana ikut seminggu ni. Sekarang giliran cikgu: daripada enam skill, mana yang paling nak guna dulu dan untuk bab apa? Kongsi hasil seminggu cikgu dalam grup ya 🙏"
+}
